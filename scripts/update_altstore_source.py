@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Update AltStore source.json by checking upstream GitHub Releases.
+Update AltStore source.json by checking upstream GitHub Releases or official AltStore JSON sources.
 
 This template is designed for an "index-style" AltStore repo:
-- It links IPA downloads directly to upstream GitHub Release assets.
+- It links IPA downloads directly to upstream GitHub Release assets or official upstream sources.
 - It does not mirror/re-upload third-party IPA files.
 
 apps.json format:
@@ -15,6 +15,11 @@ apps.json format:
     "assetRegex": ".*\\.ipa$",
     "includePrereleases": false,
     "releaseLimit": 30
+  },
+  {
+    "name": "Upstream Source App",
+    "sourceURL": "https://example.com/apps.json",
+    "bundleIdentifier": "com.example.app"
   }
 ]
 """
@@ -26,6 +31,7 @@ import os
 import plistlib
 import re
 import tempfile
+import urllib.parse
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -37,15 +43,18 @@ SOURCE_PATH = ROOT / "source.json"
 APPS_PATH = ROOT / "apps.json"
 
 
-def request_json(url: str) -> Any:
+def request_json(url: str, *, github_api: bool = True) -> Any:
     headers = {
-        "Accept": "application/vnd.github+json",
         "User-Agent": "altstore-repo-updater",
-        "X-GitHub-Api-Version": "2022-11-28",
     }
-    token = os.environ.get("GITHUB_TOKEN")
-    if token:
-        headers["Authorization"] = f"Bearer {token}"
+    if github_api:
+        headers["Accept"] = "application/vnd.github+json"
+        headers["X-GitHub-Api-Version"] = "2022-11-28"
+        token = os.environ.get("GITHUB_TOKEN")
+        if token:
+            headers["Authorization"] = f"Bearer {token}"
+    else:
+        headers["Accept"] = "application/json"
 
     req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=60) as response:
@@ -112,21 +121,31 @@ def parse_release_limit(config: dict[str, Any]) -> int:
 
 
 def default_icon_url(config: dict[str, Any]) -> str:
-    owner = config["github"].split("/", 1)[0]
-    return f"https://github.com/{owner}.png"
+    repo = config.get("github")
+    if repo and "/" in repo:
+        owner = repo.split("/", 1)[0]
+        return f"https://github.com/{owner}.png"
+    return ""
 
 
 def sync_app_metadata(app: dict[str, Any], app_info: dict[str, str | None], config: dict[str, Any]) -> bool:
     name = config.get("name") or app_info.get("name") or app["bundleIdentifier"]
     app_permissions = config.get("appPermissions", app.get("appPermissions", {"entitlements": [], "privacy": {}}))
+    repo = config.get("github")
+    upstream_label = repo or config.get("sourceURL") or name
+    default_developer = repo.split("/")[0] if repo and "/" in repo else name
+    default_subtitle = "下载来自原作者 GitHub Releases" if repo else "下载来自上游官方软件源"
+    default_description = (
+        f"此条目为非官方精选索引。IPA 文件来自 {repo} 的 GitHub Releases。"
+        if repo
+        else f"此条目为非官方精选索引。IPA 文件来自上游官方源 {upstream_label}。"
+    )
 
     fields = {
         "name": name,
-        "developerName": config.get("developerName") or config["github"].split("/")[0],
-        "subtitle": config.get("subtitle") or "下载来自原作者 GitHub Releases",
-        "localizedDescription": config.get("description") or (
-            f"此条目为非官方精选索引。IPA 文件来自 {config['github']} 的 GitHub Releases。"
-        ),
+        "developerName": config.get("developerName") or default_developer,
+        "subtitle": config.get("subtitle") or default_subtitle,
+        "localizedDescription": config.get("description") or default_description,
         "iconURL": config.get("iconURL") or app.get("iconURL") or default_icon_url(config),
         "tintColor": config.get("tintColor", app.get("tintColor", "#4185A9")),
         "category": config.get("category", app.get("category", "utilities")),
@@ -150,7 +169,8 @@ def sync_app_metadata(app: dict[str, Any], app_info: dict[str, str | None], conf
 def ensure_app_entry(source: dict[str, Any], app_info: dict[str, str | None], config: dict[str, Any]) -> tuple[dict[str, Any], bool]:
     bundle_id = app_info["bundleIdentifier"]
     if not bundle_id:
-        raise RuntimeError(f"Cannot find CFBundleIdentifier for {config['github']}")
+        label = config.get("github") or config.get("sourceURL") or config.get("name")
+        raise RuntimeError(f"Cannot find CFBundleIdentifier for {label}")
 
     for app in source.setdefault("apps", []):
         if app.get("bundleIdentifier") == bundle_id:
@@ -180,7 +200,99 @@ def version_exists(app: dict[str, Any], version: str, build_version: str) -> boo
     return False
 
 
+def update_from_altstore_source(source: dict[str, Any], config: dict[str, Any]) -> bool:
+    source_url = config["sourceURL"]
+    target_bundle_id = config.get("bundleIdentifier")
+    target_name = config.get("name")
+    asset_regex = config.get("assetRegex")
+    pattern = re.compile(asset_regex, re.IGNORECASE) if asset_regex else None
+
+    upstream = request_json(source_url, github_api=False)
+    upstream_apps = upstream.get("apps", []) if isinstance(upstream, dict) else []
+    upstream_app = None
+    for candidate in upstream_apps:
+        if target_bundle_id and candidate.get("bundleIdentifier") == target_bundle_id:
+            upstream_app = candidate
+            break
+        if not target_bundle_id and target_name and candidate.get("name") == target_name:
+            upstream_app = candidate
+            break
+
+    if not upstream_app:
+        print(f"[skip] {source_url}: app not found ({target_bundle_id or target_name})")
+        return False
+
+    upstream_versions = list(upstream_app.get("versions") or [])
+    if not upstream_versions and upstream_app.get("downloadURL"):
+        upstream_versions = [
+            {
+                "version": upstream_app.get("version"),
+                "date": upstream_app.get("versionDate"),
+                "localizedDescription": upstream_app.get("versionDescription"),
+                "downloadURL": upstream_app.get("downloadURL"),
+                "size": upstream_app.get("size"),
+            }
+        ]
+
+    for item in upstream_versions:
+        ipa_url = item.get("downloadURL")
+        if not ipa_url:
+            continue
+        filename = Path(urllib.parse.urlparse(ipa_url).path).name or "app.ipa"
+        if pattern and not (pattern.fullmatch(filename) or pattern.search(filename)):
+            continue
+
+        with tempfile.TemporaryDirectory() as tmp:
+            ipa_path = Path(tmp) / filename
+            print(f"[download] {target_bundle_id or target_name}: {filename}")
+            download_file(ipa_url, ipa_path)
+            ipa_size = ipa_path.stat().st_size
+            app_info = read_ipa_info(ipa_path)
+
+        version = app_info.get("version")
+        build_version = app_info.get("buildVersion")
+        if not version or not build_version:
+            raise RuntimeError(f"Cannot find version/buildVersion in IPA for {source_url}")
+
+        app, metadata_changed = ensure_app_entry(source, app_info, config)
+        if version_exists(app, version, build_version):
+            print(f"[ok] {target_bundle_id or target_name}: already has {version} ({build_version})")
+            return metadata_changed
+
+        description = (item.get("localizedDescription") or f"Updated from {source_url}").strip()
+        description = f"{description}\n\nUpstream source: {source_url}"
+        if len(description) > 4000:
+            description = description[:3900] + "\n\n…"
+
+        version_entry: dict[str, Any] = {
+            "version": version,
+            "buildVersion": build_version,
+            "date": (item.get("date") or "")[:10],
+            "localizedDescription": description,
+            "downloadURL": ipa_url,
+            "size": int(ipa_size or item.get("size") or 0),
+        }
+
+        if app_info.get("minOSVersion"):
+            version_entry["minOSVersion"] = app_info["minOSVersion"]
+
+        versions = [
+            existing for existing in app.get("versions", [])
+            if existing.get("downloadURL") != ipa_url
+        ]
+        versions.insert(0, version_entry)
+        app["versions"] = versions
+        print(f"[update] {target_bundle_id or target_name}: added {version} ({build_version})")
+        return True
+
+    print(f"[skip] {source_url}: no matching IPA downloadURL for {target_bundle_id or target_name}")
+    return False
+
+
 def update_one(source: dict[str, Any], config: dict[str, Any]) -> bool:
+    if config.get("sourceURL") and not config.get("github"):
+        return update_from_altstore_source(source, config)
+
     repo = config["github"]
     asset_regex = config.get("assetRegex", r".*\.ipa$")
     include_prereleases = bool(config.get("includePrereleases", False))
@@ -260,7 +372,8 @@ def main() -> None:
         try:
             changed = update_one(source, config) or changed
         except Exception as exc:
-            print(f"[error] {config.get('github')}: {exc}")
+            label = config.get("github") or config.get("sourceURL") or config.get("name")
+            print(f"[error] {label}: {exc}")
             # Continue with other apps instead of failing the whole source.
             # Change this to `raise` if you prefer strict failures.
 

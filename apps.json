@@ -442,5 +442,113 @@
         "NSLocationWhenInUseUsageDescription": "Swipt gets your approximate location only to keep automating this device while you use other apps or the device is locked. It doesn’t keep your location or send it anywhere."
       }
     }
+  },
+  {
+    "name": "SideStore",
+    "github": "SideStore/SideStore",
+    "assetRegex": "^SideStore\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "SideStore Team",
+    "subtitle": "无需电脑即可刷新的 iOS 侧载商店",
+    "description": "SideStore 是基于 AltStore 分支的开源 iOS 侧载应用商店，完成首次电脑安装并配置配对文件与本地回环 VPN 后，可在设备端独立安装和刷新应用。上游因 Apple 接口变更已标注 0.6.4 及更早版本不可用，目前正式发布的最新版本为 0.7.0-alpha。本条目仅索引原作者 GitHub Releases 中发布的 SideStore.ipa。",
+    "iconURL": "https://raw.githubusercontent.com/SideStore/SideStore/0.7.0-alpha/AltStore/Resources/Icons.xcassets/AppIcon.appiconset/1024.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "aps-environment",
+        "com.apple.developer.siri",
+        "com.apple.security.application-groups",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "SideStore can use local network access to discover Bonjour (mDNS) services on your network. This is not required for core functionality."
+      }
+    }
+  },
+  {
+    "name": "SayoSign",
+    "github": "murk-sus/SayoSign",
+    "assetRegex": "^SayoSi+gn\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "murk-sus",
+    "subtitle": "设备端 IPA 签名与插件注入工具",
+    "description": "SayoSign 是一款开源的 iOS 设备端 IPA 签名工具，支持使用 .p12 证书或 Apple ID 签名、插件注入与离线安装。Apple ID 签名及本机安装需按上游说明开启开发者模式并完成配对。本条目仅索引原作者 GitHub Releases 中发布的 IPA。",
+    "iconURL": "https://raw.githubusercontent.com/murk-sus/SayoSign/1.3.1/docs/assets/icon.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "SayoSign runs a tiny server on this iPhone to install signed apps and to pair with this iPhone in Developer Mode."
+      }
+    }
+  },
+  {
+    "name": "AltStore",
+    "sourceURL": "https://cdn.altstore.io/file/altstore/apps.json",
+    "bundleIdentifier": "com.rileytestut.AltStore",
+    "developerName": "Riley Testut",
+    "subtitle": "非越狱 iOS 第三方应用商店",
+    "description": "AltStore 是一款面向非越狱 iOS 设备的开源替代应用商店，支持通过 AltServer 或 Remote AltServer 安装与刷新自签名应用。首次安装及部分更新可能需要通过电脑端 AltServer 完成。本条目仅索引官方软件源（altstore.io）中发布的稳定版 AltStore Classic IPA。",
+    "iconURL": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "aps-environment",
+        "com.apple.developer.siri",
+        "com.apple.security.application-groups",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "AltStore uses the local network to find and communicate with AltServer."
+      }
+    }
+  },
+  {
+    "name": "IPA Decrypt",
+    "github": "Re13orn/IPA-Decrypt",
+    "assetRegex": "^IPA-Decrypt-iOS-.*-unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "Re13orn",
+    "subtitle": "App Store 与 TestFlight IPA 下载解密",
+    "description": "IPA Decrypt 支持下载并解密 App Store（含历史版本）与 TestFlight 应用，并可导入、解密和导出本地 IPA 或通过局域网分享。iOS 端解密需要自行导入匹配的 16 字节 FairPlay 凭据（credential.bin 或十六进制文本，Mac 本机模型格式不可直接导入 iOS），且 TestFlight 协议可能受 Apple 服务调整影响。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/Re13orn/IPA-Decrypt/v1.2.3/apps/ios/App/Assets.xcassets/AppIcon.appiconset/Icon.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "允许同一局域网内的设备通过浏览器下载你选择分享的 IPA。"
+      }
+    }
+  },
+  {
+    "name": "Swipterm",
+    "github": "swipt-automation/Swipterm",
+    "assetRegex": "^Swipterm\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "nekohasekai",
+    "subtitle": "Linux 环境与 Ghostty 终端",
+    "description": "Swipterm 是一款面向 iOS 的 Linux 环境与基于 libghostty 的原生终端，支持运行标准 ARM64 Linux 内核及内置或自定义 rootfs，无需 JIT 即可流畅运行，侧载版可通过 Swipt 自动启用原生 ARM64 JIT。支持通过低精度定位维持后台运行（swipterm caffeinate）。本条目仅索引原作者 GitHub Releases 中发布的稳定版 Swipterm.ipa。",
+    "iconURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.1.1/icon.png",
+    "category": "developer",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.developer.kernel.extended-virtual-addressing",
+        "com.apple.developer.kernel.increased-memory-limit"
+      ],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "Linux programs in Swipterm can connect to devices on your local network and accept connections from them.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Linux programs in Swipterm can access your location, including in the background.",
+        "NSLocationWhenInUseUsageDescription": "Linux programs in Swipterm can access your location, including in the background."
+      }
+    }
   }
 ]

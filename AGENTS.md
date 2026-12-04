@@ -24,12 +24,17 @@
 | UTM SE | `utmapp/UTM` | `^UTM-SE\.ipa$` |
 | MeloX | `youshen2/MeloX` | `^MeloX-iOS-unsigned\.ipa$` |
 | Swipt | `swipt-automation/swipt` | `^Swipt\.ipa$` |
+| SideStore | `SideStore/SideStore` | `^SideStore\.ipa$` |
+| SayoSign | `murk-sus/SayoSign` | `^SayoSi+gn\.ipa$` |
+| AltStore | `https://cdn.altstore.io/file/altstore/apps.json` | `com.rileytestut.AltStore` |
+| IPA Decrypt | `Re13orn/IPA-Decrypt` | `^IPA-Decrypt-iOS-.*-unsigned\.ipa$` |
+| Swipterm | `swipt-automation/Swipterm` | `^Swipterm\.ipa$` |
 
 ## 文件说明
 
 - `source.json`：AltStore 读取的软件源文件。
-- `apps.json`：精选收录的上游 GitHub IPA 项目清单。
-- `scripts/update_altstore_source.py`：自动检查上游 GitHub Releases 并更新 `source.json`。
+- `apps.json`：精选收录的上游 GitHub IPA 或官方软件源项目清单。
+- `scripts/update_altstore_source.py`：自动检查上游 GitHub Releases 或官方 AltStore 源并更新 `source.json`。
 - `.github/workflows/update-source.yml`：GitHub Actions 每日定时更新任务。
 - `index.html`：GitHub Pages 首页，包含一键添加到 AltStore 的链接。
 

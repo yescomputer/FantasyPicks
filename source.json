@@ -30,7 +30,12 @@
     "com.utmapp.UTM-SE",
     "moye.MeloX",
     "org.spotube.spotube.Spotube",
-    "io.nekohasekai.swipt"
+    "io.nekohasekai.swipt",
+    "com.SideStore.SideStore",
+    "dev.murk.sayosign",
+    "com.rileytestut.AltStore",
+    "local.ipalab.app",
+    "io.nekohasekai.swipterm"
   ],
   "apps": [
     {
@@ -1854,6 +1859,161 @@
         "privacy": {
           "NSLocalNetworkUsageDescription": "Swipt connects to developer services on this device and, if you publish its API, accepts connections on the local network.",
           "NSLocationWhenInUseUsageDescription": "Swipt gets your approximate location only to keep automating this device while you use other apps or the device is locked. It doesn’t keep your location or send it anywhere."
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "com.SideStore.SideStore",
+      "versions": [
+        {
+          "version": "0.7.0-20260911.328+6032424a",
+          "buildVersion": "0700",
+          "date": "2026-09-15",
+          "localizedDescription": "## Build Info\r\n\r\nBuilt at (UTC): `Fri Sep 11 21:25:58 2026`\r\nBuilt at (UTC date): `2026-09-11`\r\nCommit SHA: `6032424a0e56c1c319762e786099bdd9186a238b`\r\nVersion: `0.7.0-20260911.328+6032424a`\r\n\r\n#### What's Changed:\r\n- **fixes for 503 during sign-in**: There were some changes from apple server side which broke 0.6.4 and prior versions and prevent them from signing into sidestore. This temporary version addresses the sign-in issue with 503 status code\r\n\r\n#### Full Changelog: [0.6.4...0.7.0-alpha](https://github.com/SideStore/SideStore/compare/0.6.4...0.7.0-alpha)\n\nUpstream release: https://github.com/SideStore/SideStore/releases/tag/0.7.0-alpha",
+          "downloadURL": "https://github.com/SideStore/SideStore/releases/download/0.7.0-alpha/SideStore.ipa",
+          "size": 27770821,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "name": "SideStore",
+      "developerName": "SideStore Team",
+      "subtitle": "无需电脑即可刷新的 iOS 侧载商店",
+      "localizedDescription": "SideStore 是基于 AltStore 分支的开源 iOS 侧载应用商店，完成首次电脑安装并配置配对文件与本地回环 VPN 后，可在设备端独立安装和刷新应用。上游因 Apple 接口变更已标注 0.6.4 及更早版本不可用，目前正式发布的最新版本为 0.7.0-alpha。本条目仅索引原作者 GitHub Releases 中发布的 SideStore.ipa。",
+      "iconURL": "https://raw.githubusercontent.com/SideStore/SideStore/0.7.0-alpha/AltStore/Resources/Icons.xcassets/AppIcon.appiconset/1024.png",
+      "tintColor": "#4185A9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.siri",
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "SideStore can use local network access to discover Bonjour (mDNS) services on your network. This is not required for core functionality."
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "dev.murk.sayosign",
+      "versions": [
+        {
+          "version": "1.3.1",
+          "buildVersion": "4",
+          "date": "2026-11-29",
+          "localizedDescription": "# SayoSign 1.3.1 — Liquid Glass + App Groups\r\n\r\nUnsigned build. Sign it before installing.\r\n\r\n- Internal version: **1.3.1 (4)**\r\n- Architecture: **arm64**\r\n\r\n## App Group Entitlements (new)\r\n\r\n- Reads `com.apple.security.application-groups` from the `.mobileprovision` Entitlements dictionary, including CMS-wrapped profiles.\r\n- Shows authorized groups in the signing screen and lets you include/exclude them, add identifiers manually, remove them, and see the selected count.\r\n- Validates the `group.com.example.shared` format and prevents duplicate identifiers.\r\n- Blocks signing while an unauthorized group is present. Manual entries never become authorized just because they were typed.\r\n- Merges the selected groups into the main app’s XML and DER entitlements from the same dictionary, without overwriting unrelated entitlements or the application identifier/keychain groups.\r\n- Preserves embedded `.appex` profiles and uses each extension’s own entitlements. Main-app groups are not copied into an extension; mismatched team/certificate/bundle IDs fail with a clear error.\r\n- CLI: repeat `-g group.com.example.shared` to select groups (`-g` replaces the profile’s list; omit it to preserve the profile’s list).\r\n\r\n## Also included in this build\r\n\r\n- Liquid Glass redesign: deep burgundy/plum palette, smoked-glass surfaces, illuminated borders, floating four-item capsule tab bar, light/dark/RTL.\r\n- Live GitHub Releases update checker with caching, release notes, publication date, IPA download link, Settings row, and a home update banner.\r\n- Reliable IPA import through the system Files picker: security-scoped/iCloud copies, multi-select, duplicate replacement by bundle ID, and clear localized errors.\r\n- Full signing experience: real engine stages and progress, success only after completion, error/retry state, and Reduce Motion support.\r\n- Signing overlay fixed to stay within the screen bounds.\r\n- Redesigned active-certificate card with a readable localized expiry, days-left counter, subtle seal artwork, and no duplicated team line.\r\n- Time-aware greeting that refreshes when the app opens and every minute.\r\n- 12 languages and Arabic RTL.\r\n\r\n## Notes\r\n\r\n- Free Apple ID profiles generally do not support App Groups.\r\n- Extension profiles must match the certificate, team, and bundle ID.\r\n\r\n\r\n\r\n# SayoSign 1.3.1 — Liquid Glass + App Groups\r\n\r\nНеподписанная сборка. Перед установкой нужно подписать.\r\n\r\n- Внутренняя версия: **1.3.1 (4)**\r\n- Архитектура: **arm64**\r\n\r\n## App Groups (новое)\r\n\r\n- Читает `com.apple.security.application-groups` из Entitlements провижена, включая CMS-wrapped профили.\r\n- Показывает авторизованные группы на экране подписи: можно включать/выключать, добавлять вручную, удалять и видеть количество выбранных.\r\n- Проверяет формат `group.com.example.shared` и не даёт создавать дубликаты.\r\n- Блокирует подпись, если присутствует несанкционированная группа. Ручные записи не становятся авторизованными просто потому, что их ввели.\r\n- Мержит выбранные группы в XML и DER entitlements главного приложения, не перезаписывая остальные entitlements, application-identifier и keychain-groups.\r\n- Сохраняет встроенные `.appex` профили и использует собственные entitlements каждого расширения. Группы главного приложения в расширения не копируются; несовпадение team/certificate/bundle ID выдаёт понятную ошибку.\r\n- CLI: повторяйте `-g group.com.example.shared` для выбора групп (`-g` заменяет список из профиля; если не указывать — сохраняется список из профиля).\r\n\r\n## Также в этой сборке\r\n\r\n- Liquid Glass редизайн: глубокая burgundy/plum палитра, smoked-glass поверхности, подсветка краёв, floating capsule tab bar, светлая/тёмная тема и RTL.\r\n- Живая проверка обновлений с GitHub Releases (кэширование, release notes, дата, ссылка на IPA, строка в Settings и баннер на главном экране).\r\n- Нормальный импорт IPA через системный Files: security-scoped/iCloud копи\n\n…",
+          "downloadURL": "https://github.com/murk-sus/SayoSign/releases/download/1.3.1/SayoSiign.ipa",
+          "size": 6041991,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "name": "SayoSign",
+      "developerName": "murk-sus",
+      "subtitle": "设备端 IPA 签名与插件注入工具",
+      "localizedDescription": "SayoSign 是一款开源的 iOS 设备端 IPA 签名工具，支持使用 .p12 证书或 Apple ID 签名、插件注入与离线安装。Apple ID 签名及本机安装需按上游说明开启开发者模式并完成配对。本条目仅索引原作者 GitHub Releases 中发布的 IPA。",
+      "iconURL": "https://raw.githubusercontent.com/murk-sus/SayoSign/1.3.1/docs/assets/icon.png",
+      "tintColor": "#4185A9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "SayoSign runs a tiny server on this iPhone to install signed apps and to pair with this iPhone in Developer Mode."
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "com.rileytestut.AltStore",
+      "versions": [
+        {
+          "version": "2.3.3",
+          "buildVersion": "75",
+          "date": "2026-11-09",
+          "localizedDescription": "This update fixes the 415 error when sideloading and refreshing apps.\n\n⚠️ You may need to manually install this update by re-installing AltStore with AltServer. You do NOT need to delete AltStore first.\n\nUpstream source: https://cdn.altstore.io/file/altstore/apps.json",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_3.ipa",
+          "size": 40615381,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "name": "AltStore",
+      "developerName": "Riley Testut",
+      "subtitle": "非越狱 iOS 第三方应用商店",
+      "localizedDescription": "AltStore 是一款面向非越狱 iOS 设备的开源替代应用商店，支持通过 AltServer 或 Remote AltServer 安装与刷新自签名应用。首次安装及部分更新可能需要通过电脑端 AltServer 完成。本条目仅索引官方软件源（altstore.io）中发布的稳定版 AltStore Classic IPA。",
+      "iconURL": "https://user-images.githubusercontent.com/705880/65270980-1eb96f80-dad1-11e9-9367-78ccd25ceb02.png",
+      "tintColor": "#4185A9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.siri",
+          "com.apple.security.application-groups",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "AltStore uses the local network to find and communicate with AltServer."
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "local.ipalab.app",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "11",
+          "date": "2026-12-02",
+          "localizedDescription": "# IPA Decrypt · macOS 1.2.2 / iOS 1.1.1\n\n## macOS 1.2.2 (build 14)\n\n- Fix App Store SMS verification. The previous path requested an SMS challenge through a separate GrandSlam session, then submitted that code to a different pending Store login.\n- Add an App Store SMS option before sign-in. It completes the SMS challenge on a persistent AppleAuth device, establishes the PET-backed Mac Store session on the same device context, and imports that session into the existing download, version-history and licensing engine.\n- Keep trusted-device sign-in unchanged.\n- Redesign Mac account management. Account rows and the sign-in form are separate steps, verification methods use an explicit segmented control, and errors, diagnostics and session settings have dedicated sections.\n\n## macOS 1.2.1 (build 13)\n\n- Fix valid IPAs whose empty ZIP directory entries carry compressed metadata. The previous helper stopped with `zip: write to directory` after the FairPlay model had already matched and page decryption was ready.\n- Rewrite metadata-only directory entries while preserving the existing handling for regular files and empty directory markers.\n- Verified against matching local and TestFlight IMBX packages and an Xfinity package: all completed with `complete=true` and `plaintext_verified=true`.\n- Full Go tests, vet, race tests, the offline source suite, packaged-app signature checks and launch smoke tests pass.\n\n## iOS 1.1.1 (build 11)\n\n- Use the TCI interpreter for the native App Store engine, removing its need for dynamic executable memory and addressing the known permission-switch crash path in #3 and startup failure in #4.\n- Bundle and verify seven pinned native resources; first sign-in no longer extracts them from an Apple restore image on the device.\n- Distinguish missing, corrupt or unreadable resources and individual SAP setup/signing failures.\n\nThe maintainer confirmed successful sign-in in iAppVM. Cold-start resource loading, no-account provisioning, SAP signing, executable-memory denial regression and package checks passed. The original LCSign / TrollStore device configurations, downloads and decryption still require separate acceptance.\n\n## 中文\n\niOS 登录引擎改用无需动态可执行内存的 TCI 解释器，并随包提供、校验原生登录资源。改进首次登录兼容性及资源／SAP 错误诊断。维护者已确认 iAppVM 可以登录；原 issue 中的 LCSign／TrollStore 真机组合及完整下载、解密仍待回测。\n\n## Downloads / 下载\n\n- `IPA-Decrypt-iOS-1.1.1-unsigned.ipa` — iOS 16+; install using a signing or installation method supported by your device.\n- `IPA-Decrypt-macOS-1.2.2-arm64.dmg` — Apple Silicon, macOS 15+. Ad-hoc signed, not notarized.\n- `IPA-Decrypt-source.zip` and `SHA256SUMS` included. Generated runtime resources must be prepared when building from source; see the build guide.\n\nThe iOS asset is byte-for-byte identical to the build 11 compatibility package tested by the maintainer. The Mac package contains the ZIP-directory decryption fix validated against the maintainer's local data.\n\n\nUpstream release: https://github.com/Re13orn/IPA-Decrypt/releases/tag/v1.2.3",
+          "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.3/IPA-Decrypt-iOS-1.1.1-unsigned.ipa",
+          "size": 100153769,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "name": "IPA Decrypt",
+      "developerName": "Re13orn",
+      "subtitle": "App Store 与 TestFlight IPA 下载解密",
+      "localizedDescription": "IPA Decrypt 支持下载并解密 App Store（含历史版本）与 TestFlight 应用，并可导入、解密和导出本地 IPA 或通过局域网分享。iOS 端解密需要自行导入匹配的 16 字节 FairPlay 凭据（credential.bin 或十六进制文本，Mac 本机模型格式不可直接导入 iOS），且 TestFlight 协议可能受 Apple 服务调整影响。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+      "iconURL": "https://raw.githubusercontent.com/Re13orn/IPA-Decrypt/v1.2.3/apps/ios/App/Assets.xcassets/AppIcon.appiconset/Icon.png",
+      "tintColor": "#4185A9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "允许同一局域网内的设备通过浏览器下载你选择分享的 IPA。"
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "io.nekohasekai.swipterm",
+      "versions": [
+        {
+          "version": "0.1.1",
+          "buildVersion": "40",
+          "date": "2026-12-04",
+          "localizedDescription": "* Add native kernel support\n* Add container port forwarding panel\n* Restyle sidebar and toolbar to match terminal theme\n* Show color swatches in theme picker\n* Fixes and improvements\n\nUpstream release: https://github.com/swipt-automation/Swipterm/releases/tag/v0.1.1",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.1.1/Swipterm.ipa",
+          "size": 27280850,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "name": "Swipterm",
+      "developerName": "nekohasekai",
+      "subtitle": "Linux 环境与 Ghostty 终端",
+      "localizedDescription": "Swipterm 是一款面向 iOS 的 Linux 环境与基于 libghostty 的原生终端，支持运行标准 ARM64 Linux 内核及内置或自定义 rootfs，无需 JIT 即可流畅运行，侧载版可通过 Swipt 自动启用原生 ARM64 JIT。支持通过低精度定位维持后台运行（swipterm caffeinate）。本条目仅索引原作者 GitHub Releases 中发布的稳定版 Swipterm.ipa。",
+      "iconURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.1.1/icon.png",
+      "tintColor": "#4185A9",
+      "category": "developer",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Linux programs in Swipterm can connect to devices on your local network and accept connections from them.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "Linux programs in Swipterm can access your location, including in the background.",
+          "NSLocationWhenInUseUsageDescription": "Linux programs in Swipterm can access your location, including in the background."
         }
       }
     }
