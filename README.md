@@ -12,7 +12,7 @@ https://yescomputer.github.io/FantasyPicks/source.json
 
 ## 收录应用
 
-当前收录 85 个应用，IPA 直接链接到原作者 GitHub Releases 或官方软件源。
+当前收录 86 个应用，IPA 直接链接到原作者 GitHub Releases 或官方软件源。
 
 | 方向 | 应用 |
 | --- | --- |
@@ -21,7 +21,7 @@ https://yescomputer.github.io/FantasyPicks/source.json
 | AI | Kelivo、Off Grid AI、Conduit、Poki、Luker、OpenCode Mobile |
 | 社区 | FluxDO、v2Explore、Bangumi、知乎--、TiebaPure、虎扑X、Voyager、Hackers |
 | 工具 | Feather、Ksign、SayoSign、Reynard Browser、iTorrent、qBitControl、Gopeed、FluxDown、LiveContainer、StikDebug、Swipt、SideStore、AltStore、Clip、IPA Decrypt、Swipterm、LinuxRunner、LinPad、ServerBox、Code App、Tamio、Open Screen Sharing、Airhand、OpenParsec、Nyxian、MiniWatts、Saber、文析助手、BeeCount |
-| 模拟器与游戏 | PPSSPP、Delta、Manic EMU、Provenance、SameBoy、UTM SE、Andarium、Husk、Henge、S2Arm、osu!lazer、VCMI |
+| 模拟器与游戏 | PPSSPP、Delta、Manic EMU、Provenance、SameBoy、UTM、UTM SE、Andarium、Husk、Henge、S2Arm、osu!lazer、VCMI |
 
 完整上游与资产匹配规则见 [apps.json](apps.json)，具体版本和最低系统要求见 [source.json](source.json)。
 
@@ -36,7 +36,7 @@ https://yescomputer.github.io/FantasyPicks/source.json
 - IPA Decrypt 的 iOS 版解密需要自行导入匹配的 16 字节 FairPlay 凭据（Mac 本机模型格式不可直接导入 iOS），TestFlight 下载依赖非公开协议，受 Apple 服务调整影响。
 - Swipterm、LinuxRunner、LinPad 均支持在非越狱设备运行 Linux 环境，其中 LinPad（约 608 MB）面向 iPad 窗口化桌面；侧载版可分别配合 Swipt、内置配对 JIT 或 StikDebug 启用原生 ARM64 JIT。
 - Nyxian 需 iOS 18+ 并按上游说明配置证书；Poki 需 iOS 18+；DouDuo、Hackers 需 iOS 26.0+；FluxDown 需 iOS 26.1+；虎扑X 需 iOS 26.5+；EhPanda 当前版本需 iOS 27.0+。
-- PPSSPP、Manic EMU（SideloadJIT 版）、Husk 的 JIT 为可选或进阶加速能力；Henge 运行 macOS 需要 JIT 与系统镜像；UTM SE 无需 JIT，但解释执行性能有限；S2Arm 需要 iOS 18+；Provenance（约 1.0 GB）、Code App（约 370 MB）安装包体积较大；游戏文件、ROM、原版数据与系统镜像均由用户自行准备。
+- PPSSPP、Manic EMU（SideloadJIT 版）、Husk 的 JIT 为可选或进阶加速能力；UTM 标准版与 Henge 需要配合 JIT（如 StikDebug）运行；UTM SE 无需 JIT，但解释执行性能有限；S2Arm 需要 iOS 18+；Provenance（约 1.0 GB）、Code App（约 370 MB）安装包体积较大；游戏文件、ROM、原版数据与系统镜像均由用户自行准备。
 - Andarium 来自 `imxieyi/Kernarium`，需要 iOS 26 或更高版本（安装包约 1.2 GB）；免费 Apple ID 侧载建议保留 Increased Memory Limit 权限（AltStore 2.2+ 支持），JIT 为可选能力并可通过 StikDebug 启用。
 - 本源直接引用上游 IPA，默认不收录依赖 `NetworkExtension`（免费 Apple ID 无法签署）的 VPN/代理类客户端及巨魔/越狱独占工具；安装后的扩展和系统能力取决于设备、系统版本及签名方式。
 

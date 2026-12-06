@@ -398,6 +398,40 @@
     }
   },
   {
+    "name": "UTM",
+    "github": "utmapp/UTM",
+    "assetRegex": "^UTM\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "UTM",
+    "subtitle": "支持 JIT 加速的开源虚拟机",
+    "description": "UTM 是一款基于 QEMU 的开源 iOS 虚拟机，支持运行 Windows、Linux 与各类桌面系统；普通侧载需配合 StikDebug 等工具启用 JIT 加速，系统镜像需由用户自行准备。本条目仅索引原作者 GitHub Releases 中发布的标准版 UTM.ipa，与 UTM SE 独立并存。",
+    "iconURL": "https://raw.githubusercontent.com/utmapp/UTM/v5.0.9-2/Platform/Assets.xcassets/AppIcon.appiconset/Icon.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.developer.kernel.extended-virtual-addressing",
+        "com.apple.developer.kernel.increased-memory-limit",
+        "com.apple.private.hypervisor",
+        "com.apple.private.iokit.IOServiceSetAuthorizationID",
+        "com.apple.private.memorystatus",
+        "com.apple.security.exception.iokit-user-client-class",
+        "com.apple.system.diagnostics.iokit-properties",
+        "com.apple.vm.device-access",
+        "dynamic-codesigning",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "The virtual machine may access the local network. UTM may also use the network to communicate with local servers.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "UTM requests location data periodically to ensure the system keeps the background process active. Location data will never leave the device.",
+        "NSLocationAlwaysUsageDescription": "UTM requests location data periodically to ensure the system keeps the background process active. Location data will never leave the device.",
+        "NSLocationWhenInUseUsageDescription": "UTM requests location data periodically to ensure the system keeps the background process active. Location data will never leave the device.",
+        "NSMicrophoneUsageDescription": "Permission is required for any virtual machine to record from the microphone."
+      }
+    }
+  },
+  {
     "name": "MeloX",
     "github": "youshen2/MeloX",
     "assetRegex": "^MeloX-iOS-unsigned\\.ipa$",
