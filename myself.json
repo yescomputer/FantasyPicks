@@ -1,0 +1,590 @@
+{
+  "name": "FantasyPicks Myself",
+  "identifier": "io.github.kida-mnesia.FantasyPicks.myself",
+  "iconURL": "https://github.com/yescomputer.png",
+  "tintColor": "#4185A9",
+  "featuredApps": [
+    "com.example.piliplus",
+    "com.xycz.simple-live",
+    "io.github.haukuen.venera",
+    "io.nekohasekai.swipt",
+    "app.aidoku.Aidoku",
+    "thewonderofyou.Feather",
+    "moye.MeloX"
+  ],
+  "apps": [
+    {
+      "bundleIdentifier": "com.example.piliplus",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "buildVersion": "5655",
+          "date": "2026-11-14",
+          "localizedDescription": "支持管理粉丝勋章\r\n支持进入直播间自动佩戴对应粉丝牌，默认关\r\n动态支持查看全文 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/3420#issuecomment-6716986635\r\n支持更新已缓存视频的合集信息\r\n支持缓存/更新视频字幕、分段信息、音量均衡信息\r\n支持桌面端推荐 #3463 by @liaolon\r\n直播画中画、媒体通知添加刷新、弹幕显示按钮\r\n直播支持上报心跳、观看直播增加亲密度 #2073\r\n楼中楼评论支持线程式显示、保存评论链 #3351 by @My-Responsitories\r\n\r\n修复 bug\r\n修复音视频音频焦点问题 #2702\r\n修复部分视频评论显示不全 #3504\r\n修复私信失效卡片显示 #3481 by @HChaZZY\r\n修复动态详情页刷新指示器 #3477 by @PYH0809\r\n修复 iOS 登录验证码验证 #3484 by @ngbyspy\r\n修复 iOS 直播全屏底部边距 #3499 by @freejool\r\n修复 #3553 by @Tobiichi-Origuchi\r\n修复乐播旧控制地址导致的投屏失败 #3507 by @TG-Twilight\r\n修复 niri 退出画中画导致鼠标操作异常 #3471 by @Tobiichi-Origuchi\r\n修复播放器音量超过 100% 后的削波失真 #3448 by @No-World co-by @My-Responsitories\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.1",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1%2B5655.ipa",
+          "size": 25053075,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.2.0",
+          "buildVersion": "5598",
+          "date": "2026-11-03",
+          "localizedDescription": "更新投屏依赖 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/2680#issuecomment-6597938908\r\n修复部分视频评论显示不全 #3458\r\n修复播放课堂视频 #3454 by @ucxn\r\n修复 macOS 关闭系统标题栏后无法拖动 #3453 by @NalCol\r\n修复点赞弹幕跳转未留提前量，导致跳转到弹幕时无法加载 #3459 by @Rim-World\r\nChromeOS(ARC) 上不再主动请求屏幕方向，由系统决定窗口方向 #3406 co-by @selcarpa\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.0.2",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0.2/PiliPlus_ios_2.2.0%2B5598.ipa",
+          "size": 24933082,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.2.0",
+          "buildVersion": "5580",
+          "date": "2026-11-01",
+          "localizedDescription": "设置选项调整\r\n支持切换`番剧`/`剧集` PV\r\npgc/pugv api 迁移至 ogv\r\n`我的订阅`详情默认倒序显示\r\n相关推荐过滤屏蔽黑名单 #3276\r\n用户主页支持显示粉丝勋章 #3202\r\n键盘方向键支持长按持续回退 #3379\r\n同步空降助手新片段类型`惊吓` #3368\r\n桌面端进度条支持鼠标悬停预览视频画面\r\n增加桌面端视频底栏时长字体大小 #3372\r\n增加滚轮调节音量开关 #3340 by @Hdy08\r\n侧边栏支持隐藏文字 #3343 by @illumiat\r\n支持`,`/`.`键逐档切换倍速 #3294 by @lzblack\r\n重构 Linux 内嵌 WebView #3423 by @moluopro\r\nLinux 构建依赖调整 #3277 by @Tobiichi-Origuchi\r\nLinux 支持多媒体控制 #3355 by @Tobiichi-Origuchi\r\nLinux 支持检测网络类型 #3164 #3374 by @Tobiichi-Origuchi\r\n`我的`页面支持显示`观看记录`、`稍后再看`、`我的订阅`\r\n支持自定义`buvid` #3253 #3349 co-by @My-Responsitories\r\n缓存面板支持选择音质，修复音质选取问题 #3309 co-by @azkbzxf\r\n支持导出/导入所有数据到压缩包 #3248 by @nlsdt #3313 by @My-Responsitories\r\n其他调整 #3349 by @My-Responsitories\r\n构建脚本不再改写用户的全局 Git 配置 #3360 by @AmCh-Q\r\n\r\n适配更多专栏类型\r\n支持显示 UP 专栏文集 #3316\r\n\r\n首页直播置顶分类标签 #3363\r\n增加全屏 SC 是否显示/不透明度/缩放设置\r\n直播与视频的缓冲区大小区分开 #3308 by @azkbzxf\r\n\r\n支持查看折叠评论 #2391\r\n动态/视频评论 Scheme 改为跳转源页面后定位评论\r\n增加过滤复制视频介绍评论选项 #3312 by @My-Responsitories\r\n增加屏蔽`@`类型评论选项 #2808 #3241 co-by @My-Responsitories\r\n\r\n修复 bug\r\n修复 #3323 #3385\r\n修复专栏跳转评论后内容倒序显示 #3289\r\n修复长用户名被截断 #3359 by @ChenPeeer\r\n修复安卓启动时状态栏颜色 #3332 by @EX3124\r\n修复 Wayland 硬解黑屏 #3261 by @FeiLiuEM\r\n修复 pgc/pugv 分享链接 #3291 by @Starfallan\r\n修复安卓 17 投屏 #2897 #3365 by @TG-Twilight\r\n修复迁移托盘依赖 Linux 菜单显示问题 #3263 by @FeiLiuEM\r\n修复保留 Akamai 原始播放链接及签名参数 #3380 by @aierlma\r\n修复 OriginOS(vivo) 音量条无法二次按下自动收起 #3373 by @SekiBankiYa\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.0",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.0/PiliPlus_ios_2.2.0%2B5580.ipa",
+          "size": 24921912,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.6",
+          "buildVersion": "5472",
+          "date": "2026-10-10",
+          "localizedDescription": "专栏支持跳转至评论 #3213\r\n其他调整 #3208 by @My-Responsitories\r\n\r\n修复 bug\r\n修复搜索风控验证 #3106\r\n修复窗口大小变化时图片闪烁 #2685\r\n修复安卓视频暂停时画面裁切问题 #3034 by @Hdy08\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.1.6.2",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.6.2/PiliPlus_ios_2.1.6%2B5472.ipa",
+          "size": 24353925,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.6",
+          "buildVersion": "5471",
+          "date": "2026-10-10",
+          "localizedDescription": "专栏支持跳转至评论 #3213\r\n其他调整 #3208 by @My-Responsitories\r\n\r\n修复 bug\r\n修复搜索风控验证 #3106\r\n修复窗口大小变化时图片闪烁 #2685\r\n修复安卓视频暂停时画面裁切问题 #3034 by @Hdy08\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.1.6.1",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.6.1/PiliPlus_ios_2.1.6%2B5471.ipa",
+          "size": 24353584,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.6",
+          "buildVersion": "5453",
+          "date": "2026-10-05",
+          "localizedDescription": "支持离线合集归档\r\n支持离线/更新空降片段\r\n添加视频过滤作用域详情\r\n支持切换`番剧`/`剧集`季度\r\n支持横屏时在侧栏显示`番剧`列表\r\n直播聊天显示`主播`标识 #3156\r\n直播聊天只显示点亮的牌子 #3155\r\n用户未直播时在主页显示入口按钮 #3033\r\n从视频切到直播不影响视频倍速 #3112\r\n支持转发同时评论 #3135\r\n@ 用户时置顶被`回复`/`转发`用户 #3123\r\n视频控制栏控件溢出处理 #3085\r\n添加英文文档 #3131 by @maoawa\r\n桌面端画中画记忆窗口位置大小 #2997\r\n收藏夹已满且未收藏时禁用选中 #3113\r\niOS 支持系统 PIP #3160 by @AotianNeo\r\n黑名单屏蔽扩展本地屏蔽，增加过滤搜索、评论\r\n支持按 `Enter` 保存截图 #3101 by @403bug\r\n支持从媒体会话向前/后跳转音视频 #2964 co-by @silverwolf-lv9999\r\n\r\n修复弹幕速度 #3136\r\n修复收藏夹视频跳转 #3137\r\n修复下滑关闭侧栏主页 #3160\r\n修复触控板浏览图片 https://github.com/bggRGjQaUbCoE/PiliPlus/issues/183#issuecomment-5976539299\r\n修复 Windows 26H2 任务栏不在底部时，退出全屏出现窗口偏移 #2901\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.1.6",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.6/PiliPlus_ios_2.1.6%2B5453.ipa",
+          "size": 24083344,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.5",
+          "buildVersion": "5410",
+          "date": "2026-09-25",
+          "localizedDescription": "支持自定义主题颜色 #3009\r\n综合搜索用户过滤黑名单 #3043\r\n可复制文本工具栏默认添加站内搜索按钮 #2984\r\n支持保存 SC 为图片 co-by @My-Responsitories\r\n支持 Windows deeplink #2673 by @HChaZZY\r\n支持 Linux deeplink #2931 by @Tobiichi-Origuchi\r\n降低桌面端 PIP 大小限制 #2735 #2982 by @Aclguh\r\n桌面端支持保存全部图片 #2920 #2983 by @My-Responsitories\r\nLinux 支持内嵌 WebView #3014 #3016 by @Tobiichi-Origuchi co-by @My-Responsitories\r\n其他调整 #2962 #3025 #3027 by @My-Responsitories\r\n\r\n修复分 P 视频链接 #2963\r\n修复滑动快进/退震动失效 #2966\r\n修复小窗模式下画面被 SC 遮挡 #3005\r\n修复无痕模式出现直播入场提示 #2971\r\n修复多次点击截图保存退出视频页面 #3017\r\n修复更新媒体通知、后台连播 #2761 #2943\r\n修复 iOS 静音模式下偶发视频无声修复 #3039 @sounfury\r\n修复部分安卓无法登录 #2930 #3063 by @Tobiichi-Origuchi\r\n修复 macOS 切换全屏控件无法点击 #2917 #2976 by @milk2715093695\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.1.5",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.5/PiliPlus_ios_2.1.5%2B5410.ipa",
+          "size": 23999265,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.4",
+          "buildVersion": "5348",
+          "date": "2026-09-13",
+          "localizedDescription": "增加综合搜索\r\n收藏页支持切换页码为倒序\r\n重构定位视频加载前页视频逻辑\r\n支持分开查看动态`赞`与`转发`详情\r\n收藏夹`复制`/`移动`视频时保持顺序 #2850\r\n其他调整 #2889 by @My-Responsitories\r\n播放器优化 #2873 by @My-Responsitories\r\n支持点击动态/评论表情显示 Tooltip，默认关 #2918\r\n\r\n修复 #2892 #2899 #2909 #2949 #2950 #2956\r\n修复 #2882 by @Tobiichi-Origuchi\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.1.4",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.4/PiliPlus_ios_2.1.4%2B5348.ipa",
+          "size": 23983183,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.3",
+          "buildVersion": "5315",
+          "date": "2026-09-05",
+          "localizedDescription": "限制直播聊天缓存条目\r\n音频播放页配置音量均衡 #2598 by @Eazed-Yu\r\n限制离线弹幕下载并发 #2800 by @KIDA-MNESIA\r\n关注分组支持切换排序方式 #2772 co-by @defghy\r\nLinux 支持 WebView #2843 by @Tobiichi-Origuchi\r\n支持显示定时关闭剩余时间 #2461 co-by @SXP-Simon\r\n更新直播弹幕屏蔽页面，实现直播弹幕屏蔽 #2821 by @Starfallan\r\niOS 设置 `ITSAppUsesNonExemptEncryption` 属性 #2789 by @maoawa\r\n评论输入框增加 LaTeX 公式转 Unicode 开关 #2792 by @milk2715093695\r\n修复部分视频画质切换问题 #2810 #2828 by @TomorrowX6 co-by @My-Responsitories\r\n\r\n优化字体自重 #2787 by @My-Responsitories\r\n优化/修复账号逻辑 #2794 #2797 by @KIDA-MNESIA #2817 by @My-Responsitories\r\n\r\n修复 #2709 #2816 #2836 #2837\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.1.3.1",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.3.1/PiliPlus_ios_2.1.3%2B5315.ipa",
+          "size": 23970852,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.2",
+          "buildVersion": "5281",
+          "date": "2026-08-30",
+          "localizedDescription": "修复 bug\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.1.2.3",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.2.3/PiliPlus_ios_2.1.2%2B5281.ipa",
+          "size": 23936722,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.2",
+          "buildVersion": "5255",
+          "date": "2026-08-26",
+          "localizedDescription": "支持加载 `bcc` 格式字幕 #2705\r\n播放器启用自动重连 #2446 by @AlinJiang\r\n安卓支持允许三方 APP 访问私有存储，默认关\r\n支持复制设备信息 #2688 by @My-Responsitories\r\n调整部分设置选项界面 #2683 by @My-Responsitories\r\n\r\n修复 #2697 by @My-Responsitories\r\n修复 #2637 #2638 #2647 #2671 #2692\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.1.2.1",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.2.1/PiliPlus_ios_2.1.2%2B5255.ipa",
+          "size": 23937413,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.2",
+          "buildVersion": "5241",
+          "date": "2026-08-24",
+          "localizedDescription": "支持设置蜂窝网络解码格式 #2571 by @ucxn\r\n合并字体设置 #2611 by @My-Responsitories\r\n增加楼中楼评论排序设置 #2655 by @Meteor-3\r\nmacOS Command+R 刷新推荐 #2537 by @xiejiaxue\r\nAndroid、Windows、Linux 支持从已安装字体中选择字体 #2611 by @My-Responsitories\r\n\r\n修复部分安卓无法播放 #2631 #2642\r\n修复账号退出逻辑 #2666 by @KIDA-MNESIA\r\n修复导入设置 WebDav 配置未更新 #2667 by @KIDA-MNESIA\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.1.2",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.2/PiliPlus_ios_2.1.2%2B5241.ipa",
+          "size": 23940004,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.1",
+          "buildVersion": "5231",
+          "date": "2026-08-22",
+          "localizedDescription": "自定义定时关闭时长改为滑动选择 #2632\r\n\r\n修复 #2631 #2636\r\n修复 #1967 #2634 by @My-Responsitories\r\n修复复制 VideoTrack 信息 #2633 by @My-Responsitories\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.1.1.2",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.1.2/PiliPlus_ios_2.1.1%2B5231.ipa",
+          "size": 23906848,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.1.0",
+          "buildVersion": "5109",
+          "date": "2026-07-12",
+          "localizedDescription": "支持评论区投票\r\n支持显示话题折叠内容\r\n支持显示动态`赞与转发`详情\r\n动态支持点击评论按钮直达评论区\r\n专栏支持跨行复制 #2437 by @My-Responsitories\r\n视频字幕支持未登录使用 #2426 by @My-Responsitories\r\n支持导出 `vtt`、`srt` 格式字幕 co-by @My-Responsitories\r\n解码格式设置改为多选 #2426 by @My-Responsitories #2444 co-by @Starfallan\r\n其他调整 #2426 by @My-Responsitories\r\n\r\n界面优化\r\n调整默认滑动弹簧系数\r\n安卓硬解优先使用 `mediacodec` \r\nLinux 构建优化 #2441 by @VillagerTom\r\n\r\n修复桌面端富文本选中编辑\r\n修复 bug\r\n\r\n其他调整\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.1.0",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.1.0/PiliPlus_ios_2.1.0%2B5109.ipa",
+          "size": 23440601,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.0.9",
+          "buildVersion": "5051",
+          "date": "2026-06-13",
+          "localizedDescription": "修复 bug\r\n其他调整 #2404 by @My-Responsitories\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.0.9.2",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.0.9.2/PiliPlus_ios_2.0.9%2B5051.ipa",
+          "size": 23393835,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.0.9",
+          "buildVersion": "5047",
+          "date": "2026-06-12",
+          "localizedDescription": "直播支持切换线路\r\n桌面端支持自定义最大音量 #2199\r\n移动端支持设置播放器音量 #2358\r\n优化视频字幕、截图 #2364 by @My-Responsitories\r\n音乐页面显示全部标签 #2363 by @My-Responsitories\r\n支持自定义播放缓存大小、缓存时长 #2370 by @My-Responsitories\r\n\r\n修复 #2342 #2350 #2351 #2386\r\n修复桌面端富文本输入 #2123 #2215 #2300\r\n修复安卓端验证码窗口显示 #2341 by @My-Responsitories\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.0.9.1",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.0.9.1/PiliPlus_ios_2.0.9%2B5047.ipa",
+          "size": 23386570,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.0.9",
+          "buildVersion": "5046",
+          "date": "2026-06-12",
+          "localizedDescription": "直播支持切换线路\r\n桌面端支持自定义最大音量 #2199\r\n移动端支持设置播放器音量 #2358\r\n优化视频字幕、截图 #2364 by @My-Responsitories\r\n音乐页面显示全部标签 #2363 by @My-Responsitories\r\n支持自定义播放缓存大小、缓存时长 #2370 by @My-Responsitories\r\n\r\n修复 #2342 #2350 #2351 #2386\r\n修复桌面端富文本输入 #2123 #2215 #2300\r\n修复安卓端验证码窗口显示 #2341 by @My-Responsitories\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.0.9",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.0.9/PiliPlus_ios_2.0.9%2B5046.ipa",
+          "size": 23388750,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.0.8",
+          "buildVersion": "5024",
+          "date": "2026-06-06",
+          "localizedDescription": "增加私信消息点击范围 #2292\r\n\r\n修复专栏解析\r\n修复 #2295 #2308\r\n修复界面缩放时无法显示滚动弹幕 #2305\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.0.8.1",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.0.8.1/PiliPlus_ios_2.0.8%2B5024.ipa",
+          "size": 23460325,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "name": "PiliPlus",
+      "developerName": "bggRGjQaUbCoE",
+      "subtitle": "第三方哔哩哔哩客户端",
+      "localizedDescription": "PiliPlus 是一个第三方哔哩哔哩客户端。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+      "iconURL": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+      "tintColor": "#4185A9",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "bundleIdentifier": "com.xycz.simple-live",
+      "versions": [
+        {
+          "version": "1.13.4",
+          "buildVersion": "11304",
+          "date": "2026-11-29",
+          "localizedDescription": "# Simple Live v1.13.4 更新速览\r\n\r\n更新日期：2026-11-29\r\n\r\n本版主题：IPTV跨源聚合与多线路播放、全量公开源扩容、自定义分区管理（社区贡献）、IPTV播放稳定性与加载速度优化、探活体系与频道排序优化、主页底栏与平台标签显隐自定义（社区贡献）、移动端安全区域适配、Android 快速切房稳定性、Windows 播放兼容性设置、平板横屏灰屏修复、抖音画质修复。\r\n\r\n## IPTV 功能全面升级\r\n> [!IMPORTANT]\r\n> \r\n> 注意，不接受IPTV源任何形式的关于不稳定的issue和Discussion，仅支持PR提交\r\n> 另外你可以自定义/自建你自己的IP源.\r\n\r\n- 移除原 12 个频道的精选源，接入 4 个社区稳定公开源，频道扩容至 400+，覆盖央视、卫视、体育、电影及全国各省市地方频道。\r\n- 自动拆分地方频道到对应省份分组，无需手动整理；多源多镜像自动容灾，5 秒超时自动切换，加载页显示完整进度提示。\r\n- 账号管理页新增源开关，支持自由启用/禁用预置源，状态持久化，强制保留至少 1 个启用源。\r\n- 修复横向选择条无法滑动问题，全平台支持手动滚动，选中项自动平滑居中，桌面端适配鼠标滚轮与拖动。\r\n- 完整保留源作者公告、赞助频道与官方提示，文档标注所有源作者、项目地址与版权声明；自动兼容系统代理。\r\n- 保留频道搜索、收藏、上下切台、配置备份等原有能力。\r\n- 修复双击全屏失效，桌面端仅顶部栏可拖动窗口，播放器手势正常；全链路展示频道所属源名称。\r\n- 央视频道、卫视频道固定置顶，打开即可看到核心央视频道；新增支持自定义命名的用户自建源，账号管理统一管理。\r\n- 跨启用源同名频道自动聚合，每个频道明确列出所有支持的具体源名称与线路数，彻底移除模糊源表述。\r\n- 播放器支持无缝线路切换，内置线路选择列表；完整对齐普通直播控件，包含音量调节、上下切台、完整手势与控制栏。\r\n- 账号管理页展示每个源全部镜像实际链接，支持一键复制；频道页新增手动刷新入口。\r\n- IPTV收藏支持远程同步，可完整还原到对应源的对应频道，支持覆盖/合并导入。\r\n\r\n## 自定义分区管理（社区贡献）\r\n\r\n- 分类页新增自定义分区：直播间链接、分享口令、分区网页链接或手动填写均可添加，抖音分区 ID 自动规范化。\r\n- 分类顶部聚合「自定义分区」分组，支持置顶、编辑、删除与 JSON 导入导出；直播间、子分区页可一键固定当前分区。\r\n- 接入配置包备份与 WebDAV 同步（「同步自定义分区」开关，默认开启）；无图标分区显示关键词绘制的默认图标。\r\n- TV 端分类页同步展示；修复抖音、斗鱼分区识别的接口兼容问题（PR #175，感谢 @unifan）。\r\n- 分区解析加固：抖音分区 ID 须为纯数字、B 站分区链接校验路径合法性，异常输入不再误识别。\r\n\r\n## IPTV 播放稳定性与加载速度\r\n\r\n- 修复 Windows 端 IPTV 频道页顶部出现灰色条块的问题（刷新按钮提示缺少响应式数据依赖导致页面异常）。\r\n- 播放失败或反复缓冲自动切换同频道下一条可用线路，全部线路不可用才提示；TV 端补齐缓冲自动重试。\r\n- 多源并行拉取，首次加载耗时降为最慢单源；频道数据本地缓存，冷启动秒开，源站全部不可达时沿用上次缓存不白屏。\r\n- 线路状态检测结果缓存并去重，进页不再大量重复探测；镜像源重复线路不再重复展示。\r\n- 音量增强开关对 IPTV 生效（最高 300%）；切台优先使用上次手动选择的线路源，线路弹窗显示红黄绿状态。\r\n- 播放器先开播后加载节目单（EPG），加载失败有明确提示；XMLTV 时间解析容错，坏节目不再拖垮整份节目单。\r\n- 修复分组排序比较器不自洽的问题，分组排序结果更稳定。\r\n\r\n## 主页底栏与平台标签显隐（社区贡献）\r\n\r\n- 「主页设置」每行新增显示开关，底栏入口与平台标签均可单独隐藏，排序与显隐即时生效，无需重启。\r\n- 「我的」固定可见，平台至少保留一个（隐藏最后一个时弹窗提示），异常配置自动恢复；隐藏仅作用于首页/分类/搜索，关注页不受影响。\r\n- 排序键跨版本兼容：降级回旧版本不再出现启动灰屏崩溃，降级期间在旧版本里调整过的顺序重新升级后自动保留（PR #176，感谢 @zhonglixun）。\r\n\r\n## 移动端显示适配\r\n\r\n- 修正可能截短 Pixel 等挖孔屏顶部安全区域的兼容处理，保留系统真实的状态栏、导航栏及横屏挖孔区域。\r\n- 设置 → 外观设置，新增顶部、底部额外留白，各 0–80dp，默认 0，支持一键恢复自动。\r\n- 调整只保存在本设备，不随备份或同步迁移；普通页面生效，全屏、画中画及小窗单独处理。\r\n- 修正窄屏手机看不到全屏按钮的问题，按宽度收纳播放器次要操作，保留全屏入口。\r\n- 直播间「更多」菜单支持滚动，修复 Windows 小窗口下末尾项目不可见的问题（discussion #170）。\r\n\r\n## 关注页筛选与操作\r\n\r\n- 关注列表下滚后显示「回到顶部」按钮，保留现有筛选面板与状态提示。\r\n- 标签/分组筛选面板改为随列表滚动的自适应头部，支持折叠并记忆；切换筛选后自动回到顶部（PR #173）。\r\n- 筛选条保留「仅显示开播」「进页自动刷新」一键关闭入口；面板默认展开，主动收起后记忆。\r\n\r\n## 直播间入口与菜单\r\n\r\n- 桌面竖屏保留悬浮「更多」入口，横屏展开侧栏时按钮内嵌到侧栏标题栏；弹层限高 85% 可滚动。\r\n- 播放器播放设置与紧凑操作改用 tune 图标，避免与「更多」图标混淆。\r\n\r\n## 平板横屏灰屏修复\r\n\r\n- 修复平板/大屏横屏（短边 ≥600dp）进入直播间整页灰屏的问题（issue #174）：布局响应式组件在 Android 上未订阅数据源导致构建中断，release 表现为灰色空白。\r\n- 1.13.3 正常，属本版播放器重构引入的回归；手机竖屏与桌面端不受影响。\r\n\r\n## 快速切房与播放兼容性\r\n\r\n- 修复 Windows 端窗口已最大化时进入直播间全屏出现空边、以及退出全屏后取消最大化回不到原窗口尺寸的问题；IPTV 播放页全屏行为与普通直播间对齐。\r\n- Android 优化旧播放器释放与新房间启动的交接，处理迟到请求、清理异常和字幕收尾，异常等待时给出重试提示。\r\n- Windows「硬件解码」与新增的「视频渲染加速」可分别调整；关闭硬解后真正使用软件解码，重新进入直播间后生效。\r\n- Windows GPU 偏好改为通用显卡说明，AMD、NVIDIA、Intel 均适用，修改偏好后需完全重启应用。\r\n- 播放信息和日志补充解码、渲染设置及播放器生命周期诊断。\r\n\r\n## 探活体系升级\r\n\r\n- 线路探活结果持久化：重启后红绿灯与线路排序直接暖启动，不再全部退回灰色「检测中」；存储容量4000条按最旧淘汰。\r\n- 差异化重验：绿/黄线路30分钟内不重复探测，红色失效线路10分钟即复核，探测资源集中在最需要的地方。\r\n- 探测并发从5提升到10，单轮500条线路的反馈时间减半。\r\n- 探活胶囊改为渲染时按最新探活实时排序（绿前黄中红后），修复线路排序在列表上不生效的显示问题；同源多线路序号按当前显示顺序分配。\r\n- 主App搜索框移入AppBar：点放大镜后标题变为搜索输入框，去掉占据整行的灰色搜索条。\r\n\r\n## IPTV 频道排序与交互优化\r\n\r\n- 频道列表排序算法升级：频道层级（央视/卫视/其他）→ 可用性（可用>未探测>全失败，可用数降序）→ CCTV编号 → 名称；探测结果到达时频道与线路两级动态重排，可用多的频道和线路实时靠前。\r\n- 手动刷新改为建议制：按钮始终可点，当日已刷新过时弹确认提示（提示今日更新时间与源站压力），坚持即刷新，不再置灰拦截。\r\n- 桌面端鼠标滚轮可直接横向滚动分组/来源/标签选择条；TV-Windows 同样生效。\r\n- 频道页头部选择区加底色与底部分隔线，滚动内容不再从选择条缝隙透出。\r\n- 收藏模式新增退出按钮；收藏匹配改为任意线路，线路重排后星标不再丢失、同频道不会重复收藏多条。\r\n- 线路选择弹窗展示完整地址，区分同源多条容灾线路。\r\n\r\n## IPTV 源扩容与选源刷新\r\n\r\n- 预置源扩容至 11 个（新增 fanmingming 咪咕/IPv6、hujingguang 实时、zhi35 聚合、hacks.tools 日更、xisohi 全量、iptv-org 国际源），镜像兜底链换为 ghfast.top。\r\n- 刷新可选部分源并记忆选择，未选中源沿用上次结果；聚合缓存按自然日失效，当日刷新后按钮置灰。\r\n- 频道页按分组/按来源双维度浏览；探活胶囊美化并显示可用线路数；线路列表标注延迟；起播自动寻优。\r\n- 自定义源添加三重校验（格式/查重/实拉测试），TV 端新增直播源管理页并修复首页 IPTV 入口。\r\n\r\n## 抖音画质修复\r\n\r\n- 游客态「假原画」自动隐藏：2026-11 改版后游客最高档（原画/蓝光）直链实为 720p 超清流改名，现按实际流标识识别并去虚标，画质列表按真实内容展示，全平台生效。\r\n- 配置抖音 Cookie 后取流携带登录态：真原画（or4 独立流）与「高清」档解锁；登录态请求失败自动回退匿名 ttwid。\n\nUpstream release: https://github.com/June6699/dart_simple_live/releases/tag/v1.13.4",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
+          "size": 31995905,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.13.3",
+          "buildVersion": "11303",
+          "date": "2026-11-08",
+          "localizedDescription": "# Simple Live v1.13.3 更新速览\r\n\r\n发布日期：2026-10-25\r\n\r\n本版主题：发热优化、Windows 退出修复、桌面端快捷键中文输入法适配、B站弹幕缺失修复与虎牙 4K 断流调查结论。2026-11-01 追加全屏四角时钟（#160），2026-11-02 追加音量增强与音量手势修复（#161），2026-11-03 修复抖音部分房间登录墙导致进不去、关注页刷不出，2026-11-08 追加 iOS 系统画中画、取消关注不再触发全量刷新（#163）与 WebDAV 恢复 500 根因修复（#164）。\r\n\r\n经过19次构建，终于解决了，连media_kit都没解决的iOS PIP问题，在一个PR中，获得了思路，经过一些修复，与我们项目实现了兼容。\r\n\r\n在此，感谢各位提供日志的用户：@laobai95 等等多位用户（请在群内提供git用户名）。\r\n## 省电模式（新增，默认关闭）\r\n\r\n- 针对安卓端观看时发热严重的反馈，新增一键「省电模式」（设置 → 直播间设置 → 播放器，置于首位）：视频缩放降档（均衡 → bilinear、画质 → spline36）、弹幕限 60 帧、关闭弹幕描边、放宽安卓播放检测频率、多开上限 4 个且压至最低清晰度。\r\n- 默认关闭，关闭时所有行为与 v1.13.2 完全一致；打开后进入下一个直播间生效。全端开关一致可见（iOS 上为弹幕部分生效）。\r\n\r\n## 弹幕渲染降耗\r\n\r\n- 弹幕描边开关（默认开）：关闭后每条弹幕少一次整段文本绘制，弹幕越密越省。\r\n- 帧率上限（默认跟随屏幕）：高刷屏可限 60 帧，视觉无差异、GPU 负担约减半。\r\n- 修复「描边宽度」设置从未生效的问题（渲染侧此前硬编码为 2）。\r\n- 弹幕层透明度改为逐条并入颜色 alpha，去掉整层离屏合成（视觉不变）。\r\n\r\n## 性能与修复\r\n\r\n- 高热房间 CPU：屏蔽词正则从「每条消息每个词重新编译」改为编译一次缓存，消息量越大收益越明显。\r\n- Windows 退出修复：关闭应用时偶发的「快速异常检测失败」fast-fail 弹窗与进程挂死；本地 fork media_kit_video Windows 部分，纹理与 mpv render context 释放改为同步等待，退出时等待 mpv 关停。\r\n- 关闭窗口弹「Unknown Hard Error」：装有搜狗输入法等第三方输入法的电脑，每次关闭都会弹出系统错误（出错模块 `SogouPY.ime`）；现退出时跳过第三方模块的卸载回调，不再弹窗。\r\n\r\n## 桌面端快捷键（Windows / macOS / Linux）\r\n\r\n- 中文输入法下 F、R、空格等单键快捷键可直接使用，无需先切英文；输入框内照常打中文。\r\n- 带 Ctrl / Alt / Win（macOS 为 Cmd / Ctrl / Option）的组合键不再被拦截，修复 macOS 直播间内 Cmd+Q 无法退出等问题；macOS / Linux 补上空格键播放/暂停；长按只触发一次。\r\n\r\n## B站弹幕缺失修复（#150）\r\n\r\n- B站对弹幕接口的登录态风控（账号被标记后带 cookie 请求被拒）导致弹幕缺失、换号才能恢复；现登录态请求失败时自动回退未登录获取 token，以游客身份连接弹幕。\r\n- 回退不粘连：每次进房先走登录态，风控解除后自动恢复；清晰度与账号其他功能不受影响（取流仍走登录态）。\r\n\r\n## 全屏四角时钟（新增，#160，2026-11-01 追加）\r\n\r\n- 全屏直播画面四角（左上/右上/左下/右下）常驻显示当前时间（HH:mm），不随控制栏隐藏；仅全屏显示，默认关闭、右上角，入口在 直播间设置 → 四角时钟。\r\n- 时钟层不拦截触摸，滑动手势不受影响；组件自管定时器、关闭时零开销。TV 端同版合入同款功能。\r\n\r\n## 音量增强与音量手势修复（#161，2026-11-02 追加）\r\n\r\n- 新增「音量增强」开关（默认关，直播间设置 → 播放器 → 音量）：开启后音量上限 0–300%，超过 100% 为播放器软件增益（最高 ×3.0），不动系统音量；关闭时全部音量入口回到 0–100，与旧版一致。\r\n- 音量弹窗（底栏音量图标，移动端本版起也开放）：滑条 + 预设 0/50/100/200/300（关=0/50/100），增益区显示倍率。\r\n- 修复安卓快速上下滑调音量「实际没有反应」：终值落地不再被丢弃，快速滑动必生效。\r\n- 纯增益在音源响度大时可能破音，调回 200% 以内即可。TV 端同版合入音量控制。\r\n\r\n## 虎牙 4K 断流调查结论（#156，2026-10-31）\r\n\r\n- 虎牙已将 4K / 4K HDR 设为 VIP 专属画质（登录网页端画质列表实测标注）。非 VIP 账号拉 4K 会被 CDN 随机拒绝（`Failed to open`）或限速至不可用带宽，表现为断流卡顿；与客户端参数、登录态、IP 均无关，客户端无解。\r\n- 2K 及以下不受影响，追求流畅建议选 2K；调查中试行的参数修改已验证无效并撤回。\r\n- TV 端结论相同；TV 版本另有轮播列表、标签批量管理与全屏四角时钟。\r\n\r\n## 抖音登录墙房间进不去修复（2026-11-03 追加）\r\n\r\n- 部分抖音房间（如「赛雷三分钟」）App 内报 room 为空进不去、关注页刷不出，但直链导入外部播放器能播。根因是匿名访问被 web 端按房间维度下发扫码登录墙（`enter_mode=1`、不下发 room），换 ttwid / 移动端 UA 均无效。\r\n- 新增移动端 reflow 匿名取房：凭登录墙响应里仍可匿名拿到的主播 `sec_user_id`，请求 reflow 接口（无需 Cookie 与签名）取回真实房间与流地址，在 API 与 HTML 两条路径都做兜底；关注页状态判断同步修复。\r\n- 实网验证 4 档画质真实可播、`getLiveStatus` 正常。TV 端共享核心库同步生效。\r\n\r\n## iOS 系统画中画（新增，2026-11-08 追加）\r\n\r\n- iOS 端新增系统级小窗（画中画，要求 iOS 15+）：直播画面悬浮于桌面与其他应用之上，后台持续观看；采用 AVSampleBufferDisplayLayer 路线，mpv 渲染帧零拷贝桥接进系统小窗。\r\n- 「后台保持画面」开关（设置 → 播放设置 → iOS 小窗，默认开）：开启后进小窗先停播重建管线至软解码+软渲染（纯 CPU，不依赖后台 GPU 权限），切后台画面持续显示，实测连续 76 秒 30fps 零丢帧；关闭为即显省电路线，秒开，切后台画面停住、声音正常。\r\n- 返回 App 自动关闭小窗并恢复应用内播放；小窗内可暂停/恢复播放，与 App 内状态同步。\r\n- 已知说明：重建路线进小窗有 1~2 秒重连空窗；后台持续画面耗电略增，部分设备后台渲染表现不一致，可按实测用开关选择；其他平台（Android 系统小窗、TV）不受本项影响。\r\n\r\n## 取消关注不再触发全量刷新（#163，2026-11-08 追加）\r\n\r\n- 清理关注列表时，每次取消关注都会触发**全部**关注的开播状态刷新（上百关注等于上百次请求），容易触发平台风控。\r\n- 现取消关注仅本地移除（标签归属同步清理），不再发起任何网络请求；开播状态按原有的定时刷新 / 手动刷新节奏更新。\r\n\r\n## WebDAV 恢复 500 根因修复（#164，2026-11-08 追加）\r\n\r\n- 「能上传、不能恢复」的根因确认：Alist 等网关把恢复（GET）请求代理转发到阿里云盘 OSS 签名直链时，应用携带的多余 `Content-Type: text/xml` 头被透传参与签名计算，与直链签名不一致（`SignatureDoesNotMatch`），403 被转成 500 返回。\r\n- 修复：GET 请求不再携带该头（PROPFIND 所需的 XML Content-Type 由组件按规范自行设置，不受影响）。\r\n- 同步失败时的报错增强：附带请求方法、URL、状态码与服务器响应体摘要（300 字符），便于定位服务端问题。\r\n\r\n## 设置页重排\r\n\r\n- 我的-设置入口：直播设置、弹幕设置、多开设置提前聚拢（外观 → 主页 → 直播 → 弹幕 → 多开 → 播放页 → 关注 → 定时 → 其他）。\r\n- 直播设置：省电模式置顶；移动端后台播放相关项并入「直播间」段；实时字幕（实验）移至末尾。\r\n- 弹幕设置拆为屏蔽 / 显示 / 重点动态 / 过滤与延迟四段，屏蔽保持第一。\r\n\r\n\n\nUpstream release: https://github.com/June6699/dart_simple_live/releases/tag/v1.13.3",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.3/ios_no_sign.ipa",
+          "size": 35414735,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.13.2",
+          "buildVersion": "11302",
+          "date": "2026-10-20",
+          "localizedDescription": "# Simple Live v1.13.2\r\n\r\n发布日期：2026-10-01（2026-10-20 重新构建，版本号不变）\r\n\r\n## 2026-10-19 追加改动\r\n\r\n### 全屏方向可配置 [Discussion #141](https://github.com/June6699/dart_simple_live/discussions/141)\r\n\r\n- 设置 → 直播间设置新增「全屏方向」：**智能（默认）** / **强制横屏** / **跟随系统**。\r\n- 平板锁定竖屏时选择「强制横屏」，点全屏即可转成横屏铺满，不再只能接受竖屏里的信箱画面；退出全屏后回到系统锁定的方向。\r\n- 「智能」下手机行为与旧版一致：全屏横屏直播自动横屏、退出回到竖屏、OEM 系统小窗内点全屏同样横屏、小窗展开后恢复沉浸式+横屏。\r\n- 顺带修复：平板/大屏从系统小窗展开回全屏时，现在会恢复沉浸式（此前该分支与“能否锁方向”共用判断而被跳过）。\r\n- 全屏方向按设备保存，不随配置包或账号同步迁移（手机与平板可以各自设置）。\r\n- 平台限制：Android 16 及以上、屏幕最小宽度 ≥600dp 的设备，系统会忽略应用的强制方向请求，此时只能依赖系统自动旋转。\r\n\r\n### 后台播放可关闭音频焦点 [Issue #144](https://github.com/June6699/dart_simple_live/issues/144)\r\n\r\n- 设置 → 直播间设置新增「与其他应用同时播放」，**默认关闭**。\r\n- 关闭时保持旧行为：后台播放/听直播会申请音频焦点，被前台视频应用抢占后按系统规范暂停。\r\n- 开启后不再申请音频焦点，也不会在焦点丢失时暂停，可与 B站、微博 等应用同时出声；代价是可能出现两个应用同时出声，来电、蓝牙/车机等场景可能异常。\r\n\r\n### 界面与入口修复\r\n\r\n- 修复斗鱼「扫码登录」页面打不开的问题：页面依赖的 GetX 控制器没有随路由注入，点进去会直接抛异常退出。现改为在打开页面时绑定控制器，退出后自动释放。\r\n- 修复扫码确认后换取播放 Cookie 失败（提示“斗鱼续期失败，请重新扫码登录”）：safeAuth 换票是**一跳 302 到 www 域后才下发 acf_* 登录 Cookie**，旧实现不跟随跳转、只读第一跳响应，因此必然拿不到 Cookie。现在按跳转链逐跳跟随并累积 Set-Cookie，每一跳都带上 LTP0/dy_did，换票结果同时兼容“只有 acf_* 没有 acf_jwt_token”的响应。\r\n- 抖音直播间顶部信息改为两行：「在线」一行、「累计」一行；火焰/人形图标缩小，图标与文字间距收紧。站点名（如“抖音直播”）改为单行省略，不再与右侧在线数据互相压字。\r\n\r\n### TV 端「我的关注」刷新体验[Issue #143](https://github.com/June6699/dart_simple_live/issues/143) 后续反馈\r\n\r\n仅有 TV 端（`simple_live_tv_app`）代码改动，手机端行为不变：\r\n\r\n- 刷新关注状态时列表保持静止，不再每次重排并整体重建关注网格；卡片「直播中 / 未开播」徽标仍实时更新，排序在刷新结束后统一生效。修复刷新期间首页光标在「我的关注」行与列表之间回弹、关注页多处同时点亮、左键弹出列表选不中，以及懒人模式读到刷新中间态顺序的问题。\r\n- 关注卡片焦点节点改为按房间复用，重排或重建时焦点跟着卡片走；左键弹出列表打开时对在播列表拍快照，不再随刷新重建。\r\n- 刷新续跑进度改为约 2 秒落盘一次，500 条以上任务的进度条改为每 20 条刷新一次，缓解大关注量（3000+）下的卡顿、闪退和自动刷新提前停止。\r\n- 首页「我的关注」固定展示前 60 条，与关注页分页解耦。\r\n\r\n> 说明：该批改动在 v1.13.2 安装包构建（10-19 17:56）之后完成，手机端安装包本来也不包含 TV 端代码，不影响本次手机端产物。TV 端需要重新构建 TV 安装包才会生效，详见 `release/tv_v1.8.2`。\r\n\r\n### 文档\r\n\r\n- `SETTINGS_GUIDE.md` 新增 9.6（平板锁定竖屏时不自动横屏如何设置）、9.7（后台听直播被其它应用打断的原因与开关），并更新了设置项说明。\r\n\r\n## 新功能与平台支持\r\n\r\n### 听直播模式（Android / iOS）\r\n\r\n- 直播间菜单新增“听直播”，禁用视频轨并保留音频，降低耗电和流量。\r\n- 独立音频页显示主播头像、名称与直播状态，提供播放/暂停及定时关闭。\r\n- 支持 30、60、90、120 分钟或自定义时长；到时后按定时关闭逻辑退出。\r\n- 加固后台收听：Android 使用前台服务，iOS 使用后台音频会话；主播下播、自动切换或刷新重连后仍保持纯音频状态。\r\n\r\n### 斗鱼扫码登录与 Cookie 自动续期\r\n\r\n- 账号管理中的斗鱼账号支持使用斗鱼 APP 扫码确认登录；手动 Cookie 配置继续保留。\r\n- 本机保存续期凭据（LTP0 / dy_did），播放 Cookie 过期后自动向斗鱼 Passport 换取新 Cookie。Cookie 约 7 天的有效期不再要求用户定期手工更新；平台撤销授权或凭据失效时仍需重新登录。\r\n- 扫码流程会提示用户：确认操作在斗鱼 APP 中完成，设备与位置信息由斗鱼侧记录；介意者可以改用手动 Cookie。\r\n- 局域网设备同步和远程房间同步兼容传递续期凭据；旧接收端可忽略新字段，同步取得的 Cookie 也会尝试提取续期凭据。\r\n- 斗鱼 WebSocket 播放地址按需使用 `expire=0`，降低短时效线路的断流风险。\r\n\r\n## 修复与稳定性\r\n\r\n### 斗鱼观看稳定性\r\n\r\n- 播放恢复成功后重置连续失败计数，避免周期性断流几次后被误判下播。\r\n- 斗鱼与虎牙线路耗尽后可重新签名取流再尝试；恢复过程中的取流异常进入既有兜底流程。\r\n- 5 分钟内恢复超过 6 次时停止无限重试，按播放失败流程处理，并可按设置自动换台。\r\n- 斗鱼登录态签名使用 Cookie 中的 `acf_did`；匿名态使用本机持久化的独立设备号。设备号不会随配置或账号同步迁移，Cookie 同步行为保持不变。\r\n\r\n### 直播间进入与自动切换\r\n\r\n- 进入被封禁或平台禁止进入的房间时显示错误页和手动重试入口；启用自动切换后，可继续检索正在直播的关注房间。\r\n- 自动切换优先使用关注列表中的在播缓存并确认候选，避免逐一查询所有离线房间；遇到抖音 444 风控响应时停止本轮请求。\r\n- 离线房间首次检索失败后，8 秒后补试一次；自动切换仍受跳转次数和时间窗口限制。\r\n\r\n### 播放停滞与黑屏恢复\r\n\r\n- 看门狗刷新纳入 5 分钟内最多 6 次的刷新保护；重复停滞时停止原地重刷并进入播放失败/自动切换兜底。\r\n- 新增视频解码错误判据：30 秒内视频解码器错误达到 15 次时，交由恢复链重开播放。\r\n- Android 前台播放期间额外观察 mpv 视频输出累计丢帧数。连续 3 个采样窗口各丢帧至少 25 帧时触发既有恢复链；每个窗口约 2 秒，短暂抖动、后台播放和用户暂停不会触发。该判据针对持续严重丢帧，不保证覆盖所有设备或解码器故障。\r\n- Windows 最小化或完全遮挡期间按设置暂停播放，回到前台后恢复；后台播放错误延迟到前台处理，播放器打开操作设有超时，避免恢复链永久阻塞。\r\n- Windows 停用视频尺寸异常自愈，避免回前台时与纹理管线恢复发生竞态。\r\n- 修复 macOS（包括 Intel 设备）因 App Sandbox 限制媒体播放列表临时文件访问而导致所有线路播放失败的问题，并在启动播放器时检查临时目录可写性。问题与解码器选择无关。\r\n- 修复定时关闭后立即重开应用时的播放器初始化闪退，以及退出期间错误写入“恢复上次直播间”状态的问题。\r\n\r\n### 高弹幕房间性能\r\n\r\n- 聊天列表使用独立响应式作用域，降低每条消息带来的页面重建开销。\r\n- 弹幕消息按约 150ms 批量上屏；屏蔽、关键词过滤和去重仍逐条处理。\r\n- 滚动弹幕轨道无可用位置时跳过无效排版，切房时先落盘上一房间的缓冲消息。\r\n\r\n## 数据同步与抖音在线指标\r\n\r\n- 局域网同步新增斗鱼账号发送入口，修复手机之间无法接收快手账号的问题。\r\n- 远程房间同步支持哔哩哔哩、斗鱼、抖音和快手账号；默认服务地址为 `wss://june6699.top/sync`，自定义地址及备用线路不受影响。\r\n- 抖音直播间分别显示**当前在线**和**累计观看**。弹幕消息的 `total` 作为当前在线，`totalUser` 作为累计观看；不会再与 HTTP 当前在线更新争写同一个数值位置。字段投票讨论见 [Discussion #139](https://github.com/June6699/dart_simple_live/discussions/139)。\r\n\r\n## 参考来源\r\n\r\n- 斗鱼 `safeAuth` Cookie 续期与 `expire=0` 处理参考 [SlotSun/dart_simple_live](htt\n\n…",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.2/ios_no_sign.ipa",
+          "size": 35118814,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.13.1",
+          "buildVersion": "11301",
+          "date": "2026-09-25",
+          "localizedDescription": "### 0.1、前言\r\n\r\n提前发布，祝大家双节快乐，因为一想到可以给很多宅男宅女们，提供假期更好的直播体验（尤其是斗鱼用户），我就充满了干劲，极致抽空完成更新，应该是最快的斗鱼断流修复分支吧？\r\n\r\n但是由于我一直没出现过斗鱼的这个断流问题，所以加了cookie之后是否能规避，仍需你们自己实测，猜测是斗鱼对于匿名用户的最高画质的限制，普遍出现在十分钟左右。\r\n\r\n### 0.2、文件大小优化\r\n\r\n- 全设备平台的安装包大小优化\r\n\r\n### 1、直播播放与账号\r\n\r\n- 虎牙及其他直播流新增更灵敏的播放看门狗：每 2 秒检查播放位置、缓冲状态和缓冲区是否耗尽，连续停滞约 4 秒即可刷新，避免弹幕继续滚动但画面卡死。\r\n- 斗鱼每次取流前会刷新播放签名并校验响应，降低播放约十分钟后断流且无法恢复的问题。\r\n- 账号管理新增斗鱼 Cookie 配置；登录 Cookie 只保存在本机并注入斗鱼播放请求，匿名高画质仍可能受到平台时长限制。[Cookie导入教程](https://june6699.github.io/posts/simple-live-%E6%8A%96%E9%9F%B3-cookie-%E8%8E%B7%E5%8F%96%E5%92%8C%E5%AF%BC%E5%85%A5%E6%95%99%E7%A8%8B/)\r\n- 断流恢复会重新获取播放地址，并阻止旧请求覆盖新流。\r\n- 自动切换检索增强：跳过已下播或状态请求失败的房间，继续查找下一个可播放直播间。\r\n- 修复\"未开播\"房间卡住自动切换的问题：打开的直播间本身未开播时（例如通过观看记录进入已关播直播间，或自动切换后落在刚下播的房间），会自动继续检索下一个正在直播的关注房间，不再一直停留在\"未开播\"页面；连续多个直播间都未开播时会自动停止换台，避免异常情况下无限切换。\r\n- 修复账号管理页斗鱼条目的响应式构建异常；该异常在 Windows 发布包中会显示为 B 站下方的大块灰色区域，并遮住斗鱼、虎牙、抖音和快手。修复覆盖 Windows、Android、macOS、iOS 和 Linux 共用页面。\r\n\r\n### 2、移动端后台播放（Android / iOS）\r\n\r\n- 修复后台播放一报错就撤销前台服务、重连期间被系统清理的问题：重连期间保持前台服务并显示\"正在重新连接\"通知，恢复后自动续播。\r\n- 前台服务接入 MediaSession 与媒体样式通知：显示主播名和房间标题，提供播放/暂停/停止按钮，锁屏与通知栏可控，系统按媒体应用保活。\r\n- 新增音频焦点管理：来电、其他应用占用音频时自动暂停或降音，结束后自动恢复播放。\r\n- 后台也启用播放看门狗，后台断流卡死可自动刷新恢复。\r\n- iOS 配置后台音频会话，处理来电/Siri 中断（挂断后自动恢复）与拔耳机暂停，重连期间向系统申请额外后台时间。\r\n- 新增默认 mpv 网络参数（网络超时、断线重连、解码缓存），降低直播流瞬时抖动直接断播的概率；\"高级参数\"中自定义配置仍可覆盖。\r\n- 新增\"后台保活设置指引\"页：电池优化白名单一键申请，小米/华为/OPPO/vivo/三星分品牌自启动设置步骤与最近任务加锁说明；播放设置页与直播间设置均有入口。\r\n\r\n### 3、关注与搜索\r\n\r\n- 修复新增或重命名关注标签时，8 个字符长度限制未生效的问题；同时补齐空白名称和重名校验。\r\n- 修复关注页卡片在系统字体较大或徽标较多时底部内容被裁切的问题。\r\n- 修复虎牙搜索翻页重复，增加客户端去重兜底，并将可搜索结果上限由 40 条提升至 100 条。\r\n- 已同步检查斗鱼、B站、快手和抖音搜索分页，未发现相同问题。\r\n\r\n### 4、其他修复\r\n\r\n- 修复\"链接解析\"中的正则表达式损坏导致无法编译的问题。\n\nUpstream release: https://github.com/June6699/dart_simple_live/releases/tag/v1.13.1",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.1/ios_no_sign.ipa",
+          "size": 34998027,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.13.0",
+          "buildVersion": "11300",
+          "date": "2026-09-08",
+          "localizedDescription": "## Build: `1.13.0+11300`\r\n\r\n> [!IMPORTANT]\r\n>\r\n>- 9.9已更新之前由于没有解压导致的ios这些无法安装的问题。\r\n>- 文件大小大幅上升，是因为加入了许多游戏分类的icon，因为抖音最近更新了分类，但是并未提供游戏icon，所以都是我一个个通过各>种公开渠道拿到的icon文件，塞进来的。\r\n>- 但是抖音的游戏细分类是动态的，比如当前时段如果没有这个游戏主播在播，他就不会有这个分类。\r\n\r\n\r\n## 链接解析与清晰度记忆（2026-09-08 更新）\r\n\r\n### 链接解析修复\r\n\r\n- **修复房间号含点号时解析失败**：房间号如 `123.456` 的虎牙/抖音直播间现在可以正常解析，旧版会在点号处截断导致 API 报错。\r\n- **新增抖音 www 域名支持**：\r\n  - `https://www.douyin.com/live/数字` 可直接解析\r\n  - `https://www.douyin.com/follow/live/数字` 可直接解析（从关注页打开的链接）\r\n- 解析改用结构化 URI 处理，所有平台 host 匹配改为大小写不敏感。\r\n- 短链递归解析新增深度限制，防止短链互跳死循环。\r\n- 解析帮助文案更新，补充新支持的抖音链接格式。\r\n\r\n### 清晰度记忆\r\n\r\n- **播放设置新增”记住上次”选项**：在”默认清晰度”和”数据网络清晰度”下拉菜单中新增第 4 项”记住上次”。\r\n- **按平台记忆**：每个直播平台独立记忆用户上次手动选择的清晰度。\r\n- **智能匹配策略**：\r\n  - 优先按清晰度名称精确匹配（如”蓝光8M”）\r\n  - 名称不存在时按距最高档的偏移兜底（如上次选第 1 档，本房间列表不同也选第 1 档）\r\n  - 都匹配不到时回落到”中等”策略\r\n- 每次手动切换清晰度（包括开启功能前的切换）都会自动保存，无需额外操作。\r\n- **全端支持**：主应用（Android、iOS、Windows、macOS、Linux）与 TV 应用（Android TV、Windows TV）均可使用。\r\n\r\n## Windows 播放兼容性\r\n\r\n### libmpv 升级至最新版本（2026-09-04 更新）\r\n\r\n- **libmpv 已升级至 v0.41.0-1011-g182fa6ca4**（2026-08-28 构建，120MB）\r\n  - 从旧版 2023 年构建（29.7MB）升级，包含最新 ffmpeg 解码器\r\n  - **修复 [[issue #115](https://github.com/June6699/dart_simple_live/issues/115)](https://github.com/June6699/dart_simple_live/issues/115)**：手动设置 `hwdec=d3d11va` 现在正确生效，不再回退到 `d3d11va-copy`\r\n  - 改善硬件解码兼容性和性能\r\n  - 已通过完整验证：视频画面正常、默认硬解使用 d3d11va、手动 hwdec 设置生效、硬解开关正常、窗口操作正常\r\n\r\n### 播放器稳定性说明\r\n\r\n- Windows 播放器页面、控制层和 native runtime 与 v1.12.8-test 已验证可用的组合保持一致。\r\n- Windows 灰屏不能只通过替换 `libmpv-2.dll` 判断；播放器页面/控制层的纹理生命周期和 native runtime 必须作为整体验证。\r\n- 实际解码路径仍取决于显卡、驱动、视频编码和直播流；播放器诊断页会显示当前使用的解码器。\r\n\r\n## 主应用更新\r\n\r\n### 播放暂停/继续\r\n\r\n- 直播间新增暂停/继续功能：全屏与非全屏控制栏均提供暂停按钮，暂停时画面冻结。\r\n- 继续播放时会自动刷新直播流回到最新画面，避免长时间暂停后画面落后于直播。\r\n- 桌面端默认支持空格键触发暂停/继续，可在 设置 → 播放设置 → 快捷键 中改绑或关闭；快捷键仅在直播间且输入框未聚焦时生效。\r\n\r\n### 抖音直播分类\r\n\r\n- 抖音直播分类支持继续进入子分类，不再只显示第一层分类。例如可按”游戏 → 射击游戏 → 无畏契约”逐层浏览。\r\n- 分类数据按嵌套层级解析，后续出现更多层级时可继续进入。\r\n- 游戏子分类补充本地图标，普通 App 和 TV App 均可显示；图片按显示尺寸缓存，减少分类浏览时的内存占用。\r\n\r\n### 关注标签刷新\r\n\r\n- 关注列表支持选择自定义标签进行显示，例如”上午开播”。\r\n- 手动刷新可仅处理当前选中的标签；选择”全部”时刷新全部关注。\r\n- 标签刷新范围独立于搜索、平台、直播状态和”仅显示开播”等临时显示筛选，避免误刷新或漏刷新。\r\n- 普通 App 和 TV App 均支持标签筛选；标签数据可随关注列表同步到 TV 端。\r\n- 直播间内新增”标签”入口，关注主播后可直接选择或修改自定义关注标签；主 App（Android、iOS、Windows、macOS、Linux）与 TV App（Android TV、Windows TV）均支持。\r\n\r\n### 桌面端（Windows、macOS、Linux）\r\n\r\n- 最小窗口尺寸调整为 `200 x 150`。\r\n- 小窗弹幕可按设置缩小字体、限制行数和降低透明度。\r\n- ❌修复失败：Windows 中文输入法状态下桌面快捷键（F/D/M/R/空格等）不生效的问题，当前逻辑是进入直播间后快捷键捕获期间临时分离输入法，离开直播间或聚焦输入框时自动恢复，无需再切换英文输入法。但是貌似并未生效。\r\n- 修复窗口顶部标题栏偶尔消失的问题。\r\n- 全屏控制栏新增小窗按钮（Windows、macOS、Linux）。\r\n- 小窗模式下控制栏改为紧凑布局（暂停、弹幕开关、静音、退出小窗），顶部栏隐藏截图与快捷访问按钮，避免小窗口内按钮溢出。\r\n\r\n### Android 主应用\r\n\r\n- 画中画模式可选择显示滚动弹幕，默认关闭。\r\n- Android 明确使用 Roboto 字体，改善部分设备的字体显示。\r\n\r\n### 播放与稳定性\r\n\r\n- 主应用将播放停滞检测缩短为 10 秒，检测到停滞时尝试刷新播放。\r\n- 主应用会定期清理过多的聊天消息和已过期的 SuperChat，减少长期观看时的内存累积。\r\n- 抖音的 QuickJS 初始化增加降级处理，减少 Linux 缺少相关动态库时的启动失败。\r\n- Windows 播放渲染路径按 v1.12.8-test 基线恢复。\r\n\r\n\n\nUpstream release: https://github.com/June6699/dart_simple_live/releases/tag/v1.13.0-pre",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.0-pre/ios_no_sign.ipa",
+          "size": 100800781,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.12.8",
+          "buildVersion": "11208",
+          "date": "2026-08-19",
+          "localizedDescription": "## 重点更新\r\n\r\n这次想了想，还是直接作为最新版发布吧，但是是最新版的test版本，对于一些1.12.8-pre的问题进行了修复，并提供了全平台发布。\r\n\r\n- 修复 Android、iOS、Windows、macOS、Linux 全屏播放锁定控制后无法重新解锁的问题。锁定时轻触播放器会短暂显示解锁按钮，再次点击即可解除锁定。\r\n- 修复 Windows、macOS、Linux 进入直播间后标题不可见的问题；桌面播放器现在会在视频上方显示直播间标题。\r\n- Windows“其他设置”新增 GPU 偏好：自动、省电/核显、高性能/NVIDIA 独显。修改后完全重启应用生效；这是系统偏好，不保证按适配器名称强制绑定。\r\n- 关注页直播封面改用 640x360 预览解码、独立缓存和销毁淘汰策略，降低大量关注或频繁刷新时的内存增长，相关反馈见 [issue #107](https://github.com/June6699/dart_simple_live/issues/107)。\r\n- 播放器新增直播流停滞 watchdog：播放位置连续无进度约 15 秒（持续 buffering 使用更长宽限）时进入有限次数的自动刷新和换线恢复，避免主播网络抖动时画面长时间卡住。\r\n- 移动端特别关注开播提醒提前请求通知权限并建立状态基线；应用进程仍存活时后台刷新可正常发出本地通知。应用被系统或用户强制结束后的推送仍需要服务端接入 FCM/APNs。\r\n- iOS 当前仍不支持系统画中画（PiP）；现有 `media_kit`/`floating` 播放链路没有可安全复用的原生 AVPlayer PiP 输出。\r\n- 修复新版 Flutter/Xcode 下的 macOS、iOS 发布构建兼容问题：固定 Apple 平台相关依赖版本，并将 macOS 应用入口迁移到当前 Swift 写法。\r\n- 修复快手直播状态误判：有效直播流 ID 不再因临时缺少播放地址被认定为下播；刷新时需要连续三次确认离线且没有有效播放证据才结束直播状态。\r\n- 修复 Windows、macOS、Linux 桌面端音量滑条点击后立即消失、鼠标移入后无法拖动和反复闪烁的问题。浮层遮罩及底层播放器鼠标离开事件不再关闭滑条，指针在滑条内时保持可交互，离开后保留 600ms 回移宽限。\r\n- 新增桌面端直播间音量快捷键：默认上方向键增加音量、下方向键减少音量，每次调整 5%，范围限制为 0% 至 100%，并持久化到播放器音量设置。\r\n- 将同步服务选择和连接方式设置移到“数据同步”页面；同步服务可在自建服务器、Cloudflare Worker 和自定义地址之间选择。\r\n- 同步连接方式改为本地代理端口输入：留空表示直连，只填写端口号（例如 `51888`）表示使用 `127.0.0.1:51888`，并兼容迁移旧的地址格式。\r\n- 桌面快捷键设置现在仅在 Windows、macOS、Linux 显示；重复分配按键时会保留原绑定并提示冲突。\r\n- 修复 Windows 窗口贴到屏幕边缘后重新启动出现约 8 像素间隙的问题，相关反馈见 [issue #99](https://github.com/June6699/dart_simple_live/issues/99)。\r\n- 修复部分 Android 设备播放一段时间后画面冻结但声音仍正常的问题；播放器会在检测到异常 Surface 时进行有限次数的恢复，相关反馈见 [issue #97](https://github.com/June6699/dart_simple_live/issues/97)。\r\n- 修复 Android 后台或系统窗口切换期间定时关闭可能错过截止时间的问题；到点后会按绝对截止时间执行退出，相关反馈见 [issue #97](https://github.com/June6699/dart_simple_live/issues/97)。\r\n- 修复 Android 手机在系统小窗、自由窗和分屏中退出横向播放全屏后仍保持横屏的问题：退出时先终止全屏状态，再明确恢复竖屏，避免厂商窗口回调重新请求横屏。平板及其他大屏设备保持系统自动方向，避免强制横竖屏或出现不必要的留黑。\r\n- 优化 Android 系统小窗、自由窗和分屏中横向直播的全屏切换：兼容不同厂商的窗口状态；从系统小窗展开回常规窗口后，会重新请求横屏并恢复沉浸式全屏。系统小窗的展开尺寸仍由系统控制。\r\n- iOS 新增默认开启的“原画省电优化”：保持原画码流、硬件解码和 ProMotion 高刷新率，只将输出纹理限制在当前屏幕物理像素范围内，减少 4K 原画缩放显示时的 GPU 与内存带宽开销；遇到兼容问题可在“直播间设置”中关闭。\r\n- 优化弹幕空闲与隐藏状态的帧调度：无弹幕、关闭弹幕或清空弹幕后不再持续驱动动画，减少直播播放期间的额外 CPU/GPU 工作。\r\n- 播放信息新增实际硬件解码器、视频编码、FPS、码率、源分辨率和输出纹理分辨率，方便确认 iOS 是否实际使用 VideoToolbox；同时修正 VideoTrack 详情复制错误。\r\n- 修复斗鱼弹幕连接：统一尝试 `danmuproxy.douyu.com` 的 8501-8506 端口，连接失败时自动切换备用端点，断线重连不再被提前取消。\r\n- 优化抖音弹幕连接：先协商动态 IM 上下文和游标，再连接推送服务器；动态接口受限时保留兼容地址，并增加可识别的风控、空响应和握手失败日志。\r\n- TV 端分离“定时刷新关注状态”和“进入关注页时刷新”两个开关；Android TV 与 TV-Windows 均新增快手账号管理，可保存、查看、复制和清除 Cookie，并支持局域网/WebDAV/配置备份同步。\r\n\r\n## 设备范围\r\n\r\n- Windows、macOS、Linux：包含音量滑条修复、音量快捷键和同步设置入口调整。\r\n- Android、iOS：包含全屏锁定后的触摸解锁修复和同步设置入口调整；iOS 额外包含原画纹理省电优化、硬件加速提示和播放诊断增强。\r\n- TV：不改动 TV 专用 UI；快手共享核心解析修复会同时改善 TV 关注状态刷新。\r\n\r\n## 下载文件\r\n\r\n- Windows：`SimpleLive-Windows-v1.12.8.zip`\r\n- Linux DEB：`simple_live_app-1.12.8+11208-linux.deb`\r\n- Linux ZIP：`simple_live_app-1.12.8+11208-linux.zip`\r\n- macOS DMG：`simple_live_app-1.12.8+11208-macos.dmg`\r\n- macOS ZIP：`simple_live_app-1.12.8+11208-macos.zip`\r\n- iOS 未签名安装包：`ios_no_sign.ipa`\r\n- Android arm64：`SimpleLive-v1.12.8-arm64-v8a-release.apk`\r\n- Android armeabi-v7a：`SimpleLive-v1.12.8-armeabi-v7a-release.apk`\r\n- Android x86_64：`SimpleLive-v1.12.8-x86_64-release.apk`\n\nUpstream release: https://github.com/June6699/dart_simple_live/releases/tag/v1.12.8",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.12.8/ios_no_sign.ipa",
+          "size": 31256179,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.12.7",
+          "buildVersion": "11207",
+          "date": "2026-07-24",
+          "localizedDescription": "本版本重点修复桌面端播放器快捷键在中文输入法下不响应的问题，并优化桌面端直播间切换时列表位置被重置的体验。\r\n\r\nTV 端对应版本见 `tv_v1.7.8`。\r\n\r\n## 重点更新\r\n\r\n- 修复 Windows、macOS、Linux 桌面端在中文输入法下，播放器快捷键需要切换到英文输入法才生效的问题。\r\n- 桌面端播放器快捷键改为按物理键识别，中文输入法开启时也可以直接使用 `F`、`D`、`M`、`R`、`C` 等快捷键。\r\n- 播放器区域使用快捷键时会拦截输入法候选框；搜索框、弹幕输入框、设置输入项等文本输入场景保持中文输入法正常工作。\r\n- 修复 Windows 桌面端弹幕在部分系统字体环境下可能显示成书法/繁体字体的问题，弹幕字体现在会使用微软雅黑兜底。\r\n- 修复桌面端全屏播放时，从右侧关注、观看历史、推荐等列表切换直播间后，列表偶发自动跳回顶部的问题；现在会尽量保持当前滚动位置。\r\n- 移动端与 TV 端同步检查了直播间切换列表逻辑，避免同类列表跳转体验退化。\r\n- 修复哔哩哔哩直播在弹幕信息接口异常时，误提示“获取直播间信息失败，可能需要验证”并阻止进入直播间的问题；现在会降级处理，优先保证直播间可以打开。\r\n- 优化斗鱼直播播放失败后的重试逻辑，失败重试时会重新获取斗鱼播放地址，减少临时 CDN 链接失效后反复打开同一失效地址的问题。\r\n- TV 对应版本补充关注页自动更新间隔设置修复：Android TV 使用预设档位，TV-Windows 保持可输入时间。\r\n- 修复抖音网页版直链和分享短链跳转：支持从分享文案提取链接、多级重定向，并且短链解析不携带用户 Cookie，导入 Cookie 后也可正常进入直播间。\r\n- 支持快手分享短链、网页直播链接和移动端直播链接解析，相关反馈见 discussion #88。\r\n- 修复快手搜索误把分类推荐内容当成直播间结果的问题；搜索主播或关键词时只保留真实直播间结果。\r\n- 修复快手直播间分享和复制链接使用内部直播流 ID、导致分享内容异常的问题，现在统一使用公开直播间网址。\r\n- 修复 Windows 点击直播间分享时，系统提示“无法为你显示所有共享方法”的问题；Windows 现在会直接复制直播间链接，其他平台继续使用系统分享。\r\n- 兼容新版 Visual Studio / CMake 的 Windows 打包流程，避免构建完成后安装步骤错误写入系统目录而导致打包失败。\r\n- 修复抖音自定义 Cookie 导致房间解析失败的问题，相关反馈见 issue #85。\r\n- 修复快手播放出现 `Error decoding audio.`、`no sound.` 等音频诊断时连续弹错和重复重连的问题，相关反馈见 issue #87。\r\n- 修复 Android 系统自由窗 / 分屏中双击全屏再退出后页面比例异常、重复画面或残留 Surface 的问题，相关反馈见 issue #86；系统自由窗和应用自身小窗现在分开处理。\r\n- 明确画中画支持范围：当前仅 Android 支持系统画中画；iOS 暂不支持画中画，`media-kit` 对 iOS/macOS 的播放支持不代表已提供系统画中画。\r\n- 桌面端新增“滑动调节音量/亮度”开关；关闭后不再响应两侧上下滑动，音量提示、滑条和全屏切换时的临时浮层也会及时清理。\r\n- 修复日志文件“保存”后得到 0 KB 空文件的问题；保存前会刷新日志写入，并按平台使用正确的文件写入方式。\r\n- Android 和 iOS 关闭多开同屏入口；普通桌面端保留多开能力。\r\n- 移动端播放器不再额外衰减内部音量，耳机音量由系统音量统一控制，减少音量拉满仍偏小或忽大忽小的情况。\r\n- 修复定时关闭在前后台切换、画中画和系统自由窗场景下计时或退出不可靠的问题；到点会按平台停止播放并释放相关资源，修改时长或关闭开关也会立即更新计时任务。\r\n- 调整关注页、主页、搜索和分类页面的直播卡片布局，改为固定等高网格和封面下方的信息排布，相关讨论见 discussion #76。\r\n- 修复哔哩哔哩接口触发 429 或返回空清晰度时的处理：保留有限重试并记录房间号、状态和响应摘要，获取失败时显示可重试提示，避免直播间黑屏。\r\n- 修复 Windows 全屏切换时的标题栏、最大化状态和闪动问题；退出全屏后恢复进入前的窗口状态。\r\n- 修复桌面端锁定播放器后锁图标持续悬停显示的问题，现在仅在屏幕边缘解锁区域显示。\r\n- 修复桌面端快速切换右侧关注主播时的异步竞态，过期请求不会更新当前直播间或已释放的播放器。\r\n- 补强播放器打开与恢复任务的并发保护：快速切房时会等待旧任务结束并丢弃过期回调；音量、亮度节流任务异常后也能正常释放，避免后续调节失效。\r\n- 修复 Windows 打包遗漏 `dart_quickjs.dll` 导致斗鱼播放时报 native function 加载错误的问题；构建和发布包会校验 QuickJS 原生库。\r\n\r\n## 下载说明\r\n\r\n- Android arm64：`SimpleLive-v1.12.7-arm64-v8a-release.apk`\r\n- Android armeabi-v7a：`SimpleLive-v1.12.7-armeabi-v7a-release.apk`\r\n- Android x86_64：`SimpleLive-v1.12.7-x86_64-release.apk`\r\n- Windows：`SimpleLive-Windows-v1.12.7.zip`\r\n- Linux zip：`SimpleLive-Linux-v1.12.7.zip`\r\n- Linux deb：`SimpleLive-Linux-v1.12.7-amd64.deb`\r\n- macOS dmg：`simple_live_app-1.12.7+11207-macos.dmg`\r\n- macOS zip：`simple_live_app-1.12.7+11207-macos.zip`\r\n- iOS 未签名 IPA：`ios_no_sign.ipa`\n\nUpstream release: https://github.com/June6699/dart_simple_live/releases/tag/v1.12.7",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.12.7/ios_no_sign.ipa",
+          "size": 31092611,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.12.6",
+          "buildVersion": "11206",
+          "date": "2026-06-17",
+          "localizedDescription": "## 正式版本\r\n\r\n这个版本把主 App 推进到 `1.12.6+11206`，重点是关注页展示与筛选整理、桌面端播放手势修复、抖音关注刷新链路收敛，以及之前的同步 / 导入稳定性、大关注分页、懒人模式与桌面多开端口冲突修复。TV 端和 TV-Windows 对应版本见 `tv_v1.7.7`。\r\n\r\n快手cookie导入教程见 [快手 抖音 cookie 导入SimpleLive教程](https://june6699.github.io/posts/simple-live-%E6%8A%96%E9%9F%B3-cookie-%E8%8E%B7%E5%8F%96%E5%92%8C%E5%AF%BC%E5%85%A5%E6%95%99%E7%A8%8B/) \r\n或者国内站点 [快手 抖音 cookie 导入SimpleLive教程](https://www.june6699.top/posts/simple-live-%E6%8A%96%E9%9F%B3-cookie-%E8%8E%B7%E5%8F%96%E5%92%8C%E5%AF%BC%E5%85%A5%E6%95%99%E7%A8%8B/)\r\n\r\n## 重点更新\r\n\r\n- 支持快手直播平台，感谢 @xuanxuan123xuan 的开发。\r\n- 修复桌面端直播页上下滑调节音量 / 亮度时从 0 开始计算的问题；现在会从当前播放器音量和当前应用亮度继续增减。\r\n- 新增播放页“滑动调节音量/亮度”开关，放在 `直播间设置 > 播放器`，默认开启；关闭后不再响应这类手势。\r\n- 关注页新增 `默认 / 紧凑 / 卡片` 三种显示样式，并新增“展示直播封面”开关，默认关闭；关闭时使用更紧凑的头像信息列表，开启后才显示真实直播间封面图。\r\n- 关注页新增“仅显示开播”、本地搜索主播名、进入关注页后自动刷新三项能力；自动刷新默认关闭，开启后会先显示本地列表，再异步执行一次全量刷新。\r\n- 关注刷新线程数统一为 `0 = 自动`，自动最多 4 路；手动可选 1-8 路，并直接覆盖自动判断。\r\n- 抖音关注刷新改成“状态阶段”和“手动详情补齐阶段”分离：自动刷新只跑状态接口，手动刷新才低并发补齐封面 / 标题并做抖音 roomId 校正，降低 444 触发概率。\r\n- 快手主页直播列表改为按热度从高到低展示，和其他平台主页排序体验对齐。\r\n- 关注导入、配置包恢复、局域网同步、房间同步、WebDAV 恢复只落库，不再导入完成后自动刷新直播状态。\r\n- 导入 / 同步完成后只汇总提示一次，避免大量关注导入时每 200 条频繁提示。\r\n- “刷新频繁”只在用户主动刷新并触发冷却时出现，纯导入链路不再弹出。\r\n- 关注排序统一为：特别关注直播中、特别关注未直播 / 未知、普通关注直播中、普通关注未直播 / 未知。\r\n- 关注总数超过 400 自动分页，底部悬浮分页条提供上一页、下一页、刷新当前页、刷新全部；移动端支持左右滑翻页。\r\n- 刷新当前页会先刷新全量特别关注，再刷新当前页普通关注；刷新全部会再补全量普通关注。\r\n- 刷新任务会降低当前播放房间的干扰，抖音刷新并发更保守，缓解刷新中打开抖音直播间的周期性卡顿。\r\n- 新增懒人模式开关：关播后自动切到下一个直播间、播放失败且线路 / 重试耗尽后自动切到下一个直播间，默认关闭。\r\n- 桌面端“观看历史”改为和“关注列表”一致的长条样式，“同类推荐”保持原样。\r\n- 桌面端 mpv 性能档位、同步分块、大配置批量写库、虎牙分类缓存等改动继续保留。\r\n\r\n## 桌面端与同步\r\n\r\n- 主 App desktop secondary 播放窗口不再注册 `SyncService`，避免多屏 / 多窗口播放时抢占 `23234/23235`。\r\n- UDP / HTTP 同步服务绑定失败改为非致命错误，不影响播放和主界面。\r\n- 同步页端口冲突文案改为明确提示：`23234 端口已被占用，请关闭其他 Simple Live / TV-Windows 窗口后重试`。\r\n- 同机同时打开主 App 和 TV-Windows 时，如果端口冲突，应用不会崩溃，局域网同步页会显示明确原因。\r\n- Windows 主 App 来自 `simple_live_app`，正式包为完整 zip，不发布单 exe。\r\n- 修复 Windows install 阶段缺失 `build/native_assets/windows` 时导致 `INSTALL.vcxproj` 失败的问题。\r\n- 如果关闭 Simple Live 时 Windows 弹出系统报错，可检查 `Windows Error Reporting Service` 是否被禁用；将其设为“自动”并启动服务后，issue #64 反馈该方案有效。\r\n\r\n## 下载说明\r\n\r\n- Android arm64：`SimpleLive-v1.12.6-arm64-v8a-release.apk`\r\n- Android armeabi-v7a：`SimpleLive-v1.12.6-armeabi-v7a-release.apk`\r\n- Android x86_64：`SimpleLive-v1.12.6-x86_64-release.apk`\r\n- Windows：`SimpleLive-Windows-v1.12.6.zip`\r\n- Linux zip：`SimpleLive-Linux-v1.12.6.zip`\r\n- Linux deb：`SimpleLive-Linux-v1.12.6-amd64.deb`\r\n- macOS dmg：`simple_live_app-1.12.6+11206-macos.dmg`\r\n- macOS zip：`simple_live_app-1.12.6+11206-macos.zip`\r\n- iOS 未签名 IPA：`ios_no_sign.ipa`\r\n\n\nUpstream release: https://github.com/June6699/dart_simple_live/releases/tag/v1.12.6",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.12.6/ios_no_sign.ipa",
+          "size": 30896989,
+          "minOSVersion": "13.0"
+        },
+        {
+          "version": "1.12.5",
+          "buildVersion": "11205",
+          "date": "2026-06-07",
+          "localizedDescription": "v1.12.5-fix 合并了直播间、多开、弹幕、表情、关注页、同步和平台适配等更新，并包含 iOS 返回手势与播放体验修补。\n\nUpstream release: https://github.com/June6699/dart_simple_live/releases/tag/v1.12.5-fix",
+          "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.12.5-fix/ios_no_sign.ipa",
+          "size": 29640187,
+          "minOSVersion": "13.0"
+        }
+      ],
+      "name": "Simple Live",
+      "developerName": "June6699",
+      "subtitle": "简简单单的看直播",
+      "localizedDescription": "Simple Live 是一款开源直播聚合客户端。本条目仅索引上游 GitHub Releases 中发布的未签名 iOS IPA。",
+      "iconURL": "https://raw.githubusercontent.com/June6699/dart_simple_live/master/simple_live_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+      "tintColor": "#4185A9",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "bundleIdentifier": "io.github.haukuen.venera",
+      "versions": [
+        {
+          "version": "1.17.1",
+          "buildVersion": "212",
+          "date": "2026-11-08",
+          "localizedDescription": "## What's Changed\n* fix: 修复变更无限增长问题 by @haukuen in https://github.com/haukuen/venera/pull/154\n* fix(reader): 单图加载失败不再整章重载 by @haukuen in https://github.com/haukuen/venera/pull/155\n* fix(favorites): 长按范围多选/全选/反选改为基于显示列表,修复批量删除选错漫画 by @haukuen in https://github.com/haukuen/venera/pull/156\n* fix: 修复漫画源异常导致页面永久卡加载,以及章末评论页缩放崩溃 by @haukuen in https://github.com/haukuen/venera/pull/157\n\n\n**Full Changelog**: https://github.com/haukuen/venera/compare/v1.17.0...v1.17.1\n\nUpstream release: https://github.com/haukuen/venera/releases/tag/v1.17.1",
+          "downloadURL": "https://github.com/haukuen/venera/releases/download/v1.17.1/venera-ios-1.17.1%2B212.ipa",
+          "size": 16343112,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.17.0",
+          "buildVersion": "211",
+          "date": "2026-11-07",
+          "localizedDescription": "# 本次修改了webdav同步机制，以防万一请提前做好备份\r\n\r\n## What's Changed\r\n* refactor: 解耦分层架构并拆分大文件 by @haukuen in https://github.com/haukuen/venera/pull/151\r\n* feat: 桌面端分享改为复制到剪贴板 by @haukuen in https://github.com/haukuen/venera/pull/152\r\n* feat(sync): 重写 WebDAV 同步为基于操作记录的增量引擎 by @haukuen in https://github.com/haukuen/venera/pull/153\r\n\r\n\r\n**Full Changelog**: https://github.com/haukuen/venera/compare/v1.16.0...v1.17.0\n\nUpstream release: https://github.com/haukuen/venera/releases/tag/v1.17.0",
+          "downloadURL": "https://github.com/haukuen/venera/releases/download/v1.17.0/venera-ios-1.17.0%2B211.ipa",
+          "size": 16330547,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.16.0",
+          "buildVersion": "210",
+          "date": "2026-10-02",
+          "localizedDescription": "## What's Changed\n* feat: 下载章节弹窗增加全选/反选/取消全选 by @haukuen in https://github.com/haukuen/venera/pull/140\n* Feat: 新增更新页面，优化更新逻辑 by @bgzo in https://github.com/haukuen/venera/pull/142\n* fix: CBZ 分章节导出重名章节互相覆盖 by @haukuen in https://github.com/haukuen/venera/commit/d91349cb2d0dd534cb542d4f93f57ac80361a62b\n* feat: 分章节导出支持选择章节段命名格式 by @haukuen in https://github.com/haukuen/venera/commit/947fe6932a293eb0098dbbeb7ffa7ebbc3cc1e30\n* feat: 单章导出 CBZ 的 ComicInfo.xml 写入章节标题与序号 by @haukuen in https://github.com/haukuen/venera/commit/5833205ab18186db07315ec6da6d9c9e253013cb\n* test: 同步 sanitizeFileNameWithSuffix 的 middle trim 行为 by @haukuen in https://github.com/haukuen/venera/commit/78a62ecbc9896eee9197c45049273774d9f804b8\n* fix: ComicType.sourceKey 在漫画源缺失时回退为 Unknown 键而非空指针崩溃 by @haukuen in https://github.com/haukuen/venera/commit/289d19a6af807c5bf68ba40281f0cced5edbf83d\n* chore: Android manifest configChanges 增加 navigation by @haukuen in https://github.com/haukuen/venera/commit/06a4b60642d7b3a6624483b68120f6d4c318e679\n* refactor: 统一 Material 3 设计系统 by @haukuen in https://github.com/haukuen/venera/pull/149\n* fix: 修复关闭自动同步后仍发生 WebDAV 传输 by @KIDA-MNESIA in https://github.com/haukuen/venera/pull/145\n\n## New Contributors\n* @KIDA-MNESIA made their first contribution in https://github.com/haukuen/venera/pull/145\n\n**Full Changelog**: https://github.com/haukuen/venera/compare/v1.15.0...v1.16.0\n\n\nUpstream release: https://github.com/haukuen/venera/releases/tag/v1.16.0",
+          "downloadURL": "https://github.com/haukuen/venera/releases/download/v1.16.0/venera-ios-1.16.0%2B210.ipa",
+          "size": 16147396,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.15.0",
+          "buildVersion": "209",
+          "date": "2026-07-29",
+          "localizedDescription": "## What's Changed\n* fix: 修复章节下载标记竞态与EPUB导出中断 by @haukuen in https://github.com/haukuen/venera/pull/128\n* 身份验证添加 PIN 码解锁作为备选方式 by @journey-ad in https://github.com/haukuen/venera/pull/130\n* feat: CBZ 分章节导出 by @haukuen in https://github.com/haukuen/venera/pull/133\n* feat: 阅读器 PageUp/PageDown 键功能可配置 by @haukuen in https://github.com/haukuen/venera/pull/137\n\n## New Contributors\n* @journey-ad made their first contribution in https://github.com/haukuen/venera/pull/130\n\n**Full Changelog**: https://github.com/haukuen/venera/compare/v1.14.3...v1.15.0\n\nUpstream release: https://github.com/haukuen/venera/releases/tag/v1.15.0",
+          "downloadURL": "https://github.com/haukuen/venera/releases/download/v1.15.0/venera-ios-1.15.0%2B209.ipa",
+          "size": 16127417,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.14.3",
+          "buildVersion": "208",
+          "date": "2026-07-07",
+          "localizedDescription": "**Full Changelog**: https://github.com/haukuen/venera/compare/v1.14.2...v1.14.3\n\nUpstream release: https://github.com/haukuen/venera/releases/tag/v1.14.3",
+          "downloadURL": "https://github.com/haukuen/venera/releases/download/v1.14.3/venera-ios-1.14.3%2B208.ipa",
+          "size": 16129085,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.14.2",
+          "buildVersion": "207",
+          "date": "2026-06-20",
+          "localizedDescription": "## What's Changed\r\n* fix: 修复源列表 URL 迁移后单源更新仍从旧地址下载的问题 (https://github.com/haukuen/venera/issues/107)\r\n\r\n**Full Changelog**: https://github.com/haukuen/venera/compare/v1.14.1...v1.14.2\n\nUpstream release: https://github.com/haukuen/venera/releases/tag/v1.14.2",
+          "downloadURL": "https://github.com/haukuen/venera/releases/download/v1.14.2/venera-ios-1.14.2%2B207.ipa",
+          "size": 16130759,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.14.1",
+          "buildVersion": "206",
+          "date": "2026-06-19",
+          "localizedDescription": "## What's Changed\r\n* fix: 修复评论页滑动触发收藏崩溃及双指缩放问题 by @haukuen in https://github.com/haukuen/venera/pull/105\r\n* feat: 更新漫画源仓库\r\n\r\n\r\n**Full Changelog**: https://github.com/haukuen/venera/compare/v1.14.0...v1.14.1\n\nUpstream release: https://github.com/haukuen/venera/releases/tag/v1.14.1",
+          "downloadURL": "https://github.com/haukuen/venera/releases/download/v1.14.1/venera-ios-1.14.1%2B206.ipa",
+          "size": 16129280,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "1.13.0",
+          "buildVersion": "204",
+          "date": "2026-06-06",
+          "localizedDescription": "## What's Changed\r\n* refactor: 规范cbz导出的格式 by @haukuen in https://github.com/haukuen/venera/pull/87\r\n* feat: 新增 WebDAV 漫画归档功能 by @haukuen in https://github.com/haukuen/venera/pull/88\r\n* feat: 持久化首页图片收藏的分类选择状态\r\n* feat: 搜索页面更新收藏状态\r\n* feat: 新增自动清理历史记录功能\r\n* ci: 构建完成后再创建 Release\r\n\r\n**Full Changelog**: https://github.com/haukuen/venera/compare/v1.12.0...v1.13.0\n\nUpstream release: https://github.com/haukuen/venera/releases/tag/v1.13.0",
+          "downloadURL": "https://github.com/haukuen/venera/releases/download/v1.13.0/venera-ios-1.13.0%2B204.ipa",
+          "size": 15672047,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "name": "Venera",
+      "developerName": "haukuen",
+      "subtitle": "跨平台漫画阅读器",
+      "localizedDescription": "Venera 是一款支持本地和网络漫画源的跨平台漫画阅读器。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+      "iconURL": "https://raw.githubusercontent.com/haukuen/venera/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+      "tintColor": "#4185A9",
+      "category": "books",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "bundleIdentifier": "io.nekohasekai.swipt",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "108",
+          "date": "2026-12-06",
+          "localizedDescription": "* Support local device backend without Developer Disk Image on jailbroken iOS\n* Support unsandboxed background assertions and privileges on jailbroken iOS\n* Fix iOS build tags in computer package\n* Build and publish jailbreak iOS packages\n* Support accessibility on jailbroken iOS\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n\n…",
+          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+          "size": 65676016,
+          "minOSVersion": "16.4"
+        }
+      ],
+      "name": "Swipt",
+      "developerName": "nekohasekai",
+      "subtitle": "通用 iOS 自动化平台",
+      "localizedDescription": "Swipt 是一款适用于 iPhone 和 iPad 的通用自动化平台，支持通过 JavaScript Swiplet、CLI 与兼容 MCP 的 API 自动化控制设备。需要开启开发者模式并按官方文档（https://swipt.io）完成本机配对。由于上游目前仅发布 Nightly 预发布版，本条目直接跟踪原作者 GitHub Releases 中的 Swipt.ipa。",
+      "iconURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/icon.png",
+      "tintColor": "#4185A9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Swipt connects to developer services on this device and, if you publish its API, accepts connections on the local network.",
+          "NSLocationWhenInUseUsageDescription": "Swipt gets your approximate location only to keep automating this device while you use other apps or the device is locked. It doesn’t keep your location or send it anywhere."
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "app.aidoku.Aidoku",
+      "versions": [
+        {
+          "version": "0.9.1",
+          "buildVersion": "2",
+          "date": "2026-11-30",
+          "localizedDescription": "- Aidoku Year in Review 2026: check settings on December 1st!\r\n- More download options: download next unread 1, 5, or 10 chapters (@bcmeireles).\r\n- Improved source search: search installed sources by URL and alternate names.\r\n- Fixed webtoon reader incorrectly marking chapters as read.\r\n- Other small bug fixes and features: see [the website](https://aidoku.app/release-notes/) for a more complete list.\n\nUpstream release: https://github.com/Aidoku/Aidoku/releases/tag/v0.9.1",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9.1/Aidoku.ipa",
+          "size": 15039389,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.9",
+          "buildVersion": "4",
+          "date": "2026-10-16",
+          "localizedDescription": "A small build update for 0.9 with a number of bug fixes.\r\n\r\n- Fixed some pages not loading in webtoon reader\r\n- Improved webtoon reader memory usage (hopefully fixes crash after reading multiple chapters)\r\n- Fixed crash when searching anywhere in the macOS app\r\n- Various other bug fixes\n\nUpstream release: https://github.com/Aidoku/Aidoku/releases/tag/v0.9-4",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9-4/Aidoku.ipa",
+          "size": 14753154,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.9",
+          "buildVersion": "3",
+          "date": "2026-09-03",
+          "localizedDescription": "- OCR dictionary support (iOS 18+): import Yomitan-compatible dictionaries in the app and look up words while reading.\r\n- Suwayomi built-in source: read and track from a Suwayomi instance, just like Komga and Kavita.\r\n- Auto scroll for webtoon reader: enable and press the play button to scroll without touching your device.\r\n- Fixed CloudFlare handling: CloudFlare issues that caused external sources to break should be resolved.\r\n- Overall performance improvements: the library loads much faster (@Amqx), and the webtoon reader was improved.\r\n- Source stability fixes and disable option: the issue where sources were causing the app to crash should not happen again, and now you can even disable a source that is broken until it receives an update.\r\n- Many more things: see [the website](https://aidoku.app/release-notes/) for a more complete list.\n\nUpstream release: https://github.com/Aidoku/Aidoku/releases/tag/v0.9",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9/Aidoku.ipa",
+          "size": 14731108,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.9",
+          "buildVersion": "2",
+          "date": "2026-09-03",
+          "localizedDescription": "- OCR dictionary support (iOS 18+): import Yomitan-compatible dictionaries in the app and look up words while reading.\r\n- Suwayomi built-in source: read and track from a Suwayomi instance, just like Komga and Kavita.\r\n- Auto scroll for webtoon reader: enable and press the play button to scroll without touching your device.\r\n- Fixed CloudFlare handling: CloudFlare issues that caused external sources to break should be resolved.\r\n- Overall performance improvements: the library loads much faster (@Amqx), and the webtoon reader was improved.\r\n- Source stability fixes and disable option: the issue where sources were causing the app to crash should not happen again, and now you can even disable a source that is broken until it receives an update.\r\n- Many more things: see [the website](https://aidoku.app/release-notes/) for a more complete list.\n\nUpstream release: https://github.com/Aidoku/Aidoku/releases/tag/v0.9",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.9/Aidoku.ipa",
+          "size": 11864382,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.8.4",
+          "buildVersion": "1",
+          "date": "2026-07-03",
+          "localizedDescription": "- Fixes for iOS 27: fixed settings pages freezing the app, along with other minor visual issues.\r\n- Improved backup restore time: restores should now take seconds instead of minutes. (@Amqx)\r\n- Failed download page retrying: less chance of missing pages in downloaded chapters from sources with aggressive rate limits. (@pxseu)\r\n- New chapter notifications (experimental): when Aidoku refreshes in the background, notification(s) of new chapters should be sent if enabled. (@Zareix)\r\n- Various other bug fixes and small features: see [the website](<https://aidoku.app/release-notes/>) for a more complete list.\n\nUpstream release: https://github.com/Aidoku/Aidoku/releases/tag/v0.8.4",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.8.4/Aidoku.ipa",
+          "size": 10136987,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "0.8.3",
+          "buildVersion": "3",
+          "date": "2026-05-18",
+          "localizedDescription": "- New migration flow: view series details and optionally copy data instead of completely migrating.\r\n- Kavita API key login: in addition to OIDC and basic auth, use an API key if it works better for you.\r\n- Continuous with gaps reading mode: like the Webtoon mode, but with gaps between pages.\r\n- Fixed tracker search bar: should show again on iOS 26.4+.\r\n- Improved double page reader: new page offset setting and double page handling fixes.\r\n- Various other bug fixes and small features: see [the website](<https://aidoku.app/release-notes/>) for a more complete list.\n\nUpstream release: https://github.com/Aidoku/Aidoku/releases/tag/v0.8.3",
+          "downloadURL": "https://github.com/Aidoku/Aidoku/releases/download/v0.8.3/Aidoku.ipa",
+          "size": 9287296,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "name": "Aidoku",
+      "developerName": "Aidoku",
+      "subtitle": "开源漫画阅读器",
+      "localizedDescription": "Aidoku 是一款用于 iOS 和 iPadOS 的开源漫画阅读器。本条目仅索引原作者 GitHub Releases 中发布的 IPA。",
+      "iconURL": "https://raw.githubusercontent.com/Aidoku/Aidoku/main/Shared/Assets.xcassets/AppIcon.appiconset/Icon.png",
+      "tintColor": "#4185A9",
+      "category": "books",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "versions": [
+        {
+          "version": "2.9.0",
+          "buildVersion": "1",
+          "date": "2026-07-05",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added tweak options in default signing options.\r\n* Added ability to search for identifier's in Library @ismailcarlik in https://github.com/claration/Feather/pull/652\r\n* Fixed issue in the file enumeration logic, by using the path property instead of method.\r\n* Fixed credit links.\r\n* Fixed duplicate repository in recommended repositories.\r\n\r\n## New Contributors\r\n* @xiangfeidexiaohuo made their first contribution in https://github.com/claration/Feather/pull/634\r\n* @osageling made their first contribution in https://github.com/claration/Feather/pull/642\r\n\r\n**Full Changelog**: https://github.com/claration/Feather/compare/v2.8.2...v2.9.0\n\nUpstream release: https://github.com/claration/Feather/releases/tag/v2.9.0",
+          "downloadURL": "https://github.com/claration/Feather/releases/download/v2.9.0/Feather.ipa",
+          "size": 14241853,
+          "minOSVersion": "16.0"
+        },
+        {
+          "version": "2.8.2",
+          "buildVersion": "63ec47d071c188f833fd607f152b58a5bc34ab9c",
+          "date": "2026-04-22",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added support for Catalyst targets.\r\n* Added ability to rename existing certificates.\r\n* Added Arabic localizations by @mohammed1d1 in https://github.com/CLARATION/Feather/pull/624\r\n\r\n## New Contributors\r\n* @mohammed1d1 made their first contribution in https://github.com/CLARATION/Feather/pull/624\r\n\r\n**Full Changelog**: https://github.com/CLARATION/Feather/compare/v2.7.0...v2.8.2\n\nUpstream release: https://github.com/claration/Feather/releases/tag/v2.8.2",
+          "downloadURL": "https://github.com/claration/Feather/releases/download/v2.8.2/Feather.ipa",
+          "size": 14242031,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "name": "Feather",
+      "developerName": "claration",
+      "subtitle": "iOS 本地签名工具",
+      "localizedDescription": "Feather 是一款开源的 iOS 本地签名工具。本条目仅索引原作者 GitHub Releases 中发布的 IPA。",
+      "iconURL": "https://raw.githubusercontent.com/claration/Feather/main/Feather/Resources/Assets.xcassets/AppIcon.appiconset/feather.png",
+      "tintColor": "#4185A9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "bundleIdentifier": "moye.MeloX",
+      "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "9110600",
+          "date": "2026-12-05",
+          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Downloads\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n- `MeloX-iOS-no-watch-unsigned.ipa`: unsigned package for iPhone and iPad only\n\n### Installation\n\nSign the IPA you choose before installing it.\n\n### Build Information\n\n- Version: `v1.6.0`\n- Commit: `8dc1142308582a4e26e11598bd0d26e6418365a9`\n- Build: `188`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n- `MeloX-iOS-no-watch-unsigned.ipa`：仅供 iPhone 和 iPad 使用的未签名安装包\n\n### 安装说明\n\n请选择所需的 IPA，签名后安装。\n\n### 版本信息\n\n- 版本：`v1.6.0`\n- Commit：`8dc1142308582a4e26e11598bd0d26e6418365a9`\n- 构建编号：`188`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 增加了仅含 iPhone 和 iPad 应用的 IPA，可在 CI 构建和 GitHub Release 中与含 Apple Watch 应用的版本按需选择\n- 增加了网易云音乐扫码和短信验证码登录，可切换到官方网页继续登录\n- 增加了独立的音乐插件源设置，支持 QQ 音乐扫码登录和插件提供的网页登录，搜索与播放可沿用已登录的账号\n- 增加了首页、音乐库和底部标签栏的独立显示开关与排序，同一页面可在多处显示，首页的推荐也可隐藏或移动\n- 增加了歌单、排行榜和专辑曲目列表的封面展示，封面与序号并排显示，可在通用设置中关闭\n- 增加了锁屏全屏封面，可在系统播放设置中开启。支持网易云动态封面，没有动态素材时显示静态封面（感谢 @Hurt-In-Dream）\n- 增加了锁屏和控制中心的歌曲收藏按钮，可收藏或取消收藏当前播放的网易云歌曲\n- 增加了播放器内的 AirPlay 输出选择，连接 AirPlay 设备时歌词会按系统报告的输出延迟自动对齐\n- 增加了对第三方开源歌词库 MelismaKit 的支持，可在歌词外观设置中启用。支持逐字高亮、暂停时查看歌词，以及点按跳转时的逐行跟随动画。开启歌词模糊时，自动换行会同时虚化上一句的原文和翻译\n- 增加了播放器外观中的背景渲染画质选项，可在自动、高、标准和低之间选择以平衡观感与续航\n- 修复了 iPad 播放器歌词栏边缘裁掉间奏圆点和逐字高亮的问题\n- 修复了 iPad 常规宽度下从侧栏或顶部标签打开搜索时页面空白的问题\n- 修复了 iPad 底部迷你播放器在旋转屏幕或调整窗口大小时，歌曲可能从头播放的问题\n- 修复了私人漫游只播放首批歌曲的问题。播放到队尾或向下浏览队列时会继续获取推荐\n- 修复了点击音乐插件源的信息按钮后，详情页可能立即关闭的问题\n- 修复了 QQ 音乐插件搜索提示 UNAVAILABLE 的问题。主搜索不可用时，会显示 QQ 音乐搜索建议中的匹配歌曲\n- 修复了逐字强调时歌词字体容易抖动，以及点按歌词跳转时有时缺少相邻歌词依次跟随动画的问题\n- 优化了歌词滚动与换行动效的流畅度，减少进度同步和逐帧渲染带来的卡顿\n- 优化了 Apple Music、流光和模糊封面背景的性能与功耗，预烘焙背景模糊并按系统电量与温控自动调整渲染负载\n\n## English\n\n- Added an iPhone and iPad only IPA to CI builds and GitHub Releases alongside the IPA that includes the Apple Watch app\n- Added QR code and SMS sign-in for NetEase Cloud Music, with the official website available as an alternative\n- Added dedicated Music Sources settings with QR and web sign-in. Search and playback use the account signed in to each source, including QQ Music\n- Added independent visibility and ordering for pages in Home, Library, and the tab bar. Pages can appear in multiple locations, and For You can be moved or hidden on Home\n- Added artwork alongside track numbers in playlists, charts, and albums, with an option to hide it in General settings\n- Added optional full-screen Lock Screen artwork with animated NetEase covers and a static fallback (thanks to @Hurt-In-Dream)\n- Added a Lock Screen and Control Center button to favorite or unfavorite the current NetEase song\n- Added an AirPlay route picker to the player and automatic lyric timing compensation for AirPlay output latency\n- Added the third-party open-source MelismaKit renderer in Lyrics Appearance, with word-by-word highlighting, lyrics visible while paused, and cascading line motion when tapping a lyric. With lyric blur enabled, the previous line and its translation blur together as playback moves on\n- Added a Background Render Quality option in Player Appearance (Automatic, High, Standard, Low) to balance visual detail and battery life\n- Fixed clipped interlude dots and word highlights at the edge of the iPad lyrics panel\n- Fixed a blank Search page when opened from the sidebar or top tab bar on iPad\n- Fixed songs sometimes restarting when rotating an iPad or resizing its window with the mini player visible\n- Fixed Personal FM stopping after its first batch. Playing to the end or scrolling down the queue fetches more recommendations\n- Fixed music source details sometimes closing immediately after tapping the Info button\n- Fixed QQ Music search\n\n…",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.6.0/MeloX-iOS-unsigned.ipa",
+          "size": 34402925,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "9110500",
+          "date": "2026-11-28",
+          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Download\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n\n### Installation\n\nThe IPA is unsigned and must be signed before installation.\n\n### Build Information\n\n- Version: `v1.5.0`\n- Commit: `4934cc9e7d1fff4961278070e6ac4eb3b6b91e55`\n- Build: `178`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n\n### 安装说明\n\n该 IPA 未签名，需要自行签名后安装。\n\n### 版本信息\n\n- 版本：`v1.5.0`\n- Commit：`4934cc9e7d1fff4961278070e6ac4eb3b6b91e55`\n- 构建编号：`178`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 增加了「本地音乐」，可批量导入音频离线播放，也可扫描文件夹及其子目录，在原位置播放歌曲。再次扫描可更新曲库，支持按歌名、歌手或专辑搜索\n- 增加了本地歌词，可读取音频内嵌歌词或手动指定歌词文件，扫描的歌曲还会自动匹配同目录的同名歌词。LRC 随播放逐行高亮，TTML 支持逐词同步，TXT 可滚动阅读\n- 增加了自定义歌词源，支持通过 HTTPS 地址模板获取 LRC、TTML 或 JSON 歌词，并在歌词设置中切换来源\n- 增加了音乐源插件，可在通用设置中导入、配置和启用 .meisource 插件，搜索时可切换到内置的 QQ 音乐或 iTunes 试听源\n- 增加了歌单手动排序，可拖动调整音乐库中的歌单或自建歌单中的歌曲顺序，保存后同步到网易云音乐\n- 增加了 melox:// 跳转链接，可直接打开歌曲、歌单、专辑或歌手详情，例如 melox://song/186016\n- 增加了 iPad 原生侧栏和宽窗口底部播放条。侧栏可直接访问搜索、音乐库分类和账号，播放条可直接打开歌词或队列（感谢 @wobuhui666）\n- 增加了 iPad 歌单、榜单和专辑详情页的分栏布局，封面和简介并排显示，下方展示整宽歌曲列表（感谢 @wobuhui666）\n- 增加了适配 iPad 窗口宽度的卡片布局，首页推荐和音乐库网格随窗口调整，发现页的推荐竖卡与下方歌单网格对齐（感谢 @wobuhui666）\n- 增加了 iPad 全屏播放器对分屏和窗口旋转的适配，封面、歌词与队列随可用空间调整（感谢 @wobuhui666）\n- 增加了「一起听」的本机随机播放、单曲循环和列表循环选项（感谢 @Ranco7）\n- 增加了「混合播放」设置，开启后可同时听到音乐和其他 App 的声音（感谢 @Ranco7）\n- 增加了「搜索」标签的快捷输入功能，再次点按即可直接输入关键词\n- 修改了制作团队与歌手详情页的 UI，使其更贴合 Apple Music\n- 修复了快速拖动播放进度条时反复缓冲、播放卡顿的问题\n- 修复了 iOS「音乐」与「发现」内容重复的问题。「音乐」提供新歌与新碟，「发现」保留分类歌单和排行榜\n- 修复了深色播放器中歌词分享按钮的文字和图标不可见的问题\n- 修复了「一起听」切歌后进度跳回、本机播放操作偶尔未同步，以及更新歌单时重复执行旧播放指令的问题（感谢 @Ranco7）\n- 修复了播放地址暂时获取失败时立即提示歌曲不可播放的问题，现在会先自动重试（感谢 @Ranco7）\n\n## English\n\n- Added Local Music. Import audio files for offline playback or scan a folder and its subfolders to play tracks in place. Rescan to update the library, or search it by title, artist, or album\n- Added local lyrics. Scanned tracks can use a matching lyrics file, and any local track can use embedded lyrics or a file you choose. LRC highlights by line, TTML supports word timing, and plain-text lyrics can be scrolled\n- Added custom lyrics sources that fetch LRC, TTML, or JSON lyrics using HTTPS URL templates. Switch sources in Lyrics settings\n- Added music source plugins. Import, configure, and enable .meisource files in General settings, or select the built-in QQ Music or iTunes Previews source in Search\n- Added manual ordering for library playlists and tracks in playlists you created. Drag to reorder, then save to sync with NetEase Cloud Music\n- Added melox:// links to open songs, playlists, albums, and artists directly, such as melox://song/186016\n- Added a native iPad sidebar with shortcuts to Search, library categories, and the account. The playback bar in wide windows opens lyrics or the queue directly (thanks to @wobuhui666)\n- Added a split header on iPad playlist, chart, and album pages, with artwork beside the description and a full-width track list below (thanks to @wobuhui666)\n- Added adaptive layouts for iPad Home recommendations and library grids. Portrait recommendation cards on Discover align with the playlist grid as the window changes width (thanks to @wobuhui666)\n- Added iPad player layouts for Split View and rotation. Artwork, lyrics, and the queue resize to fit the available space (thanks to @wobuhui666)\n- Added local shuffle, repeat-one, and repeat-all options to Listen Together (thanks to @Ranco7)\n- Added a Mix playback setting to play music alongside audio from other apps (thanks to @Ranco7)\n- Added a shortcut to start typing by tapping the Search tab again\n- Updated the song credits and artist pages to more closely match the design of \n\n…",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.5.0/MeloX-iOS-unsigned.ipa",
+          "size": 31272636,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "9110401",
+          "date": "2026-10-30",
+          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Download\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n\n### Installation\n\nThe IPA is unsigned and must be signed before installation.\n\n### Build Information\n\n- Version: `v1.4.1`\n- Commit: `09713edb847a0f0a3515a34f779cc630d4fe5985`\n- Build: `148`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n\n### 安装说明\n\n该 IPA 未签名，需要自行签名后安装。\n\n### 版本信息\n\n- 版本：`v1.4.1`\n- Commit：`09713edb847a0f0a3515a34f779cc630d4fe5985`\n- 构建编号：`148`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 首页每日推荐等快捷入口默认使用更小的紧凑卡片，可在通用设置中切换大小\n- 新增首页推荐、音乐库和歌单信息自动缓存，再次打开时优先显示已有内容，网络刷新失败时保留缓存\n- 修复了播放队列中播放模式控件吸顶切换时，歌曲列表和滚动指示条位置跳动的问题（感谢 @Fab1e2000）\n\n## English\n\n- Home shortcuts, including Daily Recommendations, now use smaller cards by default, with a compact layout toggle in General settings\n- Added automatic caching for home recommendations, library lists, and playlist details, with cached content shown first and preserved when network refreshes fail\n- Fixed jumps in the song list and scroll indicator when playback mode controls pin or unpin at the top of the queue (thanks to @Fab1e2000)\n\n\nUpstream release: https://github.com/youshen2/MeloX/releases/tag/v1.4.1",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.4.1/MeloX-iOS-unsigned.ipa",
+          "size": 30440912,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "9110400",
+          "date": "2026-10-24",
+          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Download\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n\n### Installation\n\nThe IPA is unsigned and must be signed before installation.\n\n### Build Information\n\n- Version: `v1.4.0`\n- Commit: `9c2f87b57b54ddbab76a4a53736f4840719a0947`\n- Build: `138`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n\n### 安装说明\n\n该 IPA 未签名，需要自行签名后安装。\n\n### 版本信息\n\n- 版本：`v1.4.0`\n- Commit：`9c2f87b57b54ddbab76a4a53736f4840719a0947`\n- 构建编号：`138`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 初步适配 iPhone Duo\n- 增加了听歌识曲的应用内音频来源，以及 iOS 27 的跨 App 本机内录\n- 增加了歌单、专辑和收藏歌曲的「定位到正在播放」功能\n- 修复了音乐库分类切换入口只有标题收起后才显示的问题\n- 修复了蜂窝网络下无法修改无线网络播放音质的问题\n- 修复了歌单与专辑收藏失败的问题（感谢 @Fab1e2000）\n- 修复了切歌后沿用上一首播放进度，以及延迟网络回调可能导致崩溃的问题（感谢 @Arcdiverrr1026）\n- 修复了音译歌词逐字高亮错乱、换行后提前变白的问题\n- 修复了同一句歌词换行后各行文字大小不一致的问题\n\n## English\n\n- Added initial iPhone Duo support\n- Added App Audio for Song Recognition and cross-app System Audio capture on iOS 27\n- Added “Locate Now Playing” to playlists, albums, and favorite songs\n- Fixed the library category switcher being available only after the navigation title collapsed\n- Fixed Wi-Fi playback quality changes being applied to cellular quality when using cellular data\n- Fixed failures when adding playlists and albums to favorites (thanks to @Fab1e2000)\n- Fixed tracks inheriting the previous song's playback position and potential crashes from late network callbacks (thanks to @Arcdiverrr1026)\n- Fixed incorrect word-by-word highlighting and premature highlighting after line wrapping in transliterated lyrics\n- Fixed inconsistent text sizes across wrapped lines of the same lyric\n\n\nUpstream release: https://github.com/youshen2/MeloX/releases/tag/v1.4.0",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.4.0/MeloX-iOS-unsigned.ipa",
+          "size": 30363506,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "9110300",
+          "date": "2026-10-16",
+          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Download\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n\n### Installation\n\nThe IPA is unsigned and must be signed before installation.\n\n### Build Information\n\n- Version: `v1.3.0`\n- Commit: `a41ea0e1e1fa69fb543d827b853fe3aff5420951`\n- Build: `124`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n\n### 安装说明\n\n该 IPA 未签名，需要自行签名后安装。\n\n### 版本信息\n\n- 版本：`v1.3.0`\n- Commit：`a41ea0e1e1fa69fb543d827b853fe3aff5420951`\n- 构建编号：`124`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 增加了歌手关注与取消关注，以及可搜索的已关注歌手音乐库页面\n- 增加了搜索联想与输入补全，可在通用设置中开启或关闭\n- 增加了从自建歌单移除歌曲的功能\n- 增加了自建歌单删除功能，支持删除前确认\n- 增加了新建公开与私密歌单，支持在添加歌曲时直接创建歌单\n- 修复了 Apple Music 歌词快速换句时滚动跟不上播放进度的问题\n- 修复了 iPad 全屏歌词边缘露出播放器背景、退出按钮被状态栏遮挡的问题\n- 修复了歌词跳转后与歌曲播放不同步的问题\n- 修复了 EVA 歌词界面进入时未随背景渐入的问题\n- 修复了 iPad 播放器收起与展开歌词按钮的尺寸和对齐问题\n- 优化了全屏天际歌词的换句动画，衔接更自然\n- 优化了搜索分类切换，返回已查看的分类时更快\n- 优化了跳转、暂停与重播时的播放进度显示\n- 优化了 iPad 播放器，采用桌面端样式的双栏布局与常驻播放控制\n\n## English\n\n- Added artist follow controls and a searchable Followed Artists library page\n- Added search suggestions and text completion, with a toggle in General settings\n- Added the ability to remove songs from your own playlists\n- Added deletion of your own playlists with confirmation\n- Added public and private playlist creation, including creating a playlist while adding a song\n- Fixed Apple Music lyrics falling behind playback during rapid line changes\n- Fixed the player background showing around iPad full-screen lyrics and the exit button overlapping the status bar\n- Fixed lyrics falling out of sync with playback after seeking\n- Fixed EVA lyrics appearing abruptly instead of fading in with the background\n- Fixed the size and alignment of the iPad player's collapse and expand-lyrics buttons\n- Improved full-screen Skyline lyrics with smoother transitions between lines\n- Improved search category switching so previously viewed results appear faster\n- Improved progress display when seeking, pausing, and replaying songs\n- Improved the iPad player with a desktop-style two-column layout and persistent playback controls\n\n\nUpstream release: https://github.com/youshen2/MeloX/releases/tag/v1.3.0",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.3.0/MeloX-iOS-unsigned.ipa",
+          "size": 27881976,
+          "minOSVersion": "26.0"
+        },
+        {
+          "version": "2.0",
+          "buildVersion": "9110201",
+          "date": "2026-09-05",
+          "localizedDescription": "## English\n\nThis MeloX iOS + Apple Watch release was built automatically by GitHub Actions.\n\n### MeloX Website\n\nVisit the [MeloX website](https://melox.luoxe.cn/) for project information and the latest news.\n\n### Download\n\n- `MeloX-iOS-unsigned.ipa`: unsigned iOS package containing the Apple Watch app\n\n### Installation\n\nThe IPA is unsigned and must be signed before installation.\n\n### Build Information\n\n- Version: `v1.2.1`\n- Commit: `1fe5fbab3f554e8529c4847fc54281a472b7b61a`\n- Build: `104`\n\n## 简体中文\n\n这是由 GitHub Actions 自动构建的 MeloX iOS + Apple Watch 发行版本。\n\n### MeloX 官网\n\n访问 [MeloX 官网](https://melox.luoxe.cn/) 了解项目与最新动态。\n\n### 下载说明\n\n- `MeloX-iOS-unsigned.ipa`：包含 Apple Watch App 的 iOS 未签名安装包\n\n### 安装说明\n\n该 IPA 未签名，需要自行签名后安装。\n\n### 版本信息\n\n- 版本：`v1.2.1`\n- Commit：`1fe5fbab3f554e8529c4847fc54281a472b7b61a`\n- 构建编号：`104`\n\n## What's New / 更新内容\n\n## 简体中文\n\n- 增加了多声部同时唱词与独立逐字高亮\n- 增加了收藏专辑入口\n- 修复了蓝牙音频设备断开后播放未自动暂停的问题\n- 修复了逐字歌词切换时的闪烁问题\n- 优化了歌词加载性能和动效连贯性\n- 完善了 TTML 歌词解析\n- 优化了 Apple Watch 逐字歌词获取与回退\n- 优化了播放器菜单的歌词源选择\n\n## English\n\n- Added simultaneous vocal parts with independent word highlighting\n- Added access to favorite albums\n- Fixed playback not pausing when a Bluetooth audio device disconnects\n- Fixed flickering during word-synced lyric transitions\n- Improved lyric loading performance and animation continuity\n- Improved TTML lyric parsing\n- Improved word-synced lyric fetching and fallback on Apple Watch\n- Refined lyric source selection in the player menu\n\n\nUpstream release: https://github.com/youshen2/MeloX/releases/tag/v1.2.1",
+          "downloadURL": "https://github.com/youshen2/MeloX/releases/download/v1.2.1/MeloX-iOS-unsigned.ipa",
+          "size": 27542233,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "name": "MeloX",
+      "developerName": "youshen2",
+      "subtitle": "第三方网易云音乐客户端",
+      "localizedDescription": "MeloX 是一款使用原生 SwiftUI 构建的第三方网易云音乐客户端，界面参考 Apple Music 液体玻璃设计，支持逐字歌词、均衡器与离线下载。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+      "iconURL": "https://raw.githubusercontent.com/youshen2/MeloX/main/MeloX/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#4185A9",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
