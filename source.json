@@ -94,7 +94,13 @@
     "com.henge.app",
     "sh.ppy.osulazer",
     "eu.vcmi.vcmiclient",
-    "com.utmapp.UTM"
+    "com.utmapp.UTM",
+    "eu.pokemmo.client",
+    "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+    "com.joemattiello.iCube",
+    "com.joemattiello.iFly",
+    "com.zurac.BudgetBuddy",
+    "org.brandonplank.flappybird"
   ],
   "apps": [
     {
@@ -3862,6 +3868,220 @@
           "NSLocationWhenInUseUsageDescription": "UTM requests location data periodically to ensure the system keeps the background process active. Location data will never leave the device.",
           "NSMicrophoneUsageDescription": "Permission is required for any virtual machine to record from the microphone."
         }
+      }
+    },
+    {
+      "bundleIdentifier": "eu.pokemmo.client",
+      "versions": [
+        {
+          "version": "35119",
+          "buildVersion": "35119",
+          "date": "2026-11-19",
+          "localizedDescription": "Updated from https://pokemmo.com/altstore/\n\nUpstream source: https://pokemmo.com/altstore/",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=35119",
+          "size": 133893685,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "name": "PokeMMO",
+      "developerName": "PokeMMO",
+      "subtitle": "跨平台宝可梦多人在线网游客户端",
+      "localizedDescription": "PokeMMO 是一款支持跨平台联机的宝可梦多人在线网游客户端，玩家可在同一世界中冒险、对战与交易。运行需要用户自行提供原版游戏 ROM 文件及注册账号。本条目仅索引官方软件源（pokemmo.com）中发布的 iOS IPA。",
+      "iconURL": "https://pokemmo.com/build/images/altstore.f5930b35.png",
+      "tintColor": "#4185A9",
+      "category": "games",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "bundleIdentifier": "me.oatmealdome.DolphiniOS-njb-patreon-beta",
+      "versions": [
+        {
+          "version": "5.0.0b6",
+          "buildVersion": "26",
+          "date": "2026-06-16",
+          "localizedDescription": "Beta 6 adds support for JIT on non-jailbroken devices running iOS 26.6 and iOS 27 beta.\n\nUpstream source: https://altstore.oatmealdome.me/",
+          "downloadURL": "https://github.com/OatmealDome/dolphin-ios/releases/download/v5.0.0b6/Non-Jailbroken.ipa",
+          "size": 17963367,
+          "minOSVersion": "14.0"
+        }
+      ],
+      "name": "DolphiniOS (Public Beta)",
+      "developerName": "OatmealDome",
+      "subtitle": "GameCube 与 Wii 开源模拟器测试版",
+      "localizedDescription": "DolphiniOS 是面向 iOS 与 iPadOS 的开源 GameCube / Wii 模拟器。由于正式版停留在较旧版本，本条目索引官方软件源（altstore.oatmealdome.me）中的 Public Beta 分支以支持新系统与 StikDebug 等工具启用的 JIT 加速。游戏镜像需由用户自行准备。",
+      "iconURL": "https://cdn.oatmealdome.me/dolphinios/AppIcon.appiconset/BetaAppStore.png",
+      "tintColor": "#4185A9",
+      "category": "games",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "DolphiniOS uses the local network to find and communicate with AltServer."
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "com.joemattiello.iCube",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1095",
+          "date": "2026-12-03",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1095.ipa",
+          "size": 146145880,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "name": "iCube",
+      "developerName": "Provenance Emu",
+      "subtitle": "Provenance 团队独立 GameCube 与 Wii 模拟器",
+      "localizedDescription": "iCube 是由 Provenance 团队独立维护的 GameCube 与 Wii 模拟器，需要 iOS 17.0 或更高版本，可与 DolphiniOS 按需并存。游戏镜像需由用户自行准备，部分游戏建议配合 JIT 提升帧率。本条目仅索引官方软件源（provenance-emu.com）中发布的 iOS IPA。",
+      "iconURL": "https://icube-emu.com/icon-1024.png",
+      "tintColor": "#4185A9",
+      "category": "games",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.activities",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.security.app-sandbox",
+          "com.apple.security.application-groups",
+          "com.apple.security.cs.allow-jit",
+          "com.apple.security.cs.allow-unsigned-executable-memory",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NFCReaderUsageDescription": "iCube reads and writes NFC tags that launch a game from your library.",
+          "NSCameraUsageDescription": "iCube uses the camera to scan Emulation Server pairing codes.",
+          "NSLocalNetworkUsageDescription": "iCube uses your local network to discover DSU controllers, to share your library with nearby devices, and to hand a game off to another device. Transfers between devices are not encrypted.",
+          "NSMicrophoneUsageDescription": "The microphone stands in for the GameCube Microphone and Wii Speak in games that support them.",
+          "NSMotionUsageDescription": "Headphone motion keeps spatial game audio anchored while you turn your head.",
+          "NSPhotoLibraryAddUsageDescription": "Used to save gameplay clips you record with Instant Replay."
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "com.joemattiello.iFly",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1796278651",
+          "date": "2026-12-03",
+          "localizedDescription": "iFly 1.0.0 (build 1796278651) for iOS\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796278651/iFly-1.0.0-1796278651.ipa",
+          "size": 111207378,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "name": "iFly",
+      "developerName": "Provenance Emu",
+      "subtitle": "Provenance 团队独立 Dreamcast 模拟器",
+      "localizedDescription": "iFly 是由 Provenance 团队独立维护的 Sega Dreamcast 模拟器，需要 iOS 17.4 或更高版本，支持手柄、局域网传包与游戏联机辅助功能。游戏镜像需由用户自行准备。本条目仅索引官方软件源（provenance-emu.com）中发布的 iOS IPA。",
+      "iconURL": "https://ifly-emu.com/icon-1024.png",
+      "tintColor": "#4185A9",
+      "category": "games",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.associated-domains",
+          "com.apple.developer.icloud-container-environment",
+          "com.apple.developer.icloud-container-identifiers",
+          "com.apple.developer.icloud-services",
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.nfc.readersession.formats",
+          "com.apple.developer.sustained-execution",
+          "com.apple.developer.ubiquity-container-identifiers",
+          "com.apple.developer.ubiquity-kvstore-identifier",
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NFCReaderUsageDescription": "iFly reads and writes NFC tags that start your games.",
+          "NSCameraUsageDescription": "iFly uses the camera to scan Emulation Server pairing codes.",
+          "NSLocalNetworkUsageDescription": "iFly uses your local network to upload ROMs, find Emulation Servers, and connect to nearby iFly devices.",
+          "NSMicrophoneUsageDescription": "Some Dreamcast games support microphone input for voice chat and gameplay features"
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "com.zurac.BudgetBuddy",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "15",
+          "date": "2026-08-22",
+          "localizedDescription": "2.0 (8):\r\n- iOS 4 Keyboard\r\n- Autocorrect\r\n- Predictive Touch\r\n- Text Suggestions\r\n- Magnifiers\r\n- Text Selection\r\n- Cut, Copy & Paste\r\n- Keyboard Variants\n\nUpstream release: https://github.com/zzanehip/The-OldOS-Project/releases/tag/2.0_8",
+          "downloadURL": "https://github.com/zzanehip/The-OldOS-Project/releases/download/2.0_8/OldOS.ipa",
+          "size": 85139997,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "name": "OldOS",
+      "developerName": "zzanehip",
+      "subtitle": "SwiftUI 完整复刻的经典 iOS 4 系统",
+      "localizedDescription": "OldOS 是一款使用 SwiftUI 精心复刻经典 iOS 4 界面与内置应用的开源怀旧项目，还原了拟物图标、锁屏滑动与经典系统应用体验。本条目仅索引原作者 GitHub Releases 中发布的 OldOS.ipa。",
+      "iconURL": "https://raw.githubusercontent.com/zzanehip/The-OldOS-Project/2.0_8/OldOS/OldOS/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "tintColor": "#4185A9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.game-center",
+          "com.apple.developer.networking.wifi-info",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSAppleMusicUsageDescription": "To view, play, and experience your music in OldOS, please enable access to your music library. ",
+          "NSCameraUsageDescription": "To take photos in OldOS, please enable access to your camera.",
+          "NSContactsUsageDescription": "To view and manage your contacts in OldOS, please enable access to your contacts list.",
+          "NSLocationAlwaysAndWhenInUseUsageDescription": "To enable maps to work properly, and see your current wifi network in Settings, please enable access to your location. Then close and re-open the Maps app.",
+          "NSLocationAlwaysUsageDescription": "To enable maps to work properly, and see your current wifi network in Settings, please enable access to your location. Then close and re-open the Maps app.",
+          "NSLocationWhenInUseUsageDescription": "To enable maps to work properly, and see your current wifi network in Settings, please enable access to your location. Then close and re-open the Maps app.",
+          "NSMicrophoneUsageDescription": "To record your audio while filming a video in OldOS, please in enable microphone access.",
+          "NSPhotoLibraryAddUsageDescription": "To view, manage, and add photos to your photo library in OldOS, please enable access. Then close and re-open the Photos app.",
+          "NSPhotoLibraryUsageDescription": "To view, manage, and add photos to your photo library in OldOS, please enable access. Then close and re-open the Photos app."
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "org.brandonplank.flappybird",
+      "versions": [
+        {
+          "version": "4.5",
+          "buildVersion": "1",
+          "date": "2026-09-10",
+          "localizedDescription": "**Full Changelog**: https://github.com/brandonplank/flappybird/compare/4.3...4.5\r\n\r\n* Added support for iOS 27\r\n* Made the bird act like the original game\r\n\r\nMore coming soon.\r\nsorry for 4 years without updates :(\n\nUpstream release: https://github.com/brandonplank/flappybird/releases/tag/4.5",
+          "downloadURL": "https://github.com/brandonplank/flappybird/releases/download/4.5/org.brandonplank.flappybird.ipa",
+          "size": 1238203,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "name": "Flappy Bird",
+      "developerName": "brandonplank",
+      "subtitle": "纯 Swift 1:1 复刻的经典像素小游戏",
+      "localizedDescription": "Flappy Bird 是使用纯 Swift 1:1 复刻经典像素休闲游戏 Flappy Bird 的开源项目，适配现代 iOS 屏幕与高刷显示。本条目仅索引原作者 GitHub Releases 中发布的 IPA。",
+      "iconURL": "https://raw.githubusercontent.com/brandonplank/flappybird/4.5/Flappy%20Bird/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "tintColor": "#4185A9",
+      "category": "games",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "get-task-allow"
+        ],
+        "privacy": {}
       }
     }
   ],

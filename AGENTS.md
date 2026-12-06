@@ -88,6 +88,12 @@
 | Henge | `Leviidev/Henge` | `^Henge\.ipa$` |
 | osu!lazer | `ppy/osu` | `^osu\.iOS\.ipa$` |
 | VCMI | `vcmi/vcmi` | `^VCMI-iOS\.ipa$` |
+| PokeMMO | `https://pokemmo.com/altstore/` | `eu.pokemmo.client` |
+| DolphiniOS (Public Beta) | `https://altstore.oatmealdome.me/` | `me.oatmealdome.DolphiniOS-njb-patreon-beta` |
+| iCube | `https://provenance-emu.com/apps.json` | `com.joemattiello.iCube` |
+| iFly | `https://provenance-emu.com/apps.json` | `com.provenance.ifly` |
+| OldOS | `zzanehip/The-OldOS-Project` | `^OldOS\.ipa$` |
+| Flappy Bird | `brandonplank/flappybird` | `^org\.brandonplank\.flappybird\.ipa$` |
 
 ## 文件说明
 
