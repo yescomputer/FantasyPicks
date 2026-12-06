@@ -9,7 +9,6 @@
 | FluxDO | `Lingyan000/fluxdo` | `(?:.*ios.*\|fluxdo.*)\.ipa$` |
 | Simple Live | `June6699/dart_simple_live` | `^ios_no_sign\.ipa$` |
 | Reynard Browser | `minh-ton/reynard-browser` | `^Reynard\.ipa$` |
-| Mangayomi | `kodjodevf/mangayomi` | `^Mangayomi-.*-ios\.ipa$` |
 | Anx Reader | `Anxcye/anx-reader` | `^Anx-Reader-ios-.*-unsigned\.ipa$` |
 | NipaPlay-Reload | `AimesSoft/NipaPlay-Reload` | `^NipaPlay_.*_iOS_arm64\.ipa$` |
 | Kazumi | `Predidit/Kazumi` | `^Kazumi_ios_.*_no_sign\.ipa$` |
@@ -30,6 +29,64 @@
 | IPA Decrypt | `Re13orn/IPA-Decrypt` | `^IPA-Decrypt-iOS-.*-unsigned\.ipa$` |
 | Swipterm | `swipt-automation/Swipterm` | `^Swipterm\.ipa$` |
 | Andarium | `imxieyi/Kernarium` | `^Andarium-.*\.ipa$` |
+| Breeze | `breeze-project-org/Breeze` | `^Breeze-iOS-v.*\.ipa$` |
+| VeneraNext | `CyrilPeng/Venera-Next` | `^VeneraNext-ios-.*\.ipa$` |
+| 小浣熊阅读 | `Aminark/legado-ios` | `^legado-ios-.*-unsigned\.ipa$` |
+| Fushi | `hajisensai/Fushi` | `^fushi-.*-ios\.ipa$` |
+| ReadAware | `ahpxex/read-aware` | `^ReadAware-(?:v.*-)?ios-arm64\.ipa$` |
+| EhPanda | `EhPanda-Team/EhPanda` | `^EhPanda-AltStore\.ipa$` |
+| Pikapika | `ComicSparks/pikapika` | `^pikapika-.*-ios_nosign.*\.ipa$` |
+| Jasmine | `ComicSparks/jasmine` | `^jasmine-.*-nosign\.ipa$` |
+| Haka Comic | `raoxwup/haka_comic` | `^no-codesign-ios-.*\.ipa$` |
+| Absorb | `pounat/absorb` | `^absorb-.*\.ipa$` |
+| Animeko | `open-ani/animeko` | `^ani-[0-9.].*\.ipa$` |
+| oneAnime | `Predidit/oneAnime` | `^oneAnime_ios_.*_no_sign\.ipa$` |
+| AnimeFlow | `openAnimeFlow/AnimeFlow` | `^AnimeFlow-ios-.*\.ipa$` |
+| Metrolist | `MetrolistGroup/Metrolist` | `^Metrolist\.ipa$` |
+| Mornye | `mornyeapp/Mornye` | `^Mornye-.*-ios-unsigned\.ipa$` |
+| Kumone | `missuo/kumone` | `^Kumone-iOS-.*\.ipa$` |
+| Streamyfin | `streamyfin/streamyfin` | `^streamyfin-ios\.ipa$` |
+| Cinetry | `gstory0404/Cinetry` | `^Cinetry_.*_ios\.ipa$` |
+| LiLite | `liuliuya2333/LiLite` | `^LiLite-.*-unsigned\.ipa$` |
+| DouDuo | `81199000/DouDuo` | `^DouDuo-.*-unsigned\.ipa$` |
+| Opaline | `verback2308/Opaline` | `^Opaline_.*\.ipa$` |
+| Off Grid AI | `off-grid-ai/OGAM` | `^OffgridMobile-.*\.ipa$` |
+| Conduit | `cogwheel0/conduit` | `^conduit\.ipa$` |
+| Poki | `JosssphZhou/poki` | `^Poki-.*\.ipa$` |
+| Luker | `funnycups/Luker` | `^Luker-.*-ios-unsigned\.ipa$` |
+| OpenCode Mobile | `alvarolorentedev/opencode-mobile` | `^opencode-mobile\.ipa$` |
+| Bangumi | `czy0729/Bangumi` | `^bangumi_v.*\.ipa$` |
+| 知乎-- | `huamurui/zhihu-minus-minus` | `^zhihu-minus-minus-.*-unsigned\.ipa$` |
+| TiebaPure | `infinityf4p/TiebaPure-iOS` | `^TiebaPure-.*-unsigned\.ipa$` |
+| 虎扑X | `bidabrain/hupuX` | `^HupuX-unsigned\.ipa$` |
+| Voyager | `aeharding/voyager` | `^Voyager-iOS-.*\.ipa$` |
+| Hackers | `weiran/Hackers` | `^Hackers\.ipa$` |
+| Gopeed | `GopeedLab/gopeed` | `^Gopeed-v.*-ios\.ipa$` |
+| FluxDown | `zerx-lab/FluxDown` | `^FluxDown-.*-ios-sideload-unsigned\.ipa$` |
+| ServerBox | `lollipopkit/flutter_server_box` | `^ServerBox_.*_NoSign\.ipa$` |
+| Code App | `thebaselab/codeapp` | `^Code\.ipa$` |
+| Open Screen Sharing | `nekohasekai/open-screen-sharing` | `^OpenScreenSharing\.ipa$` |
+| Airhand | `sqlpxc/airhand` | `^Airhand_.*_ios-unsigned\.ipa$` |
+| OpenParsec | `NearFrame/OpenParsec` | `^OpenParsec\.ipa$` |
+| Nyxian | `emexlab/Nyxian` | `^Nyxian\.ipa$` |
+| MiniWatts | `ResistanceTo/MiniWatts` | `^MiniWatts-unsigned\.ipa$` |
+| LinuxRunner | `mxhm11cr/LinuxRunner` | `^LinuxRunner-.*\.ipa$` |
+| LinPad | `fspecii/LinPad` | `^LinPad-.*\.ipa$` |
+| Tamio | `zxfccmm4/tamio` | `^TamioMobile-v.*\.ipa$` |
+| Ksign | `Nyasami/Ksign` | `^Ksign\.ipa$` |
+| Clip | `https://cdn.altstore.io/file/altstore/apps.json` | `com.rileytestut.Clip` |
+| Saber | `saber-notes/saber` | `^Saber_v.*\.ipa$` |
+| 文析助手 | `z7786/wenxi` | `^asterlink-.*-ios-arm64-unsigned\.ipa$` |
+| BeeCount | `TNT-Likely/BeeCount` | `^beecount-.*-unsigned\.ipa$` |
+| Delta | `https://cdn.altstore.io/file/altstore/apps.json` | `com.rileytestut.Delta` |
+| Manic EMU | `Manic-EMU/ManicEMU` | `^ManicEMU\..*\.SideloadJIT\.ipa$` |
+| Provenance | `Provenance-Emu/Provenance` | `^Provenance-.*-iOS\.ipa$` |
+| SameBoy | `LIJI32/SameBoy` | `^sameboy_ios_v.*\.ipa$` |
+| S2Arm | `jhaizhou-ops/S2Arm` | `^S2Arm\.ipa$` |
+| Husk | `Leviidev/Husk` | `^Husk\.ipa$` |
+| Henge | `Leviidev/Henge` | `^Henge\.ipa$` |
+| osu!lazer | `ppy/osu` | `^osu\.iOS\.ipa$` |
+| VCMI | `vcmi/vcmi` | `^VCMI-iOS\.ipa$` |
 
 ## 文件说明
 

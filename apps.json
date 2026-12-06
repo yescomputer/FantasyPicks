@@ -91,19 +91,6 @@
     "tintColor": "#4185A9"
   },
   {
-    "name": "Mangayomi",
-    "github": "kodjodevf/mangayomi",
-    "assetRegex": "^Mangayomi-.*-ios\\.ipa$",
-    "includePrereleases": false,
-    "releaseLimit": 30,
-    "developerName": "kodjodevf",
-    "subtitle": "跨平台漫画与动漫阅读器",
-    "description": "Mangayomi 是一款跨平台漫画与动漫阅读器，通过扩展支持多种内容源。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
-    "iconURL": "https://raw.githubusercontent.com/kodjodevf/mangayomi/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-    "category": "books",
-    "tintColor": "#4185A9"
-  },
-  {
     "name": "Anx Reader",
     "github": "Anxcye/anx-reader",
     "assetRegex": "^Anx-Reader-ios-.*-unsigned\\.ipa$",
@@ -576,6 +563,1378 @@
         "NSLocationWhenInUseUsageDescription": "Andarium shares this device's location only when you turn on Location, so that apps in the virtual machine can use it.",
         "NSMicrophoneUsageDescription": "Andarium records from the microphone only when you turn on Microphone, so that apps in the virtual machine can use it."
       }
+    }
+  },
+  {
+    "name": "Breeze",
+    "github": "breeze-project-org/Breeze",
+    "assetRegex": "^Breeze-iOS-v.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "breeze-project-org",
+    "subtitle": "插件化跨平台漫画阅读器",
+    "description": "Breeze 是一款使用 Flutter 构建的开源跨平台漫画阅读器，支持通过插件扩展多种漫画来源。内容可用性取决于所安装的插件与上游服务。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/breeze-project-org/Breeze/v3.1.3/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+    "category": "books",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "Breeze requires camera access to scan QR codes or take photos.",
+        "NSPhotoLibraryAddUsageDescription": "我们需要保存图片到您的相册",
+        "NSPhotoLibraryUsageDescription": "Breeze requires access to the photo library to select and save comic images."
+      }
+    }
+  },
+  {
+    "name": "VeneraNext",
+    "github": "CyrilPeng/Venera-Next",
+    "assetRegex": "^VeneraNext-ios-.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "CyrilPeng",
+    "subtitle": "Venera 社区延续版漫画阅读器",
+    "description": "VeneraNext 是基于 Venera 持续演进的开源跨平台漫画阅读器，支持本地漫画、WebDAV 与第三方漫画源。与原版 Venera 使用独立包名，可按需并存。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/CyrilPeng/Venera-Next/v1.19.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
+    "category": "books",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSFaceIDUsageDescription": "Ensure that the operation is being performed by the user themselves.",
+        "NSPhotoLibraryUsageDescription": "Choose images"
+      }
+    }
+  },
+  {
+    "name": "小浣熊阅读",
+    "github": "Aminark/legado-ios",
+    "assetRegex": "^legado-ios-.*-unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "Aminark",
+    "subtitle": "兼容阅读书源的 SwiftUI 小说阅读器",
+    "description": "小浣熊阅读（legado-ios）是一款使用 SwiftUI 构建的开源 iOS 小说阅读器，优先兼容阅读（Legado）书源，支持多源搜索、书架管理、原生排版与语音朗读。书源需由用户自行导入。本条目仅索引原作者 GitHub Releases 中发布的未签名 IPA。",
+    "iconURL": "https://raw.githubusercontent.com/Aminark/legado-ios/v0.1.20/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "category": "books",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "用于扫描书源和净化规则的导入二维码。",
+        "NSPhotoLibraryAddUsageDescription": "用于保存阅读页面中的图片到照片图库。"
+      }
+    }
+  },
+  {
+    "name": "Fushi",
+    "github": "hajisensai/Fushi",
+    "assetRegex": "^fushi-.*-ios\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "hajisensai",
+    "subtitle": "沉浸式语言学习与电子书套件",
+    "description": "Fushi 是一款开源沉浸式语言学习与阅读套件，集成 EPUB 电子书阅读、视频字幕查词、有声书同步与词典/Anki 导出功能。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/hajisensai/Fushi/v3.4.2/fushi/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+    "category": "books",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSAppleMusicUsageDescription": "Fushi accesses your media library to import audio files for audiobooks and Anki cards, and to play Apple Music when you connect your account.",
+        "NSCameraUsageDescription": "Fushi uses the camera to capture images to add to your Anki cards, to scan pairing QR codes from your other devices, and to let websites you open in the built-in browser use it when you allow them.",
+        "NSFaceIDUsageDescription": "Fushi uses Face ID to unlock titles you have locked, so only you can show them.",
+        "NSLocalNetworkUsageDescription": "Fushi connects to your other Fushi devices on your local network to sync your library and to stream games from your computer.",
+        "NSMicrophoneUsageDescription": "Fushi needs the microphone to record audio for your Anki cards, and to let websites you open in the built-in browser use it when you allow them.",
+        "NSPhotoLibraryAddUsageDescription": "Fushi saves images you choose to keep (for example illustrations from your books) to your photo library.",
+        "NSPhotoLibraryUsageDescription": "Fushi accesses your photo library to pick images to add to your Anki cards."
+      }
+    }
+  },
+  {
+    "name": "ReadAware",
+    "github": "ahpxex/read-aware",
+    "assetRegex": "^ReadAware-(?:v.*-)?ios-arm64\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "ahpxex",
+    "subtitle": "AI Agent 辅助电子书阅读器",
+    "description": "ReadAware 是一款开源电子书阅读器，内置支持跨书记忆与插件扩展的 AI Agent 辅助阅读功能。AI 能力需自行配置模型服务。本条目仅索引原作者 GitHub Releases 中发布的 iOS arm64 IPA。",
+    "iconURL": "https://raw.githubusercontent.com/ahpxex/read-aware/v0.6.12/apps/desktop/src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-512%402x.png",
+    "category": "books",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "Development builds load the app and sync relay from your development machine over the local network."
+      }
+    }
+  },
+  {
+    "name": "EhPanda",
+    "github": "EhPanda-Team/EhPanda",
+    "assetRegex": "^EhPanda-AltStore\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "EhPanda Team",
+    "subtitle": "SwiftUI 原生 E-Hentai 阅读器",
+    "description": "EhPanda 是一款使用 SwiftUI 与 TCA 构建的开源第三方 E-Hentai / ExHentai 阅读器，包含成人向内容访问能力，需自行登录账号并注意网络环境。当前上游版本要求 iOS 27.0 或更高版本。本条目仅索引原作者 GitHub Releases 中发布的 EhPanda-AltStore.ipa。",
+    "iconURL": "https://raw.githubusercontent.com/EhPanda-Team/EhPanda/3.1.0/docs/altstore/appicon-512.png",
+    "category": "books",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSPhotoLibraryAddUsageDescription": "We need this permission to save images to your photo library."
+      }
+    }
+  },
+  {
+    "name": "Pikapika",
+    "github": "ComicSparks/pikapika",
+    "assetRegex": "^pikapika-.*-ios_nosign.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "ComicSparks",
+    "subtitle": "哔咔漫画跨平台客户端",
+    "description": "Pikapika 是一款开源跨平台哔咔漫画客户端，支持漫画浏览、收藏、离线下载与多端适配。需自行准备账号与网络环境。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/ComicSparks/pikapika/v1.8.28/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+    "category": "books",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSFaceIDUsageDescription": "Authenticating using face id",
+        "NSPhotoLibraryAddUsageDescription": "Save images",
+        "NSPhotoLibraryUsageDescription": "Usage images"
+      }
+    }
+  },
+  {
+    "name": "Jasmine",
+    "github": "ComicSparks/jasmine",
+    "assetRegex": "^jasmine-.*-nosign\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "ComicSparks",
+    "subtitle": "JM 漫画跨平台客户端",
+    "description": "Jasmine 是一款开源跨平台 JM 漫画客户端，支持漫画浏览、搜索与离线缓存。需自行处理网络访问。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/ComicSparks/jasmine/v1.7.27/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+    "category": "books",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSFaceIDUsageDescription": "Authenticating using face id",
+        "NSPhotoLibraryAddUsageDescription": "Usage images",
+        "NSPhotoLibraryUsageDescription": "Save images"
+      }
+    }
+  },
+  {
+    "name": "Haka Comic",
+    "github": "raoxwup/haka_comic",
+    "assetRegex": "^no-codesign-ios-.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "raoxwup",
+    "subtitle": "清爽无广告哔咔漫画客户端",
+    "description": "Haka Comic 是一款使用 Flutter 构建的清爽无广告哔咔漫画第三方客户端，支持多端浏览与下载。需自行准备账号与网络环境。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/raoxwup/haka_comic/1.2.8/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+    "category": "books",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSAppleMusicUsageDescription": "Allow Runner to access your music.",
+        "NSFaceIDUsageDescription": "Biometric authentication is required.",
+        "NSPhotoLibraryUsageDescription": "Allow Runner to access your photos."
+      }
+    }
+  },
+  {
+    "name": "Absorb",
+    "github": "pounat/absorb",
+    "assetRegex": "^absorb-.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "pounat",
+    "subtitle": "开源 Audiobookshelf 有声书客户端",
+    "description": "Absorb 是一款开源跨平台 Audiobookshelf 有声书客户端，支持进度同步与离线收听。需要连接用户自行部署的 Audiobookshelf 服务。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/pounat/absorb/v1.14.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+    "category": "books",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "beta-reports-active",
+        "com.apple.developer.carplay-audio",
+        "com.apple.developer.siri",
+        "com.apple.security.application-groups",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSCameraUsageDescription": "Absorb does not use the camera. This entry is required because a third-party library Absorb depends on references the camera API.",
+        "NSLocationWhenInUseUsageDescription": "Absorb does not use your location. This entry is required because a third-party library Absorb depends on references the location API.",
+        "NSMicrophoneUsageDescription": "Absorb may use the microphone for audio features.",
+        "NSMotionUsageDescription": "Absorb uses motion to detect shaking, which can reset or extend your sleep timer.",
+        "NSPhotoLibraryUsageDescription": "Absorb needs access to your photo library to save or select images.",
+        "NSSiriUsageDescription": "Siri can play, pause and find your audiobooks and podcasts in Absorb."
+      }
+    }
+  },
+  {
+    "name": "Animeko",
+    "github": "open-ani/animeko",
+    "assetRegex": "^ani-[0-9.].*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "open-ani",
+    "subtitle": "一站式弹幕追番与 Bangumi 同步",
+    "description": "Animeko（ANI）是一款集找番、追番与看番于一体的开源弹幕追番平台，支持 Bangumi 云收藏同步、BitTorrent、离线缓存与弹幕云过滤。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/open-ani/animeko/v6.4.1/app/ios/Animeko/Assets.xcassets/AppIcon.appiconset/1024.png",
+    "category": "entertainment",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "Animeko uses the camera to scan the sign-in QR code shown on your TV."
+      }
+    }
+  },
+  {
+    "name": "oneAnime",
+    "github": "Predidit/oneAnime",
+    "assetRegex": "^oneAnime_ios_.*_no_sign\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "Predidit",
+    "subtitle": "清爽无广告 anime1 弹幕看番",
+    "description": "oneAnime 是由 Kazumi 同作者开发的开源 anime1 第三方弹幕看番客户端，界面简洁清爽无广告。播放可用性取决于上游站点及网络环境。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/Predidit/oneAnime/1.4.7/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+    "category": "entertainment",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {}
+    }
+  },
+  {
+    "name": "AnimeFlow",
+    "github": "openAnimeFlow/AnimeFlow",
+    "assetRegex": "^AnimeFlow-ios-.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "openAnimeFlow",
+    "subtitle": "对接 Bangumi 与弹弹Play 追番播放器",
+    "description": "AnimeFlow 是一款跨平台开源追番与看番播放器，支持对接 Bangumi 同步追番进度并结合弹弹Play 提供弹幕体验。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/openAnimeFlow/AnimeFlow/v2.7.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+    "category": "entertainment",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "需要使用相机",
+        "NSPhotoLibraryAddUsageDescription": "需要访问相册",
+        "NSPhotoLibraryUsageDescription": "需要访问相册"
+      }
+    }
+  },
+  {
+    "name": "Metrolist",
+    "github": "MetrolistGroup/Metrolist",
+    "assetRegex": "^Metrolist\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "MetrolistGroup",
+    "subtitle": "开源 YouTube Music 客户端",
+    "description": "Metrolist 是一款开源跨平台 YouTube Music 客户端，支持无广告播放、歌单管理、歌词与离线缓存。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/MetrolistGroup/Metrolist/v14.1.0/iosApp/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "category": "entertainment",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "Metrolist uses the local network to find nearby cast devices.",
+        "NSMicrophoneUsageDescription": "Metrolist uses the microphone to recognize music playing nearby."
+      }
+    }
+  },
+  {
+    "name": "Mornye",
+    "github": "mornyeapp/Mornye",
+    "assetRegex": "^Mornye-.*-ios-unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "mornyeapp",
+    "subtitle": "Flutter 与 Rust 构建的音乐播放器",
+    "description": "Mornye 是一款采用 Flutter 与 Rust 构建的开源跨平台音乐客户端，注重高音质播放与个人音频库管理。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/mornyeapp/Mornye/v5.5.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+    "category": "entertainment",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCalendarsUsageDescription": "Add a concert to your calendar after you review and save it.",
+        "NSLocalNetworkUsageDescription": "Connect to your music servers and network storage, and cast to speakers and TVs, to browse and play your music.",
+        "NSMicrophoneUsageDescription": "Listen to music playing nearby to identify the song. Only a sound fingerprint leaves your device.",
+        "NSPhotoLibraryUsageDescription": "Mornye needs access to save album artwork"
+      }
+    }
+  },
+  {
+    "name": "Kumone",
+    "github": "missuo/kumone",
+    "assetRegex": "^Kumone-iOS-.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "missuo",
+    "subtitle": "雲の音 SwiftUI 原生音乐播放器",
+    "description": "Kumone（雲の音）是一款采用原生 SwiftUI 构建的开源音乐播放器，在 iOS 26+ 支持原生液态玻璃界面，可通过 AltStore 或 SideStore 正常侧载。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/missuo/kumone/v0.3.38/ios/KumoneIOS/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "category": "entertainment",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSPhotoLibraryAddUsageDescription": "用于把分享的评论卡片保存到相册。"
+      }
+    }
+  },
+  {
+    "name": "Streamyfin",
+    "github": "streamyfin/streamyfin",
+    "assetRegex": "^streamyfin-ios\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "Streamyfin",
+    "subtitle": "现代开源 Jellyfin 客户端",
+    "description": "Streamyfin 是一款现代开源 Jellyfin 客户端，支持视频播放、离线下载、多音轨与字幕管理。需要连接用户自己的 Jellyfin 服务器。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/streamyfin/streamyfin/v0.55.2/assets/images/icon.png",
+    "category": "entertainment",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "aps-environment",
+        "beta-reports-active",
+        "com.apple.developer.networking.wifi-info",
+        "com.apple.security.application-groups",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSCameraUsageDescription": "Allow Streamyfin to access the camera to scan QR codes for TV login.",
+        "NSLocalNetworkUsageDescription": "The app needs access to your local network to connect to your Jellyfin server.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Allow Streamyfin to access your location",
+        "NSLocationAlwaysUsageDescription": "Allow Streamyfin to access your location",
+        "NSLocationWhenInUseUsageDescription": "Streamyfin uses your location to detect your home WiFi network for automatic local server switching.",
+        "NSMicrophoneUsageDescription": "The app needs access to your microphone.",
+        "NSMotionUsageDescription": "Allow Streamyfin to detect your current motion activity"
+      }
+    }
+  },
+  {
+    "name": "Cinetry",
+    "github": "gstory0404/Cinetry",
+    "assetRegex": "^Cinetry_.*_ios\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "gstory0404",
+    "subtitle": "全能媒体库、IPTV 与网盘播放器",
+    "description": "Cinetry 是一款多功能跨平台媒体播放器，支持 Jellyfin、Emby、IPTV、WebDAV、AList、OpenList、Subsonic、Navidrome 与 Audiobookshelf 等多种媒体源。媒体资源需由用户自行配置。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/gstory0404/Cinetry/0.8.6/cinetry_logo.png",
+    "category": "entertainment",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSAppleMusicUsageDescription": "Explain why your app uses music",
+        "NSCameraUsageDescription": "This app needs camera access to scan barcodes.",
+        "NSLocationWhenInUseUsageDescription": "用于获取位置信息以提供相关功能",
+        "NSPhotoLibraryUsageDescription": "Explain why your app uses photo library"
+      }
+    }
+  },
+  {
+    "name": "LiLite",
+    "github": "liuliuya2333/LiLite",
+    "assetRegex": "^LiLite-.*-unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "liuliuya2333",
+    "subtitle": "轻哩 SwiftUI 原生哔哩哔哩客户端",
+    "description": "轻哩（LiLite）是一款使用原生 SwiftUI 构建的第三方哔哩哔哩客户端，支持 iOS 17+、Liquid Glass 与 mpv / AVPlayer 播放引擎。与 Flutter 版 PiliPlus 可按需并存。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/liuliuya2333/LiLite/v1.0.64/App/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "category": "entertainment",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "用于扫描二维码，以及在对话中拍照添加附件",
+        "NSFaceIDUsageDescription": "验证身份以导入或导出登录账号",
+        "NSLocalNetworkUsageDescription": "发现并连接同一网络上的投屏设备",
+        "NSMicrophoneUsageDescription": "在你开启助手听写时，用麦克风接收你的语音。",
+        "NSPhotoLibraryAddUsageDescription": "保存你选择的图片、实况照片或视频截图",
+        "NSSpeechRecognitionUsageDescription": "把你说的话转成助手消息。设备无法本地识别时，语音会交由 Apple 的语音识别服务处理。"
+      }
+    }
+  },
+  {
+    "name": "DouDuo",
+    "github": "81199000/DouDuo",
+    "assetRegex": "^DouDuo-.*-unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "81199000",
+    "subtitle": "原生 SwiftUI 第三方抖音客户端",
+    "description": "DouDuo 是一款使用原生 SwiftUI 构建的第三方抖音客户端，支持秒开预缓存、弹幕、评论与直播聊天，适配 iPhone 与 iPad。需要 iOS 26.0 或更高版本。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/81199000/DouDuo/v2.1.0/DouDuo/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+    "category": "entertainment",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "发布作品时拍摄视频或照片",
+        "NSMicrophoneUsageDescription": "发布作品时录制视频的声音",
+        "NSPhotoLibraryAddUsageDescription": "保存视频和图集到相册",
+        "NSPhotoLibraryUsageDescription": "发布作品时从相册选择视频或图片"
+      }
+    }
+  },
+  {
+    "name": "Opaline",
+    "github": "verback2308/Opaline",
+    "assetRegex": "^Opaline_.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "verback2308",
+    "subtitle": "极简隐私 UIKit YouTube 客户端",
+    "description": "Opaline 是一款使用原生 UIKit 构建的轻量隐私向 YouTube 客户端，无广告与追踪器，体积小巧。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/verback2308/Opaline/1.12.0/Opaline/Assets.xcassets/AppIconOpaline.appiconset/Icon-1024.png",
+    "category": "entertainment",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSPhotoLibraryAddUsageDescription": "This lets you save a downloaded video to your photo library."
+      }
+    }
+  },
+  {
+    "name": "Off Grid AI",
+    "github": "off-grid-ai/OGAM",
+    "assetRegex": "^OffgridMobile-.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "off-grid-ai",
+    "subtitle": "端侧离线多模态 AI 工具箱",
+    "description": "Off Grid AI（OGAM）是一款开源离线多模态 AI 工具箱，支持在设备本地运行对话、生图、视觉识别与语音处理，数据无需上传云端。需要 iOS 17+ 并下载本地模型文件。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/off-grid-ai/OGAM/v0.0.130/ios/OffgridMobile/Images.xcassets/AppIcon.appiconset/icon-1024.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "beta-reports-active",
+        "com.apple.developer.background-tasks.continued-processing.gpu",
+        "com.apple.developer.kernel.extended-virtual-addressing",
+        "com.apple.developer.kernel.increased-memory-limit",
+        "com.apple.security.application-groups",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSCalendarsFullAccessUsageDescription": "Off Grid AI reads and creates calendar events only when you ask it to in a conversation.",
+        "NSCalendarsUsageDescription": "Off Grid AI reads and creates calendar events only when you ask it to in a conversation.",
+        "NSCameraUsageDescription": "Off Grid AI uses the camera when you take a photo to attach to a conversation or to turn into a video, and when you scan a pairing code to connect your computer.",
+        "NSFaceIDUsageDescription": "Off Grid AI uses Face ID to unlock your Vault, so only you can see the passwords saved on this phone.",
+        "NSLocalNetworkUsageDescription": "Off Grid AI uses your local network to find Off Grid AI Desktop and other AI servers on your Wi‑Fi, and to send your requests to them.",
+        "NSMicrophoneUsageDescription": "Off Grid AI uses the microphone when you dictate a message, record a voice note, or talk to the assistant hands-free. Your speech is turned into text on this phone, or on your own computer when you choose its transcription model.",
+        "NSPhotoLibraryAddUsageDescription": "Off Grid AI saves the images and videos it makes to your photo library when you choose to save or share them.",
+        "NSPhotoLibraryUsageDescription": "Off Grid AI opens your photo library when you choose a photo to attach to a conversation, to animate into a video, or to keep a character looking the same in every shot. If you turn on screenshot sharing, it also watches for new screenshots to send to your paired devices.",
+        "NSSpeechRecognitionUsageDescription": "Off Grid AI can use this phone’s own speech recognition to turn what you say into text."
+      }
+    }
+  },
+  {
+    "name": "Conduit",
+    "github": "cogwheel0/conduit",
+    "assetRegex": "^conduit\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "cogwheel0",
+    "subtitle": "Open WebUI 与 Ollama 原生客户端",
+    "description": "Conduit 是一款开源移动端 AI 客户端，原生支持 Open WebUI、OpenAI 兼容接口、Ollama 与 Hermes Agent。需自行配置对应服务端或 API。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/cogwheel0/conduit/v4.3.1/assets/icons/app_icon_square.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "Conduit uses the camera to take photos or videos you choose to share in chats. For example, you can snap a photo of a document and attach it to a message.",
+        "NSLocalNetworkUsageDescription": "Conduit uses your local network to connect to model providers and configured MCP tool servers.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Conduit uses your location to keep location-aware chats and prompts up to date. When enabled, your current location may be sent to and stored with your account on your connected server.",
+        "NSLocationWhenInUseUsageDescription": "Conduit uses your location to keep location-aware chats and prompts up to date. When enabled, your current location may be sent to and stored with your account on your connected server.",
+        "NSMicrophoneUsageDescription": "Conduit uses the microphone for voice messages, voice-to-text, and active voice calls. During a voice call, the microphone may remain active while Conduit waits for or speaks a response; audio is discarded unless Conduit is listening for your speech.",
+        "NSPersonalVoiceUsageDescription": "Conduit can use your Personal Voice for on-device text-to-speech when you choose it in audio settings.",
+        "NSPhotoLibraryUsageDescription": "Conduit needs access to your photo library so you can select existing images or videos to share in chats. For example, you can pick a screenshot to include in a conversation.",
+        "NSSpeechRecognitionUsageDescription": "Conduit uses on-device speech recognition so you can dictate messages hands‑free. Your speech is converted to text on your device when available."
+      }
+    }
+  },
+  {
+    "name": "Poki",
+    "github": "JosssphZhou/poki",
+    "assetRegex": "^Poki-.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "JosssphZhou",
+    "subtitle": "开源 iPhone 屏幕操作 AI Agent",
+    "description": "Poki 是一款开源 iPhone AI Agent 应用，可读取屏幕并模拟点击、输入与滑动来协助完成手机操作。需要 iOS 18+ 并按上游说明完成配置。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/JosssphZhou/poki/app-0.5.2/docs/images/runner/AppIcon-1024.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "Poki uses the camera to take photos you send in a message, and to scan the pairing code Poki Setup shows on your computer.",
+        "NSFaceIDUsageDescription": "Poki uses Face ID to unlock Screen History, so only you can open it.",
+        "NSLocalNetworkUsageDescription": "Poki connects to this iPhone's own developer services to pair with it and to run the automation, and to the voice bridge on your Mac.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Poki keeps running in the background while it is on, so agents can reach this iPhone. Poki does not record or send your location.",
+        "NSLocationWhenInUseUsageDescription": "Poki keeps running in the background while it is on, so agents can reach this iPhone. Poki does not record or send your location.",
+        "NSMicrophoneUsageDescription": "Poki listens while you talk to it in Voice, and sends that audio to OpenAI to understand what you ask.",
+        "NSPhotoLibraryUsageDescription": "Poki shows your recent photos when you add to a message, so you can send one with a tap.",
+        "NSScreenCaptureUsageDescription": "Poki listens to app audio you choose to share so it can answer questions about it.",
+        "NSSpeechRecognitionUsageDescription": "Poki uses speech recognition for dictation, to transcribe app audio on this iPhone, and to turn your recording into a text task if live voice can’t connect."
+      }
+    }
+  },
+  {
+    "name": "Luker",
+    "github": "funnycups/Luker",
+    "assetRegex": "^Luker-.*-ios-unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "funnycups",
+    "subtitle": "面向进阶用户的多模型 LLM 前端",
+    "description": "Luker 是一款面向进阶用户的开源多模型 LLM 前端，提供丰富的角色设定、提示词与会话管理能力。模型 API 需自行配置。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/funnycups/Luker/v2.10.0/ios-app/Luker/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "Luker uses the camera for character card backgrounds and vision inputs.",
+        "NSLocalNetworkUsageDescription": "Luker connects to a Luker endpoint on your local network.",
+        "NSMicrophoneUsageDescription": "Luker uses the microphone for speech-to-text inputs."
+      }
+    }
+  },
+  {
+    "name": "OpenCode Mobile",
+    "github": "alvarolorentedev/opencode-mobile",
+    "assetRegex": "^opencode-mobile\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "alvarolorentedev",
+    "subtitle": "OpenCode 移动端远程协作客户端",
+    "description": "OpenCode Mobile 是一款开源移动端客户端，用于随时连接并交互远程运行的 OpenCode 服务。需配合已部署的 OpenCode 服务端使用。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/alvarolorentedev/opencode-mobile/v1.0.190/assets/images/icon.png",
+    "category": "developer",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "aps-environment",
+        "beta-reports-active",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSCameraUsageDescription": "Allow OpenCodeMobile to take photos you attach to a message and to scan a pairing QR code.",
+        "NSFaceIDUsageDescription": "Allow OpenCodeMobile to access your Face ID biometric data.",
+        "NSMicrophoneUsageDescription": "Allow OpenCodeMobile to access the microphone for voice input.",
+        "NSPhotoLibraryUsageDescription": "Allow OpenCode Mobile to access photos you choose to attach to chat messages.",
+        "NSSpeechRecognitionUsageDescription": "Allow OpenCodeMobile to convert speech to text on your device."
+      }
+    }
+  },
+  {
+    "name": "Bangumi",
+    "github": "czy0729/Bangumi",
+    "assetRegex": "^bangumi_v.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "czy0729",
+    "subtitle": "开源 Bangumi 番组计划客户端",
+    "description": "Bangumi（czy0729）是一款历史悠久、持续维护的开源 Bangumi 番组计划第三方客户端，支持条目检索、进度管理、评分吐槽与社区浏览。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/czy0729/Bangumi/8.42.4/ios/Bangumi/Images.xcassets/AppIcon.appiconset/ItunesArtwork%402x.png",
+    "category": "social",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCalendarsFullAccessUsageDescription": "The app needs to access your calendar.",
+        "NSCalendarsUsageDescription": "The app needs to access your calendar.",
+        "NSLocalNetworkUsageDescription": "需要访问本地网络，用于连接局域网内的 SMB / webDAV 设备",
+        "NSRemindersFullAccessUsageDescription": "Allow Bangumi to access your reminders",
+        "NSRemindersUsageDescription": "Allow Bangumi to access your reminders"
+      }
+    }
+  },
+  {
+    "name": "知乎--",
+    "github": "huamurui/zhihu-minus-minus",
+    "assetRegex": "^zhihu-minus-minus-.*-unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "huamurui",
+    "subtitle": "轻量简洁的第三方知乎客户端",
+    "description": "知乎--（zhihu-minus-minus）是一款轻量、简洁的开源第三方知乎客户端，专注清爽浏览体验。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/huamurui/zhihu-minus-minus/v0.10.1/src/assets/images/icon.png",
+    "category": "social",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "Allow app to access your camera",
+        "NSFaceIDUsageDescription": "Allow app to access your Face ID biometric data.",
+        "NSMicrophoneUsageDescription": "Allow app to access your microphone",
+        "NSPhotoLibraryAddUsageDescription": "Allow app to save photos",
+        "NSPhotoLibraryUsageDescription": "允许知乎--访问你的照片，以便在评论和正文中上传图片。"
+      }
+    }
+  },
+  {
+    "name": "TiebaPure",
+    "github": "infinityf4p/TiebaPure-iOS",
+    "assetRegex": "^TiebaPure-.*-unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "infinityf4p",
+    "subtitle": "SwiftUI 原生第三方百度贴吧客户端",
+    "description": "TiebaPure 是一款使用原生 SwiftUI 构建的非官方百度贴吧 iOS 客户端，支持贴吧浏览、搜索、收藏、媒体查看与本地阅读记录。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/infinityf4p/TiebaPure-iOS/v1.4.15/TiebaPure/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "category": "social",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSPhotoLibraryAddUsageDescription": "用于将您选择的贴吧原图保存到系统照片。"
+      }
+    }
+  },
+  {
+    "name": "虎扑X",
+    "github": "bidabrain/hupuX",
+    "assetRegex": "^HupuX-unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "bidabrain",
+    "subtitle": "第三方虎扑社区客户端",
+    "description": "虎扑X（HupuX）是一款第三方虎扑社区客户端，界面简洁。当前上游版本要求 iOS 26.5 或更高版本。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/bidabrain/hupuX/v1.8.19/ios/HupuX/HupuX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "category": "social",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSPhotoLibraryAddUsageDescription": "保存帖子里的图片到相册"
+      }
+    }
+  },
+  {
+    "name": "Voyager",
+    "github": "aeharding/voyager",
+    "assetRegex": "^Voyager-iOS-.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "aeharding",
+    "subtitle": "开源 Lemmy 与 PieFed 社区客户端",
+    "description": "Voyager 是一款开源 Lemmy 与 PieFed 社区客户端，界面精致且支持多实例浏览。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/aeharding/voyager/2.49.1/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-1024%404x.png",
+    "category": "social",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "beta-reports-active",
+        "com.apple.developer.associated-domains",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSCameraUsageDescription": "Attach photo to a new post",
+        "NSFaceIDUsageDescription": "Optional setting to check face ID when opening app",
+        "NSMicrophoneUsageDescription": "Attach video to a new post",
+        "NSPhotoLibraryAddUsageDescription": "Save photos to device"
+      }
+    }
+  },
+  {
+    "name": "Hackers",
+    "github": "weiran/Hackers",
+    "assetRegex": "^Hackers\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "weiran",
+    "subtitle": "Swift 原生 Hacker News 阅读器",
+    "description": "Hackers 是一款使用原生 Swift 构建的 Hacker News 客户端，支持主题定制、阅读模式与评论折叠。当前上游版本要求 iOS 26.0 或更高版本。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/weiran/Hackers/v5.6.4%2B175/Assets/Images.xcassets/LaunchIcon.imageset/launchimage.png",
+    "category": "social",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "beta-reports-active",
+        "com.apple.developer.icloud-container-identifiers",
+        "com.apple.developer.ubiquity-kvstore-identifier",
+        "get-task-allow"
+      ],
+      "privacy": {}
+    }
+  },
+  {
+    "name": "Gopeed",
+    "github": "GopeedLab/gopeed",
+    "assetRegex": "^Gopeed-v.*-ios\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "GopeedLab",
+    "subtitle": "开源高速多协议下载管理器",
+    "description": "Gopeed 是一款开源跨平台高速下载管理器，支持 HTTP、BitTorrent、磁力链接、HLS（m3u8）、FTP 与 ed2k 协议，并支持扩展插件。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/GopeedLab/gopeed/v2.0.0/ui/flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "下载任务运行时，Gopeed 使用定位权限帮助应用在后台保持活动。",
+        "NSLocationWhenInUseUsageDescription": "下载任务运行时，Gopeed 使用定位权限帮助应用在后台保持活动。",
+        "NSPhotoLibraryUsageDescription": "允许从照片图库分享文件到 Gopeed。"
+      }
+    }
+  },
+  {
+    "name": "FluxDown",
+    "github": "zerx-lab/FluxDown",
+    "assetRegex": "^FluxDown-.*-ios-sideload-unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "zerx-lab",
+    "subtitle": "Rust 驱动的多协议下载管理器",
+    "description": "FluxDown 是一款由 Rust 驱动的多协议下载管理器，支持 HTTP/FTP、BitTorrent 磁力链接与 HLS/DASH 流媒体下载。当前上游版本要求 iOS 26.1 或更高版本。本条目仅索引原作者 GitHub Releases 中发布的 sideload 未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/zerx-lab/FluxDown/v0.6.10/logo.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSFaceIDUsageDescription": "Verify your identity to reveal the API access token.",
+        "NSLocalNetworkUsageDescription": "FluxDown connects to download hosts (NAS or servers) and paired devices on your local network."
+      }
+    }
+  },
+  {
+    "name": "ServerBox",
+    "github": "lollipopkit/flutter_server_box",
+    "assetRegex": "^ServerBox_.*_NoSign\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "lollipopkit",
+    "subtitle": "服务器监控、SSH 与 SFTP 工具箱",
+    "description": "ServerBox 是一款使用 Flutter 与 Rust 构建的开源服务器管理工具箱，支持服务器状态监控、SSH 终端、SFTP 文件管理与 Docker 查看。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/lollipopkit/flutter_server_box/v1.0.2028/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-1024.png",
+    "category": "developer",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "ServerBox uses the camera to scan a shared server QR code or take a photo to attach to an Agent message.",
+        "NSFaceIDUsageDescription": "ServerBox uses Face ID to unlock the app.",
+        "NSPhotoLibraryUsageDescription": "ServerBox reads the photo you choose to attach to an Agent message."
+      }
+    }
+  },
+  {
+    "name": "Code App",
+    "github": "thebaselab/codeapp",
+    "assetRegex": "^Code\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "thebaselab",
+    "subtitle": "iPad 与 iOS 完整代码编辑器",
+    "description": "Code App 是一款面向 iPad 与 iOS 的开源代码编辑器，提供接近桌面端的编辑、终端与 Git 开发体验，安装包约 370 MB。本条目仅索引原作者 GitHub Releases 中发布的 Code.ipa。",
+    "iconURL": "https://github.com/thebaselab.png",
+    "category": "developer",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "beta-reports-active",
+        "com.apple.developer.kernel.increased-memory-limit",
+        "com.apple.developer.user-fonts",
+        "com.apple.security.application-groups",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSFaceIDUsageDescription": "Authentication with Face ID",
+        "NSPhotoLibraryAddUsageDescription": "Access to Photo Library is required to save images."
+      }
+    }
+  },
+  {
+    "name": "Open Screen Sharing",
+    "github": "nekohasekai/open-screen-sharing",
+    "assetRegex": "^OpenScreenSharing\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "nekohasekai",
+    "subtitle": "简洁高速的远程桌面客户端",
+    "description": "Open Screen Sharing 是由 Swipt / Swipterm 同作者打造的开源远程桌面客户端，专注流畅、简洁的跨平台屏幕共享与远程控制体验。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.0.12/icon.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "Screen Sharing finds and connects to Macs on your local network.",
+        "NSMicrophoneUsageDescription": "Screen Sharing sends your voice to the computer you’re connected to."
+      }
+    }
+  },
+  {
+    "name": "Airhand",
+    "github": "sqlpxc/airhand",
+    "assetRegex": "^Airhand_.*_ios-unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "sqlpxc",
+    "subtitle": "QUIC 低延迟 120fps 远程桌面",
+    "description": "Airhand 是一款基于 Rust 与 QUIC 传输协议的低延迟远程桌面客户端，支持硬件编解码与最高 120 fps 画面传输，需搭配桌面端使用。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/sqlpxc/airhand/v0.4.1/ios/Airhand/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.security.application-groups"
+      ],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "Airhand 会尝试在局域网里和对方设备直连，画面和声音不再绕道服务器，延迟更低。",
+        "NSMicrophoneUsageDescription": "只在你打开“麦克风”时把声音转发给正在控制的电脑，供那里的会议软件和语音输入使用。"
+      }
+    }
+  },
+  {
+    "name": "OpenParsec",
+    "github": "NearFrame/OpenParsec",
+    "assetRegex": "^OpenParsec\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "NearFrame",
+    "subtitle": "开源 Parsec 低延迟串流客户端",
+    "description": "OpenParsec 是一款开源 iOS / iPadOS Parsec 客户端，支持低延迟远程串流连接电脑桌面与游戏。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/NearFrame/OpenParsec/2.0.0/OpenParsec/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {}
+    }
+  },
+  {
+    "name": "Nyxian",
+    "github": "emexlab/Nyxian",
+    "assetRegex": "^Nyxian\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "emexlab",
+    "subtitle": "设备端原生 iOS 开发 IDE 与微内核",
+    "description": "Nyxian 是一款面向未越狱 iOS 18+ 设备的设备端原生开发 IDE 与用户态微内核，支持直接在手机上编写、编译并运行原生 iOS 应用与工具。本条目仅索引原作者 GitHub Releases 中发布的 Nyxian.ipa。",
+    "iconURL": "https://raw.githubusercontent.com/emexlab/Nyxian/0.11.4/Nyxian/Assets.xcassets/Icons/AppIcon.appiconset/lightmode%20nyx.png",
+    "category": "developer",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NFCReaderUsageDescription": "The guest app is requesting for this permission.",
+        "NSAppleEventsUsageDescription": "The guest app is requesting for this permission.",
+        "NSAppleMusicUsageDescription": "The guest app is requesting for this permission.",
+        "NSBluetoothAlwaysUsageDescription": "The guest app is requesting for this permission.",
+        "NSBluetoothPeripheralUsageDescription": "The guest app is requesting for this permission.",
+        "NSBluetoothWhileInUseUsageDescription": "The guest app is requesting for this permission.",
+        "NSCalendarsUsageDescription": "The guest app is requesting for this permission.",
+        "NSCameraUsageDescription": "The guest app is requesting for this permission.",
+        "NSContactsUsageDescription": "The guest app is requesting for this permission.",
+        "NSDesktopFolderUsageDescription": "The guest app is requesting for this permission.",
+        "NSDocumentsFolderUsageDescription": "The guest app is requesting for this permission.",
+        "NSDownloadsFolderUsageDescription": "The guest app is requesting for this permission.",
+        "NSFaceIDUsageDescription": "The guest app is requesting for this permission.",
+        "NSFallDetectionUsageDescription": "The guest app is requesting for this permission.",
+        "NSFileProviderDomainUsageDescription": "The guest app is requesting for this permission.",
+        "NSFileProviderPresenceUsageDescription": "The guest app is requesting for this permission.",
+        "NSFocusStatusUsageDescription": "The guest app is requesting for this permission.",
+        "NSGKFriendListUsageDescription": "The guest app is requesting for this permission.",
+        "NSHealthClinicalHealthRecordsShareUsageDescription": "The guest app is requesting for this permission.",
+        "NSHealthShareUsageDescription": "The guest app is requesting for this permission.",
+        "NSHealthUpdateUsageDescription": "The guest app is requesting for this permission.",
+        "NSHomeKitUsageDescription": "The guest app is requesting for this permission.",
+        "NSIdentityUsageDescription": "The guest app is requesting for this permission.",
+        "NSLocalNetworkUsageDescription": "The guest app is requesting for this permission.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+        "NSLocationAlwaysUsageDescription": "The guest app is requesting for this permission.",
+        "NSLocationUsageDescription": "The guest app is requesting for this permission.",
+        "NSLocationWhenInUseUsageDescription": "The guest app is requesting for this permission.",
+        "NSMicrophoneUsageDescription": "The guest app is requesting for this permission.",
+        "NSMotionUsageDescription": "The guest app is requesting for this permission.",
+        "NSNearbyInteractionAllowOnceUsageDescription": "The guest app is requesting for this permission.",
+        "NSNearbyInteractionUsageDescription": "The guest app is requesting for this permission.",
+        "NSNetworkVolumesUsageDescription": "The guest app is requesting for this permission.",
+        "NSPhotoLibraryAddUsageDescription": "The guest app is requesting for this permission.",
+        "NSPhotoLibraryUsageDescription": "The guest app is requesting for this permission.",
+        "NSRemindersUsageDescription": "The guest app is requesting for this permission.",
+        "NSRemovableVolumesUsageDescription": "The guest app is requesting for this permission.",
+        "NSSensorKitUsageDescription": "The guest app is requesting for this permission.",
+        "NSSiriUsageDescription": "The guest app is requesting for this permission.",
+        "NSSpeechRecognitionUsageDescription": "The guest app is requesting for this permission.",
+        "NSSystemAdministrationUsageDescription": "The guest app is requesting for this permission.",
+        "NSSystemExtensionUsageDescription": "The guest app is requesting for this permission.",
+        "NSUserTrackingUsageDescription": "The guest app is requesting for this permission.",
+        "NSVideoSubscriberAccountUsageDescription": "The guest app is requesting for this permission.",
+        "NSVoIPUsageDescription": "The guest app is requesting for this permission."
+      }
+    }
+  },
+  {
+    "name": "MiniWatts",
+    "github": "ResistanceTo/MiniWatts",
+    "assetRegex": "^MiniWatts-unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "ResistanceTo",
+    "subtitle": "电池充电功率与温控实时监测仪",
+    "description": "MiniWatts 是一款基于 iOS 私有电源管理接口构建的电池、充电功率与热力监测仪，可实时查看充电器输出、电芯实际输入与设备各处温度。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/ResistanceTo/MiniWatts/v1.7.1/docs/icon.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {}
+    }
+  },
+  {
+    "name": "LinuxRunner",
+    "github": "mxhm11cr/LinuxRunner",
+    "assetRegex": "^LinuxRunner-.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "mxhm11cr",
+    "subtitle": "iPhone 与 iPad 上的 ARM64 Linux 桌面",
+    "description": "LinuxRunner 通过自定义 ARM64 指令解释器、可选 JIT（支持设备端配对内置 JIT）与 Linux 兼容层，在未越狱 iPhone/iPad 上运行 ARM64 Linux 程序与完整桌面环境，并支持外接显示器。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/mxhm11cr/LinuxRunner/v1.1.3/app/Assets.xcassets/AppIcon.appiconset/App%20Store.png",
+    "category": "developer",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.security.application-groups"
+      ],
+      "privacy": {
+        "NSBluetoothAlwaysUsageDescription": "Connect Arduino, ESP32 and other boards that offer a Bluetooth serial (UART) link, so Linux programs can use them as /dev/ttyBLE serial ports.",
+        "NSCameraUsageDescription": "Linux programs can take a photo with the iphone photo command; you take each photo yourself.",
+        "NSLocalNetworkUsageDescription": "Allow Linux applications to connect to computers and services on your local network, and pair LinuxRunner with this device for JIT.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Linux programs you run (/dev/location) can read your location, and \"Keep Linux Running in Background\" uses a coarse location session so Linux keeps running while you use other apps. Your location is not stored or sent by LinuxRunner.",
+        "NSLocationAlwaysUsageDescription": "Linux programs you run (/dev/location) can read your location, and \"Keep Linux Running in Background\" uses a coarse location session so Linux keeps running while you use other apps. Your location is not stored or sent by LinuxRunner.",
+        "NSLocationWhenInUseUsageDescription": "Linux programs you run (/dev/location) can read your location, and \"Keep Linux Running in Background\" uses a coarse location session so Linux keeps running while you use other apps. Your location is not stored or sent by LinuxRunner."
+      }
+    }
+  },
+  {
+    "name": "LinPad",
+    "github": "fspecii/LinPad",
+    "assetRegex": "^LinPad-.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "fspecii",
+    "subtitle": "iPad 原生窗口化 Linux 桌面环境",
+    "description": "LinPad 是一款面向 iPad 的开源 Linux 窗口桌面环境，内置 Wayland 合成器，可直接以原生窗口运行 Firefox、VS Code、Node 与 Git 等 Linux 应用，支持通过 StikDebug 启用原生 ARM64 JIT 加速，安装包约 608 MB。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/fspecii/LinPad/v1.5.0/app/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "category": "developer",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.developer.user-fonts",
+        "com.apple.security.application-groups",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSCalendarsFullAccessUsageDescription": "Show and edit the events from your iPad's calendars in the desktop's Calendar, clock and widgets.",
+        "NSCameraUsageDescription": "Linux apps you run can use the camera, for example for video calls or to take pictures. The camera is only on while an app captures.",
+        "NSLocalNetworkUsageDescription": "This is required for connecting to localhost and using the ping command.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Programs running in iSH will be allowed to track your location in the background.",
+        "NSLocationAlwaysUsageDescription": "Programs running in iSH will be allowed to track your location in the background.",
+        "NSLocationWhenInUseUsageDescription": "With Settings › Background set to “Always”, location updates keep Linux running while LinPad is in the background; LinPad does not keep or share where you are. Linux programs that read /dev/location can also see your location.",
+        "NSMicrophoneUsageDescription": "Linux apps you run can record from the microphone, for example for calls or voice notes, and screen recordings can include your voice when you turn the microphone on. The microphone is only on while an app records.",
+        "NSPhotoLibraryAddUsageDescription": "Save wallpapers, images and videos from Linux apps to your photo library.",
+        "NSPhotoLibraryUsageDescription": "Browse your photos in Files and open them in Linux apps."
+      }
+    }
+  },
+  {
+    "name": "Tamio",
+    "github": "zxfccmm4/tamio",
+    "assetRegex": "^TamioMobile-v.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "zxfccmm4",
+    "subtitle": "SwiftUI 与 Ghostty 驱动的 SSH 客户端",
+    "description": "Tamio 是一款使用原生 SwiftUI 与 Ghostty 终端引擎构建的开源 SSH 客户端，支持实时服务器遥测图表与 SFTP 文件传输。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/zxfccmm4/tamio/v0.7.2/website/public/icon.png",
+    "category": "developer",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSFaceIDUsageDescription": "Face ID confirms it is you before a sensitive step or unlocking Tamio."
+      }
+    }
+  },
+  {
+    "name": "Ksign",
+    "github": "Nyasami/Ksign",
+    "assetRegex": "^Ksign\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "Nyasami",
+    "subtitle": "开源 iOS 本地证书签名工具",
+    "description": "Ksign 是一款开源的 iOS 本地 IPA 签名与安装工具，界面简洁，可与 Feather、SayoSign 按需并存。本条目仅索引原作者 GitHub Releases 中发布的 Ksign.ipa。",
+    "iconURL": "https://raw.githubusercontent.com/Nyasami/Ksign/v1.6/Ksign/Resources/Assets.xcassets/AppIcon.appiconset/Ksign-trans.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {}
+    }
+  },
+  {
+    "name": "Clip",
+    "sourceURL": "https://cdn.altstore.io/file/altstore/apps.json",
+    "bundleIdentifier": "com.rileytestut.Clip",
+    "developerName": "Riley Testut",
+    "subtitle": "AltStore 官方后台剪贴板管理器",
+    "description": "Clip 是 AltStore 官方团队开发的开源剪贴板历史管理工具，可在非越狱设备上后台持续记录并管理剪贴板内容。本条目仅索引官方软件源（altstore.io）中发布的稳定版 Clip IPA。",
+    "iconURL": "https://user-images.githubusercontent.com/705880/63391981-5326f800-c37a-11e9-99d8-760fd06bb601.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.security.application-groups",
+        "get-task-allow",
+        "inter-app-audio"
+      ],
+      "privacy": {
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Clip requires “Always” location permission to automatically tag clippings with your location. Your location data never leaves this device.",
+        "NSLocationWhenInUseUsageDescription": "Clip requires location permissions to automatically tag clippings with your location. Your location data never leaves this device."
+      }
+    }
+  },
+  {
+    "name": "Saber",
+    "github": "saber-notes/saber",
+    "assetRegex": "^Saber_v.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "saber-notes",
+    "subtitle": "开源跨平台手写笔记应用",
+    "description": "Saber 是一款开源跨平台手写笔记应用，支持 Apple Pencil 压感、PDF 批注、暗色反转与多端同步。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/saber-notes/saber/v1.38.0/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "beta-reports-active",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSCameraUsageDescription": "Take photos to add to your notes",
+        "NSPhotoLibraryUsageDescription": "Include your photos in your notes"
+      }
+    }
+  },
+  {
+    "name": "文析助手",
+    "github": "z7786/wenxi",
+    "assetRegex": "^asterlink-.*-ios-arm64-unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "z7786",
+    "subtitle": "多平台聚合网盘解析与管理客户端",
+    "description": "文析助手（AsterLink）是一款开源跨平台聚合网盘解析与管理客户端，支持多家主流网盘的资源解析、搜索、传输与播放。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS arm64 IPA。",
+    "iconURL": "https://raw.githubusercontent.com/z7786/wenxi/v2.6.0%2B260/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "扫描分享二维码、连接设备或登录网盘",
+        "NSLocalNetworkUsageDescription": "发现局域网设备、传输文件和电视投屏",
+        "NSPhotoLibraryAddUsageDescription": "将视频截图保存到相册",
+        "NSPhotoLibraryUsageDescription": "选择图片或分享文件"
+      }
+    }
+  },
+  {
+    "name": "BeeCount",
+    "github": "TNT-Likely/BeeCount",
+    "assetRegex": "^beecount-.*-unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "TNT-Likely",
+    "subtitle": "本地优先多端同步开源记账应用",
+    "description": "BeeCount（蜜蜂记账）是一款本地优先的开源记账应用，支持多账本、统计分析以及 WebDAV / S3 / iCloud 等多方式同步。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/TNT-Likely/BeeCount/4.1.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "蜜蜂记账需要使用相机拍摄支付凭证进行OCR识别",
+        "NSFaceIDUsageDescription": "蜜蜂记账使用Face ID进行应用解锁",
+        "NSMicrophoneUsageDescription": "蜜蜂记账需要使用麦克风进行语音记账",
+        "NSPhotoLibraryAddUsageDescription": "蜜蜂记账需要保存文件到您的照片库",
+        "NSPhotoLibraryUsageDescription": "蜜蜂记账需要访问您的照片库，以便导入或分享账单数据文件"
+      }
+    }
+  },
+  {
+    "name": "Delta",
+    "sourceURL": "https://cdn.altstore.io/file/altstore/apps.json",
+    "bundleIdentifier": "com.rileytestut.Delta",
+    "developerName": "Riley Testut",
+    "subtitle": "多合一经典掌机与主机游戏模拟器",
+    "description": "Delta 是 AltStore 官方团队开发的开源多合一经典游戏模拟器，支持 NES、SNES、N64、GBC、GBA、NDS 与 Genesis 等平台。游戏 ROM 需由用户自行准备。本条目仅索引官方软件源（altstore.io）中发布的稳定版 Delta IPA。",
+    "iconURL": "https://cdn.altstore.io/file/altstore/images/delta/Delta4.png",
+    "category": "games",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "beta-reports-active",
+        "com.apple.developer.declared-age-range",
+        "com.apple.developer.storekit.custom-purchase-link.allowed-regions",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "Delta uses the local network to communicate with AltServer, enable JIT, and connect to Epilogue Operator devices.",
+        "NSMicrophoneUsageDescription": "Delta uses your microphone to emulate the Nintendo DS microphone.",
+        "NSPhotoLibraryAddUsageDescription": "Please allow Delta to save screenshots to your Photo Library.",
+        "NSPhotoLibraryUsageDescription": "Press “OK” to allow Delta to use images from your Photo Library as game artwork."
+      }
+    }
+  },
+  {
+    "name": "Manic EMU",
+    "github": "Manic-EMU/ManicEMU",
+    "assetRegex": "^ManicEMU\\..*\\.SideloadJIT\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "Manic EMU",
+    "subtitle": "支持 JIT 的全能复古游戏模拟器",
+    "description": "Manic EMU 是一款开源全能复古游戏模拟器，支持多款掌机与主机平台；本条目专门索引 GitHub Releases 中的 SideloadJIT 版本，可配合 StikDebug 等工具启用 JIT 加速。游戏文件需自行准备。",
+    "iconURL": "https://raw.githubusercontent.com/Manic-EMU/ManicEMU/v2.0.2/ManicEmu/ManicEmu/Resources/Assets.xcassets/AppIcon.appiconset/1024.png",
+    "category": "games",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "aps-environment",
+        "beta-reports-active",
+        "com.apple.developer.icloud-container-environment",
+        "com.apple.developer.icloud-container-identifiers",
+        "com.apple.developer.icloud-services",
+        "com.apple.developer.kernel.extended-virtual-addressing",
+        "com.apple.developer.kernel.increased-memory-limit",
+        "com.apple.developer.sustained-execution",
+        "com.apple.developer.ubiquity-container-identifiers",
+        "com.apple.developer.ubiquity-kvstore-identifier",
+        "com.apple.security.application-groups",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSBluetoothAlwaysUsageDescription": "Manic EMU requires the use of Bluetooth functionality to enable communication features for certain games.",
+        "NSCameraUsageDescription": "Camera access required to capture photos for custom game covers in Manic EMU",
+        "NSLocalNetworkUsageDescription": "Manic EMU needs access to your local network to find and connect with other devices for online gaming.",
+        "NSMicrophoneUsageDescription": "Microphone access required for full Nintendo DS game functionality in Manic EMU",
+        "NSPhotoLibraryAddUsageDescription": "Manic EMU requires photo library access to save game screenshots and create custom game covers",
+        "NSPhotoLibraryUsageDescription": "Manic EMU requires photo library access to save screenshots and select images for game covers"
+      }
+    }
+  },
+  {
+    "name": "Provenance",
+    "github": "Provenance-Emu/Provenance",
+    "assetRegex": "^Provenance-.*-iOS\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "Provenance Emu",
+    "subtitle": "老牌多平台复古游戏模拟器前端",
+    "description": "Provenance 是一款老牌开源多平台复古游戏模拟器前端，支持 Atari、Nintendo、Sega、Sony 等大量经典主机核心，安装包约 1.0 GB。游戏 ROM 需由用户自行准备。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/Provenance-Emu/Provenance/3.3.0/Provenance/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon512x512.png",
+    "category": "games",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "aps-environment",
+        "com.apple.developer.associated-domains",
+        "com.apple.developer.icloud-container-environment",
+        "com.apple.developer.icloud-container-identifiers",
+        "com.apple.developer.icloud-services",
+        "com.apple.developer.sustained-execution",
+        "com.apple.developer.ubiquity-container-identifiers",
+        "com.apple.developer.ubiquity-kvstore-identifier",
+        "com.apple.security.application-groups",
+        "get-task-allow",
+        "keychain-access-groups"
+      ],
+      "privacy": {
+        "NSBluetoothAlwaysUsageDescription": "Provenance uses Bluetooth to support game controllers.",
+        "NSCameraUsageDescription": "Used for album artwork.",
+        "NSFileProviderDomainUsageDescription": "Provenance uses file provider for loading ROMs.",
+        "NSLocalNetworkUsageDescription": "RetroArch needs access to Wi-Fi networks for enhanced emulated Wi-Fi network features.",
+        "NSLocationUsageDescription": "Some games may use location data to enhance emulated location gameplay features",
+        "NSLocationWhenInUseUsageDescription": "Some games may use location data to enhance emulated location gameplay features",
+        "NSMicrophoneUsageDescription": "Provenance uses the microphone for systems that support audio input (eg. Famicom, Nintendo DS, 3DS).",
+        "NSMotionUsageDescription": "Provenance uses your device's accelerometer and gyroscope to emulate the portable consoles' built-in accelerometer and gyroscope.",
+        "NSPhotoLibraryAddUsageDescription": "Provenance can set custom artworks from your photos or save screenshots to the Photo Library.",
+        "NSPhotoLibraryUsageDescription": "Provenance can set custom artworks from your photos or save screenshots to the Photo Library."
+      }
+    }
+  },
+  {
+    "name": "SameBoy",
+    "github": "LIJI32/SameBoy",
+    "assetRegex": "^sameboy_ios_v.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "LIJI32",
+    "subtitle": "高精度开源 GB 与 GBC 模拟器",
+    "description": "SameBoy 是一款以超高硬件模拟精度著称的开源 Game Boy / Game Boy Color 模拟器，体积小巧。游戏 ROM 需由用户自行准备。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/LIJI32/SameBoy/v1.0.5/FreeDesktop/AppIcon/512x512.png",
+    "category": "games",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.private.security.container-required"
+      ],
+      "privacy": {
+        "NSCameraUsageDescription": "SameBoy needs to access your device's camera to emulate the Game Boy Camera",
+        "NSPhotoLibraryAddUsageDescription": "SameBoy needs access to save Game Boy Printer images to your photo library"
+      }
+    }
+  },
+  {
+    "name": "S2Arm",
+    "github": "jhaizhou-ops/S2Arm",
+    "assetRegex": "^S2Arm\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "jhaizhou-ops",
+    "subtitle": "原生 ARM64 重写 Switch 游戏运行器",
+    "description": "S2Arm 是一款开源 Switch 游戏运行器，将游戏代码静态重写为原生 ARM64 以在 iOS 18+ 设备上直接运行。需由用户自行提供合法游戏文件并按上游说明配置签名。本条目仅索引原作者 GitHub Releases 中发布的 S2Arm.ipa。",
+    "iconURL": "https://raw.githubusercontent.com/jhaizhou-ops/S2Arm/v0.7.2/launchers/macos/Branding/AppIcon-iOS.png",
+    "category": "games",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.developer.kernel.increased-memory-limit",
+        "com.apple.security.application-groups"
+      ],
+      "privacy": {
+        "NSBluetoothAlwaysUsageDescription": "Connect a Switch 2 Pro Controller when enabled in Settings.",
+        "NSLocalNetworkUsageDescription": "Local multiplayer: find other devices on the same Wi-Fi and join the same room.",
+        "NSMicrophoneUsageDescription": "Lets games that use the microphone (such as humming or blowing into it) hear you."
+      }
+    }
+  },
+  {
+    "name": "Husk",
+    "github": "Leviidev/Husk",
+    "assetRegex": "^Husk\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "Leviidev",
+    "subtitle": "在 iOS 15.5+ 运行 Android 应用与游戏",
+    "description": "Husk 是一款开源的 iOS Android 应用与游戏运行环境，支持 iOS 15.5 或更高版本，与仅支持 iOS 26+ 的 Andarium 形成良好互补。部分游戏可配合 JIT 提升性能。本条目仅索引原作者 GitHub Releases 中发布的 Husk.ipa。",
+    "iconURL": "https://raw.githubusercontent.com/Leviidev/Husk/3.4/src/app/Husk/Assets.xcassets/AppIcon.appiconset/Icon-Default.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.developer.kernel.extended-virtual-addressing",
+        "com.apple.developer.kernel.increased-memory-limit",
+        "dynamic-codesigning",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "Husk uses the local network to pair with this iPhone for JIT, without a computer."
+      }
+    }
+  },
+  {
+    "name": "Henge",
+    "github": "Leviidev/Henge",
+    "assetRegex": "^Henge\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "Leviidev",
+    "subtitle": "在 iPhone 与 iPad 上模拟运行 macOS",
+    "description": "Henge 是由 Husk 同作者开发的开源 macOS 模拟器，通过自研 ARM64 JIT 与 Metal 虚拟 GPU 在 iPhone / iPad（iOS 17+）上运行 macOS 并支持外接显示器。需要配合 JIT 并自行准备系统镜像。本条目仅索引原作者 GitHub Releases 中发布的 Henge.ipa。",
+    "iconURL": "https://raw.githubusercontent.com/Leviidev/Henge/0.3/docs/icon.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.developer.kernel.extended-virtual-addressing",
+        "com.apple.developer.kernel.increased-memory-limit",
+        "dynamic-codesigning",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSCameraUsageDescription": "Henge can use the volume buttons as the trackpad's mouse buttons. Receiving those presses needs the camera active; no video is recorded, saved or shown.",
+        "NSLocalNetworkUsageDescription": "Henge uses the local network to pair with this iPhone for JIT, without a computer."
+      }
+    }
+  },
+  {
+    "name": "osu!lazer",
+    "github": "ppy/osu",
+    "assetRegex": "^osu\\.iOS\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "ppy",
+    "subtitle": "官方开源节奏音乐游戏 osu!lazer",
+    "description": "osu!lazer 是开源跨平台节奏音乐游戏 osu! 的新一代官方客户端，支持社区谱面、多模式玩法与手柄/触控操作。本条目仅索引原作者 GitHub Releases 中发布的官方 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/ppy/osu/2026.1117.0-lazer/assets/lazer.png",
+    "category": "games",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "beta-reports-active",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSBluetoothAlwaysUsageDescription": "We don't use Bluetooth.",
+        "NSCameraUsageDescription": "We don't use the camera.",
+        "NSMicrophoneUsageDescription": "We don't use the microphone."
+      }
+    }
+  },
+  {
+    "name": "VCMI",
+    "github": "vcmi/vcmi",
+    "assetRegex": "^VCMI-iOS\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "VCMI Team",
+    "subtitle": "开源《英雄无敌 3》游戏引擎",
+    "description": "VCMI 是经典策略游戏《魔法门之英雄无敌 III》的开源跨平台引擎，支持高分辨率、Mod 扩展与触控操作。需要用户自行提供原版游戏数据文件。本条目仅索引原作者 GitHub Releases 中发布的 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/vcmi/vcmi/1.7.5/clientapp/ios/vcmi_logo.png",
+    "category": "games",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {}
     }
   }
 ]
