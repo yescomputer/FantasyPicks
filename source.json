@@ -100,7 +100,8 @@
     "com.joemattiello.iCube",
     "com.joemattiello.iFly",
     "com.zurac.BudgetBuddy",
-    "org.brandonplank.flappybird"
+    "org.brandonplank.flappybird",
+    "com.huami.gestultx"
   ],
   "apps": [
     {
@@ -4082,6 +4083,37 @@
           "get-task-allow"
         ],
         "privacy": {}
+      }
+    },
+    {
+      "bundleIdentifier": "com.huami.gestultx",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "buildVersion": "11140102",
+          "date": "2026-11-13",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/main/CHANGELOG_ZH-CN.md)\n\nBuild `11140102`.\n\n### Added\n\n- App Audio Library: replace notification sounds with custom audio. Apps not shown in the list can use the capture guide to obtain their notification-sound paths.\n- Pairing & Device Connection: used to obtain required paths.\n\n### Changed\n\n- Case-insensitive cache UUID comparison (#131)\n- Reject trailing text in date fields (#132)\n- Share-inbox fallback (#133)\n- Validate backup metadata filenames (#134)\n- Reduce cache descriptor string-scan allocations (#135)\n- Reuse one preview snapshot for field search (#136)\n- Preserve field edits over layout presets (#137)\n- Preserve existing plist keys when editing fields (#138)\n- Reduce allocations in exact plist comparisons (#139)\n- Traverse document differences once (#140)\n- Fix Face ID failing after enabling Apple Intelligence (#128)\n- Add missing localization for #128 (#146)\n- Pairing paths are migrated when a reinstall moves the app data container.\n\n### Fixed\n\n- Fix pairing failure in side-loaded release builds.\n- Add the missing Face ID recovery localization strings.\n- Fix audio file selection in side-loaded builds.\n- Refresh captured sounds immediately and cache the app audio list.\n- Show LocalDevVPN guidance and stop capture when the tunnel does not connect.\n\n\nUpstream release: https://github.com/huami1314/GestaltX/releases/tag/v1.1.1",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.1.1/GestaltX_1.1.1.ipa",
+          "size": 6774794,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "name": "GestaltX",
+      "developerName": "huami1314",
+      "subtitle": "iOS 27.x MobileGestalt 编辑器与预设工具",
+      "localizedDescription": "GestaltX 是一款适用于 iPhone 和 iPad 的开源 MobileGestalt 编辑工具，提供显示、设备、iPad、地区代码与 Apple 智能预设、CacheExtra 字段编辑、自动备份与还原等功能。本机 MobileGestalt 访问需 iOS / iPadOS 27.x（iOS 26.x 仅支持本地 plist 编辑）；侧载重签时主应用与内置分享扩展需保留至少一个相同的 App Group。本条目仅索引原作者 GitHub Releases 中发布的稳定版 IPA。",
+      "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/v1.1.1/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#4185A9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "GestaltX pairs with this device over the local network to read which app plays each notification sound. Capture only runs when you start it.",
+          "NSPhotoLibraryAddUsageDescription": "Save launch images to your photo library."
+        }
       }
     }
   ],

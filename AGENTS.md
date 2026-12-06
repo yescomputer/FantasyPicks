@@ -94,6 +94,7 @@
 | iFly | `https://provenance-emu.com/apps.json` | `com.provenance.ifly` |
 | OldOS | `zzanehip/The-OldOS-Project` | `^OldOS\.ipa$` |
 | Flappy Bird | `brandonplank/flappybird` | `^org\.brandonplank\.flappybird\.ipa$` |
+| GestaltX | `huami1314/GestaltX` | `^GestaltX_.*\.ipa$` |
 
 ## 文件说明
 

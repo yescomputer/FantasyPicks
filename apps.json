@@ -2122,5 +2122,27 @@
       ],
       "privacy": {}
     }
+  },
+  {
+    "name": "GestaltX",
+    "github": "huami1314/GestaltX",
+    "assetRegex": "^GestaltX_.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "huami1314",
+    "subtitle": "iOS 27.x MobileGestalt 编辑器与预设工具",
+    "description": "GestaltX 是一款适用于 iPhone 和 iPad 的开源 MobileGestalt 编辑工具，提供显示、设备、iPad、地区代码与 Apple 智能预设、CacheExtra 字段编辑、自动备份与还原等功能。本机 MobileGestalt 访问需 iOS / iPadOS 27.x（iOS 26.x 仅支持本地 plist 编辑）；侧载重签时主应用与内置分享扩展需保留至少一个相同的 App Group。本条目仅索引原作者 GitHub Releases 中发布的稳定版 IPA。",
+    "iconURL": "https://raw.githubusercontent.com/huami1314/GestaltX/v1.1.1/GestaltX/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.security.application-groups"
+      ],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "GestaltX pairs with this device over the local network to read which app plays each notification sound. Capture only runs when you start it.",
+        "NSPhotoLibraryAddUsageDescription": "Save launch images to your photo library."
+      }
+    }
   }
 ]
