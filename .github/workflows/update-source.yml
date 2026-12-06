@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Update source.json from upstream GitHub Releases
+      - name: Update AltStore sources
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_altstore_source.py
@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add source.json
+          git add source.json myself.json
           if ! git diff --cached --quiet; then
             git commit -m "Update AltStore source"
             git push

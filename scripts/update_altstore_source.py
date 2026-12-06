@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
 Update AltStore source.json by checking upstream GitHub Releases or official AltStore JSON sources.
+Regenerate myself.json from the selected apps in the resulting source.
 
 This template is designed for an "index-style" AltStore repo:
 - It links IPA downloads directly to upstream GitHub Release assets or official upstream sources.
@@ -42,7 +43,9 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE_PATH = ROOT / "source.json"
+MYSELF_PATH = ROOT / "myself.json"
 APPS_PATH = ROOT / "apps.json"
+MYSELF_APP_NAMES = ("PiliPlus", "Simple Live", "Venera", "Swipt", "Aidoku", "Feather", "MeloX")
 
 
 def request_json(url: str, *, github_api: bool = True) -> Any:
@@ -433,6 +436,24 @@ def update_one(source: dict[str, Any], config: dict[str, Any]) -> bool:
     return False
 
 
+def build_myself_source(source: dict[str, Any]) -> dict[str, Any]:
+    apps_by_name = {app["name"]: app for app in source["apps"]}
+    missing = [name for name in MYSELF_APP_NAMES if name not in apps_by_name]
+    if missing:
+        raise RuntimeError(f"Cannot generate myself.json; missing apps: {', '.join(missing)}")
+
+    apps = [apps_by_name[name] for name in MYSELF_APP_NAMES]
+    return {
+        "name": f"{source['name']} Myself",
+        "identifier": f"{source['identifier']}.myself",
+        "iconURL": source["iconURL"],
+        "tintColor": source["tintColor"],
+        "featuredApps": [app["bundleIdentifier"] for app in apps],
+        "apps": apps,
+        "news": [],
+    }
+
+
 def main() -> None:
     source = json.loads(SOURCE_PATH.read_text(encoding="utf-8"))
     apps = json.loads(APPS_PATH.read_text(encoding="utf-8"))
@@ -452,13 +473,23 @@ def main() -> None:
             # Continue with other apps instead of failing the whole source.
             # Change this to `raise` if you prefer strict failures.
 
+    myself_json = json.dumps(build_myself_source(source), ensure_ascii=False, indent=2) + "\n"
+    try:
+        previous_myself_json = MYSELF_PATH.read_text(encoding="utf-8")
+    except FileNotFoundError:
+        previous_myself_json = None
+
     if changed:
         SOURCE_PATH.write_text(
             json.dumps(source, ensure_ascii=False, indent=2) + "\n",
             encoding="utf-8",
         )
         print("[done] source.json updated")
-    else:
+
+    if myself_json != previous_myself_json:
+        MYSELF_PATH.write_text(myself_json, encoding="utf-8")
+        print("[done] myself.json updated")
+    elif not changed:
         print("[done] no changes")
 
 
