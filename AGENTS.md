@@ -29,6 +29,7 @@
 | AltStore | `https://cdn.altstore.io/file/altstore/apps.json` | `com.rileytestut.AltStore` |
 | IPA Decrypt | `Re13orn/IPA-Decrypt` | `^IPA-Decrypt-iOS-.*-unsigned\.ipa$` |
 | Swipterm | `swipt-automation/Swipterm` | `^Swipterm\.ipa$` |
+| Andarium | `imxieyi/Kernarium` | `^Andarium-.*\.ipa$` |
 
 ## 文件说明
 

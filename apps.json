@@ -550,5 +550,32 @@
         "NSLocationWhenInUseUsageDescription": "Linux programs in Swipterm can access your location, including in the background."
       }
     }
+  },
+  {
+    "name": "Andarium",
+    "github": "imxieyi/Kernarium",
+    "assetRegex": "^Andarium-.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "imxieyi",
+    "subtitle": "基于 Kernarium 的 iOS 原生内核 Android 模拟器",
+    "description": "Andarium 是基于 Kernarium 运行时的 iOS 开源 Android 模拟器，通过 User-mode Linux 原生运行 Linux 内核，仅模拟用户态指令，并借助 KosmicKrisp 将 Vulkan 图形转译至 Metal 渲染。需要 iOS 26 或更高版本，安装包体积约 1.2 GB；使用免费 Apple ID 时需确保签名工具保留 Increased Memory Limit 权限（AltStore 2.2+ 默认保留），JIT 为可选能力，可通过 StikDebug 启用。本条目仅索引原作者 GitHub Releases 中发布的稳定版 Andarium IPA。",
+    "iconURL": "https://raw.githubusercontent.com/imxieyi/Kernarium/main/sideload/andarium.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.developer.kernel.extended-virtual-addressing",
+        "com.apple.developer.kernel.increased-memory-limit",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSBluetoothAlwaysUsageDescription": "Andarium uses Bluetooth only when you turn on Bluetooth LE, so that apps in the virtual machine can use it.",
+        "NSCameraUsageDescription": "Andarium uses the camera only when you turn on Camera, so that apps in the virtual machine can use it.",
+        "NSLocalNetworkUsageDescription": "Apps running in Andarium use this to connect to devices on your local network, such as printers, media servers and computers, and ADB over network uses it to let a computer on your network connect to Andarium. Internet access doesn't need it.",
+        "NSLocationWhenInUseUsageDescription": "Andarium shares this device's location only when you turn on Location, so that apps in the virtual machine can use it.",
+        "NSMicrophoneUsageDescription": "Andarium records from the microphone only when you turn on Microphone, so that apps in the virtual machine can use it."
+      }
+    }
   }
 ]

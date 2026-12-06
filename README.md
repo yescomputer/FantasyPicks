@@ -12,7 +12,7 @@ https://yescomputer.github.io/FantasyPicks/source.json
 
 ## 收录应用
 
-当前收录 27 个应用，IPA 直接链接到原作者 GitHub Releases 或官方软件源。
+当前收录 28 个应用，IPA 直接链接到原作者 GitHub Releases 或官方软件源。
 
 | 方向 | 应用 |
 | --- | --- |
@@ -21,7 +21,7 @@ https://yescomputer.github.io/FantasyPicks/source.json
 | AI | Kelivo |
 | 社区 | FluxDO、v2Explore |
 | 工具 | Feather、Reynard Browser、iTorrent、qBitControl、LiveContainer、StikDebug、Swipt、SideStore、SayoSign、AltStore、IPA Decrypt、Swipterm |
-| 模拟器 | PPSSPP、UTM SE |
+| 模拟器 | PPSSPP、UTM SE、Andarium |
 
 完整上游与资产匹配规则见 [apps.json](apps.json)，具体版本和最低系统要求见 [source.json](source.json)。
 
@@ -35,6 +35,7 @@ https://yescomputer.github.io/FantasyPicks/source.json
 - IPA Decrypt 的 iOS 版解密需要自行导入匹配的 16 字节 FairPlay 凭据（Mac 本机模型格式不可直接导入 iOS），TestFlight 下载依赖非公开协议，受 Apple 服务调整影响。
 - Swipterm 无需 JIT 即可运行 Linux 环境，侧载版可配合 Swipt 自动启用原生 ARM64 JIT；收录上游稳定版 `Swipterm.ipa`。
 - PPSSPP 的 JIT 为可选能力；UTM SE 无需 JIT，但解释执行性能有限。游戏文件和系统镜像由用户自行准备。
+- Andarium 来自 `imxieyi/Kernarium`，需要 iOS 26 或更高版本（安装包约 1.2 GB）；免费 Apple ID 侧载建议保留 Increased Memory Limit 权限（AltStore 2.2+ 支持），JIT 为可选能力并可通过 StikDebug 启用。
 - 本源直接引用上游 IPA；安装后的扩展和系统能力取决于设备、系统版本及签名方式。
 
 GitHub Actions 每日检查上游发行并更新软件源，也可以手动运行 `Update AltStore Source`。新增条目的版本与权限已按官方发行包核对，后续权限变化需同步维护。

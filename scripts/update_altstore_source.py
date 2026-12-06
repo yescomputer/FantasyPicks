@@ -26,10 +26,12 @@ apps.json format:
 
 from __future__ import annotations
 
+import io
 import json
 import os
 import plistlib
 import re
+import shutil
 import tempfile
 import urllib.parse
 import urllib.request
@@ -66,8 +68,66 @@ def download_file(url: str, path: Path) -> None:
     # browser_download_url for public assets usually does not need Authorization.
     # Keeping token out avoids problems with release asset redirects.
     req = urllib.request.Request(url, headers=headers)
-    with urllib.request.urlopen(req, timeout=300) as response:
-        path.write_bytes(response.read())
+    with urllib.request.urlopen(req, timeout=300) as response, path.open("wb") as out:
+        shutil.copyfileobj(response, out, length=1024 * 1024)
+
+
+class _RangeNotSupportedError(RuntimeError):
+    pass
+
+
+class _HTTPRangeReader(io.RawIOBase):
+    def __init__(self, url: str) -> None:
+        self._headers = {"User-Agent": "altstore-repo-updater"}
+        req = urllib.request.Request(url, method="HEAD", headers=self._headers)
+        with urllib.request.urlopen(req, timeout=60) as response:
+            self.url = response.geturl()
+            content_length = response.headers.get("Content-Length")
+            if not content_length:
+                raise _RangeNotSupportedError("Missing Content-Length header")
+            self.size = int(content_length)
+            if self.size <= 0:
+                raise _RangeNotSupportedError("Non-positive Content-Length")
+        self._pos = 0
+
+    def readable(self) -> bool:
+        return True
+
+    def seekable(self) -> bool:
+        return True
+
+    def seek(self, offset: int, whence: int = io.SEEK_SET) -> int:
+        if whence == io.SEEK_SET:
+            new_pos = offset
+        elif whence == io.SEEK_CUR:
+            new_pos = self._pos + offset
+        elif whence == io.SEEK_END:
+            new_pos = self.size + offset
+        else:
+            raise ValueError(f"Unsupported whence: {whence}")
+        if new_pos < 0:
+            raise ValueError("Negative seek position")
+        self._pos = new_pos
+        return self._pos
+
+    def tell(self) -> int:
+        return self._pos
+
+    def readinto(self, b: bytearray | memoryview) -> int:
+        if self._pos >= self.size:
+            return 0
+        end = min(self.size - 1, self._pos + len(b) - 1)
+        headers = dict(self._headers)
+        headers["Range"] = f"bytes={self._pos}-{end}"
+        req = urllib.request.Request(self.url, headers=headers)
+        with urllib.request.urlopen(req, timeout=60) as response:
+            if response.status != 206:
+                raise _RangeNotSupportedError(f"Expected HTTP 206, got {response.status}")
+            data = response.read()
+        count = len(data)
+        b[:count] = data
+        self._pos += count
+        return count
 
 
 def find_releases(repo: str, include_prereleases: bool, release_limit: int) -> list[dict[str, Any]]:
@@ -89,20 +149,19 @@ def pick_ipa_asset(release: dict[str, Any], asset_regex: str) -> dict[str, Any] 
     return None
 
 
-def read_ipa_info(ipa_path: Path) -> dict[str, str | None]:
-    with zipfile.ZipFile(ipa_path) as zf:
-        plist_candidates = [
-            name for name in zf.namelist()
-            if name.startswith("Payload/") and name.endswith(".app/Info.plist")
-        ]
-        if not plist_candidates:
-            raise RuntimeError(f"No Payload/*.app/Info.plist found in {ipa_path.name}")
+def read_ipa_info_from_zip(zf: zipfile.ZipFile, label: str) -> dict[str, str | None]:
+    plist_candidates = [
+        name for name in zf.namelist()
+        if name.startswith("Payload/") and name.endswith(".app/Info.plist")
+    ]
+    if not plist_candidates:
+        raise RuntimeError(f"No Payload/*.app/Info.plist found in {label}")
 
-        # Prefer the shallowest .app Info.plist.
-        plist_name = sorted(plist_candidates, key=lambda p: p.count("/"))[0]
+    # Prefer the shallowest .app Info.plist.
+    plist_name = sorted(plist_candidates, key=lambda p: p.count("/"))[0]
 
-        with zf.open(plist_name) as f:
-            info = plistlib.load(f)
+    with zf.open(plist_name) as f:
+        info = plistlib.load(f)
 
     return {
         "name": info.get("CFBundleDisplayName") or info.get("CFBundleName"),
@@ -111,6 +170,27 @@ def read_ipa_info(ipa_path: Path) -> dict[str, str | None]:
         "buildVersion": info.get("CFBundleVersion"),
         "minOSVersion": info.get("MinimumOSVersion"),
     }
+
+
+def read_ipa_info(ipa_path: Path) -> dict[str, str | None]:
+    with zipfile.ZipFile(ipa_path) as zf:
+        return read_ipa_info_from_zip(zf, ipa_path.name)
+
+
+def read_ipa_info_from_url(ipa_url: str, filename: str, label: str) -> tuple[dict[str, str | None], int]:
+    try:
+        raw_reader = _HTTPRangeReader(ipa_url)
+        buffered = io.BufferedReader(raw_reader, buffer_size=131072)
+        with zipfile.ZipFile(buffered) as zf:
+            app_info = read_ipa_info_from_zip(zf, filename)
+        print(f"[inspect] {label}: {filename} (HTTP Range)")
+        return app_info, raw_reader.size
+    except Exception:
+        with tempfile.TemporaryDirectory() as tmp:
+            ipa_path = Path(tmp) / filename
+            print(f"[download] {label}: {filename}")
+            download_file(ipa_url, ipa_path)
+            return read_ipa_info(ipa_path), ipa_path.stat().st_size
 
 
 def parse_release_limit(config: dict[str, Any]) -> int:
@@ -242,12 +322,11 @@ def update_from_altstore_source(source: dict[str, Any], config: dict[str, Any]) 
         if pattern and not (pattern.fullmatch(filename) or pattern.search(filename)):
             continue
 
-        with tempfile.TemporaryDirectory() as tmp:
-            ipa_path = Path(tmp) / filename
-            print(f"[download] {target_bundle_id or target_name}: {filename}")
-            download_file(ipa_url, ipa_path)
-            ipa_size = ipa_path.stat().st_size
-            app_info = read_ipa_info(ipa_path)
+        app_info, ipa_size = read_ipa_info_from_url(
+            ipa_url,
+            filename,
+            target_bundle_id or target_name or source_url,
+        )
 
         version = app_info.get("version")
         build_version = app_info.get("buildVersion")
@@ -309,11 +388,7 @@ def update_one(source: dict[str, Any], config: dict[str, Any]) -> bool:
             continue
 
         ipa_url = asset["browser_download_url"]
-        with tempfile.TemporaryDirectory() as tmp:
-            ipa_path = Path(tmp) / asset["name"]
-            print(f"[download] {repo}: {asset['name']}")
-            download_file(ipa_url, ipa_path)
-            app_info = read_ipa_info(ipa_path)
+        app_info, _ = read_ipa_info_from_url(ipa_url, asset["name"], repo)
 
         version = app_info.get("version")
         build_version = app_info.get("buildVersion")
