@@ -750,6 +750,15 @@
       "bundleIdentifier": "com.minh-ton.Reynard",
       "versions": [
         {
+          "version": "0.24.3",
+          "buildVersion": "7c091b9",
+          "date": "2026-12-06",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.24.2...0.24.3\r\n\r\nThis is a minor release that fixes issues found in 0.24.2. For the complete list of changes, see the [0.24.2 release notes](https://github.com/minh-ton/reynard-browser/releases/tag/0.24.2).\r\n\r\n### Bug Fixes\r\n- Fixed an issue where background and Picture-in-Picture playback would stop when leaving the app or locking the screen on iOS 15 - 18.\n\nUpstream release: https://github.com/minh-ton/reynard-browser/releases/tag/0.24.3",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.24.3/Reynard.ipa",
+          "size": 115436079,
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "0.23.3",
           "buildVersion": "337bc70",
           "date": "2026-11-29",
@@ -1035,6 +1044,15 @@
       "bundleIdentifier": "com.example.kazumi",
       "versions": [
         {
+          "version": "2.4.8",
+          "buildVersion": "20408",
+          "date": "2026-12-06",
+          "localizedDescription": "- 新增 windows/Linux 平台计算着色器支持以加速超分辨率计算\r\n- 修复 windows 平台 msix 打包格式特定情况下的存储初始化问题\r\n- 修复 Linux 平台多屏输出下的缩放问题\n\nUpstream release: https://github.com/Predidit/Kazumi/releases/tag/2.4.8",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
+          "size": 30473508,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.4.7",
           "buildVersion": "20407",
           "date": "2026-11-26",
@@ -1164,6 +1182,15 @@
     {
       "bundleIdentifier": "psyche.kelivo",
       "versions": [
+        {
+          "version": "1.3.9",
+          "buildVersion": "92",
+          "date": "2026-12-07",
+          "localizedDescription": "## What's Changed\n\n- feat: Add message favorites.\n- feat: Streamline context compression controls and settings.\n- feat: Redesign the mobile and desktop model picker, model discovery page, and model list layout.\n- feat: Add Safe Launch shortcuts on iOS and Android to start a new chat, delete conversations, or export a full backup without loading previous chats.\n- feat: Allow reusing prompts, reference images, and generation settings in the creation composer with undo support, and editing models directly from the creation picker.\n- feat: Add model-specific image generation options, GPT Image 2K/4K presets, and Seedance reference images and frame selection in the creation studio.\n- feat: Track and price image and video generation in usage stats, and support inspecting and filtering daily usage from the heatmap.\n- feat: Improve workspace tool step summaries and concurrency with per-step descriptions, individual command cancellation, and non-blocking execution across chats.\n- feat: Add a configurable history image retention limit in image context and make automatic history image management opt-in.\n- feat: Support rendering styled LaTeX tables and boxed formulas in Markdown.\n- feat: Add selectable ChaCha20-Poly1305 encryption for faster large-file backups.\n- feat: Streamline storage gallery selection and batch removal of local images.\n- feat: Allow controlling global user profile access per assistant.\n- feat: Support manual group ordering in World Book.\n- feat: Refine mobile sidebar shortcuts and profile editing, and make search bar alignment configurable.\n- feat: Add an opt-in macOS setting for the Dock icon to follow system light and dark appearance.\n- perf: Accelerate large backup imports and native exports with streaming and batching.\n- perf: Speed up message deletion in long conversations by avoiding full-history reloads.\n- perf: Reduce memory usage when receiving generated image replies by streaming images directly to disk.\n- fix: Fix excessive inaccuracies in context token usage estimates.\n- fix: Relax default image request and reference size limits, and fix multi-turn image placement and tool declaration shifts that disrupted prompt caching.\n- fix: Anchor IME candidate windows to the active cursor on Android and desktop.\n- fix: Fix Windows in-app updates failing to hand off reliably to the installer on exit.\n- fix: Fix restoring Chinese file paths from repacked ZIP backups and treat backup reminder timestamps as device-local.\n- fix: Fix Markdown continuity across split text parts and recognition of tables directly following paragraphs.\n- fix: Fix mobile sidebar scrolling across assistants and topics, assistant tag positioning when folding groups, and missing search hints on cancel.\n- fix: Fix lingering token detail popups on tab switch, accidental edit dismissal when tapping composer margins, and wallpaper seams at fractional display scales.\n- fix: Fix truncated stats date labels and form labels on narrow mobile screens, and keep Android in-app browser footers above the bottom toolbar.\n- fix: Honor the mobile Enter key send setting on tablets.\n- fix: Fix iOS timed reminders created by device tools not notifying when due.\n- fix: Honor configured HTTP proxies for workspace image downloads.\n- fix: Honor ModelScope regional model presets and reference image limits.\n- fix: Allow clearing legacy memories left behind by deleted assistants.\n- fix: Fix local avatars flickering during route transitions.\n\nFull Changelog: https://github.com/Chevey339/kelivo/compare/v1.3.8...v1.3.9\n\n\nUpstream release: https://github.com/Chevey339/kelivo/releases/tag/v1.3.9",
+          "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.9/Kelivo_ios_1.3.9%2B92.ipa",
+          "size": 55162930,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.3.8",
           "buildVersion": "91",
@@ -1716,11 +1743,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "108",
-          "date": "2026-12-06",
-          "localizedDescription": "* Support local device backend without Developer Disk Image on jailbroken iOS\n* Support unsandboxed background assertions and privileges on jailbroken iOS\n* Fix iOS build tags in computer package\n* Build and publish jailbreak iOS packages\n* Support accessibility on jailbroken iOS\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n* Follow Apple's terms and style guides in the CLI translations\n* Improve automatic unlocking\n\n…",
+          "buildVersion": "111",
+          "date": "2026-12-07",
+          "localizedDescription": "* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n*\n\n…",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 65676016,
+          "size": 65661138,
           "minOSVersion": "16.4"
         }
       ],
@@ -2113,6 +2140,15 @@
       "bundleIdentifier": "opensource.pikapika",
       "versions": [
         {
+          "version": "1.8.29",
+          "buildVersion": "52",
+          "date": "2026-12-07",
+          "localizedDescription": "<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车\r\n\r\n更新内容: 增加了一些功能, 设置里找, 修复了patreon发电, 阅读器中的菜单变得丰富\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\npk://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n点击版本号7次注册\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lier](https://6ib4vimleel7ljjuf3o6ovevmi0hsekc.lambda-url.us-west-2.on.aws/gen_login_url?scheme=pikapika)\r\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が\n\n…",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.29/pikapika-v1.8.29-ios_nosign-flutter_3.38.4.ipa",
+          "size": 19291344,
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "1.8.28",
           "buildVersion": "51",
           "date": "2026-12-01",
@@ -2172,6 +2208,15 @@
     {
       "bundleIdentifier": "com.github.raoxwup.hakacomic",
       "versions": [
+        {
+          "version": "1.2.9",
+          "buildVersion": "1",
+          "date": "2026-12-07",
+          "localizedDescription": "- 修复更新后旧版已下载漫画无法打开的问题 #189。\n- 加入 F-Droid 上架所需的商店资料 #186，感谢 @Freed-Wu。\n\nUpstream release: https://github.com/raoxwup/haka_comic/releases/tag/1.2.9",
+          "downloadURL": "https://github.com/raoxwup/haka_comic/releases/download/1.2.9/no-codesign-ios-v1.2.9.ipa",
+          "size": 12838828,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.2.8",
           "buildVersion": "1.2.8",
@@ -2487,6 +2532,15 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "versions": [
         {
+          "version": "1.0.67",
+          "buildVersion": "92",
+          "date": "2026-12-07",
+          "localizedDescription": "### 新功能\n\n- 接力（Handoff）：在 iPhone 上看的视频、番剧、竖屏视频或直播间，可以在 iPad 等另一台设备上从程序坞接着打开，视频从同一进度继续。另一台设备没装轻哩时会打开 bilibili.com 的同一页面。两台设备上的轻哩需要用同一个签名团队签名，接力才能互通。\n- 竖屏视频：点标题会打开简介，有完整标题、播放数、弹幕数、发布日期、BV 号和简介，下面接着是评论，视频照常播放。iPad 上仍是原地展开标题。\n- 设置 › 详情与播放控制 里加了两个开关：\n  - 「离开视频页时恢复亮度」：默认打开，和以前一样。关掉后，在画面上滑动调的亮度离开视频页后保持不变。\n  - 「界面保持竖屏」：默认关闭，只在手机上有。打开后侧躺时首页等页面不跟着转，全屏播放照常横过来。\n\n### 改进\n\n- 合集面板：正在播放的多 P 视频会把分 P 铺成网格，当前这一 P 高亮并滚到中间。标题里本来就带 P 号的，不再显示成「P1 【P1】…」。\n- 听视频：从视频切到听视频几乎立刻出声，从视频当前的位置接着播。\n- 顶栏渐变模糊：参照系统导航栏的柔和边缘重做。浅色下不再像盖了一层灰，深色下不再发黑。\n\n### 修复\n\n- 投币不再弹「非法访问」。投币需要账号完成过「我的 › 移动端授权」，没授权时会提示先去授权。\n- 非全屏播放时，选了字幕却不显示。\n- 扫一扫：扫电视、平板或第三方客户端的登录二维码后卡住，不跳确认页。\n- 换过应用图标后，再选「默认」换不回来。\n- UP 主空间：标签条固定在顶栏下时，顶栏和「主页 / 动态 / 投稿」之间不再夹着一道模糊横条。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。\n\n\nUpstream release: https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.67",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.67/LiLite-1.0.67-unsigned.ipa",
+          "size": 37003036,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.64",
           "buildVersion": "89",
           "date": "2026-12-06",
@@ -2519,6 +2573,15 @@
     {
       "bundleIdentifier": "me.rrmm.douduo",
       "versions": [
+        {
+          "version": "2.1.1",
+          "buildVersion": "146",
+          "date": "2026-12-06",
+          "localizedDescription": "# 抖多 2.1.1 · 直播间双击点赞 · 4K/2K 清晰度 · 沉浸弹幕\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 直播\n- **直播间双击屏幕点赞**：进房后双击画面，在触点冒爱心并发出点赞，可以连点；没登录时会提示先登录。\n- 在直播间点礼物、打开网页后返回，不再把直播间重置。\n- 竖屏放不下时，在线人数换到第二行显示。\n\n## 播放\n- **沉浸模式的弹幕照常显示**，只跟随弹幕设置里的开关，不额外加入口。\n- 直板机的右侧操作栏贴近屏幕右边缘。\n- 弹幕的顶部起点避开标题栏，不再被遮挡。\n- 边下边播时，跳读窗口尾段不足一批的部分也会照常下载。\n\n## 设置\n- 清晰度新增 4K、2K 选项，且不再把 2K、4K 档当成弱网档过滤掉。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n\nUpstream release: https://github.com/81199000/DouDuo/releases/tag/v2.1.1",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
+          "size": 22110375,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "2.1.0",
           "buildVersion": "145",
@@ -2658,6 +2721,15 @@
     {
       "bundleIdentifier": "nz.zheha.poki",
       "versions": [
+        {
+          "version": "0.5.3",
+          "buildVersion": "2994",
+          "date": "2026-12-07",
+          "localizedDescription": "# Poki 0.5.3\n\nWelcome to Poki 0.5.3! This update brings 10 new bear outfits with mix-and-match wardrobe styling, local network file search and transfer between iPhone and Mac, faster and more natural Live Voice interactions, smoother long conversations, and a Windows crash fix in Poki Setup 0.2.11. Dive into all the details below.\n\n## Major Changes\n\n### New Bear Outfits and Wardrobe Customization\nYour bear companion should look the part, with more outfits to style and cleaner motion across every pose.\n- **10 New Outfits (13 to 22):** Mix and match hats and outfits freely in the wardrobe, and customize their color schemes.\n- **Animation Polish:** Fixed sleeve cuffs covering palms and shoulder gaps during rest, stretch, and wave animations.\n\n### iPhone-to-Mac LAN File Search and Transfer\nFinding a file on your Mac and moving it to your phone should happen in seconds without leaving Poki.\n- **Quick Pairing:** Pair your Mac from iPhone Settings by scanning a QR code or entering details manually. (#866, #867)\n- **Local File Transfer:** Search authorized directories on your Mac over the same local network and send files straight to your iPhone. Received images save to Photos, and documents open in the iOS share sheet. (#866, #867)\n\n### More Responsive Live Voice and Dynamic Island Fixes\nVoice conversations work best when Poki starts listening immediately, adapts as you speak, and keeps Live Activities accurate.\n- **Instant Live Voice:** Tap to start recording right away. Live transcription matches your spoken language and replies automatically in real time, with support for mid-speech corrections, preparing safe steps ahead while listening, and confirming screenshot delivery before reporting completion. (#862)\n- **Cleaner Dynamic Island State:** After a call task finishes, Dynamic Island returns directly to the active voice state instead of flashing a completed card, and waits until voice transcription finishes.\n\n### Smooth Long Conversations and Paginated Reading\nLonger sessions and dense lists should stay fluid, readable, and easy to control.\n- **Fluid Scrolling:** Long conversations scroll smoothly with the latest message centered, and background notifications run off the main thread so menus and follow-ups stay responsive. (#843, #845)\n- **Paginated List Reading:** Read long lists page by page with overlap preserved between pages, and stop counted scrolling on command. (#869)\n\n## Quality of Life\n- **Faster Startup:** Stops redundant connection checks as soon as local services respond. (#864)\n- **Cleaner Model Names:** Displays shorter model names in chat and settings.\n- **Refreshed App Icons:** Renaming an app refreshes its icon. (#892)\n- **Rate-Limit Handling:** Respects Gemini `Retry-After` headers. (#893)\n- **Live Activity Privacy:** Added an option to hide Poki Live Activities before taking screenshots or screen recordings. (#416)\n- **Visual Polish:** Smooth fallback when a hat fade-out is interrupted, and higher contrast on the What's New Continue button. (#887, #890)\n\n## Bugfixes\n- **Windows Installer Crash:** Fixed a stack overflow crash in Poki Setup 0.2.11 on Windows at launch or when starting installation. (#861, fixes #853, #871)\n- **Screen Reader and JSON Parsing:** Combined screen-reader labels now support spaces and Chinese separators (such as `最大容量 96%`) while preserving field punctuation, and out-of-range JSON integers are safely ignored.\n- **Memory, Sessions, and Preferences:** Memory edits preserve concurrent changes (#814), failed conversation saves retry only the affected session (#768), colons in messages no longer trigger history scrolling, restoring settings preserves the dictation button preference (#770), and duplicate recent app IDs no longer affect `@` mentions (#818).\n- **Connections and Lifecycle:** Timed-out connectors clean up queued messages by deadline (#855). Background Hold, diagnostic views, deb\n\n…",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.3/Poki-external-0.5.3-2994.ipa",
+          "size": 154916597,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.5.2",
           "buildVersion": "2927",
@@ -3099,6 +3171,15 @@
     {
       "bundleIdentifier": "app.airhand.ios",
       "versions": [
+        {
+          "version": "0.4.2",
+          "buildVersion": "1",
+          "date": "2026-12-06",
+          "localizedDescription": "## Downloads\n\n| Platform | File |\n|---|---|\n| Windows 10 / 11 (x64) | [Airhand_0.4.2_windows-x64-setup.exe](https://github.com/sqlpxc/airhand/releases/download/v0.4.2/Airhand_0.4.2_windows-x64-setup.exe) |\n| macOS 13+ (Apple silicon) | [Airhand_0.4.2_macos-arm64.dmg](https://github.com/sqlpxc/airhand/releases/download/v0.4.2/Airhand_0.4.2_macos-arm64.dmg) |\n| macOS 13+ (Intel) | [Airhand_0.4.2_macos-x64.dmg](https://github.com/sqlpxc/airhand/releases/download/v0.4.2/Airhand_0.4.2_macos-x64.dmg) |\n| Linux x64 (Debian 12+ / Ubuntu 24.04+) | [Airhand_0.4.2_linux-x64.deb](https://github.com/sqlpxc/airhand/releases/download/v0.4.2/Airhand_0.4.2_linux-x64.deb) |\n| Linux arm64 (Debian 12+ / Ubuntu 24.04+) | [Airhand_0.4.2_linux-arm64.deb](https://github.com/sqlpxc/airhand/releases/download/v0.4.2/Airhand_0.4.2_linux-arm64.deb) |\n| Android 7+ (phones, tablets, Android TV / Google TV) | [Airhand_0.4.2_android.apk](https://github.com/sqlpxc/airhand/releases/download/v0.4.2/Airhand_0.4.2_android.apk) |\n| iOS / iPadOS 17+ (unsigned) | [Airhand_0.4.2_ios-unsigned.ipa](https://github.com/sqlpxc/airhand/releases/download/v0.4.2/Airhand_0.4.2_ios-unsigned.ipa) |\n| Relay server, Linux x64 | [airhand-server_0.4.2_linux-x64.tar.gz](https://github.com/sqlpxc/airhand/releases/download/v0.4.2/airhand-server_0.4.2_linux-x64.tar.gz) |\n| Relay server, Linux arm64 | [airhand-server_0.4.2_linux-arm64.tar.gz](https://github.com/sqlpxc/airhand/releases/download/v0.4.2/airhand-server_0.4.2_linux-arm64.tar.gz) |\n| Relay server, Windows x64 | [airhand-server_0.4.2_windows-x64.zip](https://github.com/sqlpxc/airhand/releases/download/v0.4.2/airhand-server_0.4.2_windows-x64.zip) |\n\n- **macOS**: ad-hoc signed, not notarized, so macOS refuses to open it (\"damaged\" / \"can't be verified\"). After dragging Airhand into Applications, run this once in Terminal: `xattr -dr com.apple.quarantine /Applications/Airhand.app`\n- **Android TV / Google TV**: the same APK; sideload it (e.g. `adb install`) and it shows up in the TV's launcher. View only, operated entirely with the remote\n- **Linux**: `sudo apt install ./Airhand_0.4.2_linux-x64.deb` (pulls in the tray, audio and GStreamer dependencies)\n- **iOS**: the IPA has no real signature; re-sign it (Sideloadly, AltStore or your own certificate) before installing\n- **Relay server**: keeps its certificate and database in `data/` next to the program; see [Deployment](https://github.com/sqlpxc/airhand/blob/v0.4.2/docs/deploy.md#relay-server). The Linux builds need glibc 2.31+\n- Checksums: [SHA256SUMS.txt](https://github.com/sqlpxc/airhand/releases/download/v0.4.2/SHA256SUMS.txt)\n\n## Docker images\n\nlinux/amd64 and linux/arm64. Stable releases also update the `latest` tag.\n\n| | Image |\n|---|---|\n| Relay server | `ghcr.io/sqlpxc/airhand-server:0.4.2` |\n| Web console | `ghcr.io/sqlpxc/airhand-web:0.4.2` |\n\nThe repository's `docker-compose.yml` and `web/docker-compose.yml` use these images: upgrade with `docker compose pull && docker compose up -d` (back up the relay's `data/` first). See [Deployment → Images and upgrades](https://github.com/sqlpxc/airhand/blob/v0.4.2/docs/deploy.md#images-and-upgrades).\n\n\n\n## What's Changed\n* ci: check PR titles by @sqlpxc in https://github.com/sqlpxc/airhand/pull/107\n* fix(android): make the mouse wheel scroll on Huawei tablets instead of moving the remote pointer by @yhsun060421 in https://github.com/sqlpxc/airhand/pull/75\n* feat(client): scroll sideways when wheeling over the horizontal scrollbar by @sqlpxc in https://github.com/sqlpxc/airhand/pull/110\n* feat(client): keep the host running while the console is open on macOS and Linux by @sqlpxc in https://github.com/sqlpxc/airhand/pull/111\n* feat(client): change the relay server from the console by @sqlpxc in https://github.com/sqlpxc/airhand/pull/112\n* fix(macos,update): clear the stale permissions after updating itself by @sqlpxc in https://github\n\n…",
+          "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.4.2/Airhand_0.4.2_ios-unsigned.ipa",
+          "size": 7137739,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.1",
           "buildVersion": "1",
@@ -3933,6 +4014,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1163",
+          "date": "2026-12-07",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1163.ipa",
+          "size": 146200035,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1100",
           "date": "2026-12-06",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.\n\nUpstream source: https://provenance-emu.com/apps.json",
@@ -3983,6 +4073,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iFly",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1796632990",
+          "date": "2026-12-07",
+          "localizedDescription": "iFly 1.0.0 (build 1796632990) for iOS\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796632990/iFly-1.0.0-1796632990.ipa",
+          "size": 111328605,
+          "minOSVersion": "17.4"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1796278651",
