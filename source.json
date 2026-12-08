@@ -1044,6 +1044,15 @@
       "bundleIdentifier": "com.example.kazumi",
       "versions": [
         {
+          "version": "2.4.9",
+          "buildVersion": "20409",
+          "date": "2026-12-07",
+          "localizedDescription": "- 新增 android 平台计算着色器支持以加速超分辨率计算\r\n- 优化视频解析器\n\nUpstream release: https://github.com/Predidit/Kazumi/releases/tag/2.4.9",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.9/Kazumi_ios_2.4.9_no_sign.ipa",
+          "size": 30514267,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.4.8",
           "buildVersion": "20408",
           "date": "2026-12-06",
@@ -1865,6 +1874,15 @@
       "bundleIdentifier": "local.ipalab.app",
       "versions": [
         {
+          "version": "1.1.2",
+          "buildVersion": "12",
+          "date": "2026-12-08",
+          "localizedDescription": "# IPA Decrypt · macOS 1.2.3 / iOS 1.1.2\n\nThis release removes the remaining Chinese fragments from English dynamic UI and aligns both platform packages on the completed localization fix.\n\n## macOS 1.2.3 (build 15)\n\n- Replace concatenated Chinese prefixes and suffixes with complete localized templates across account management, queue status, license extraction and completion messages.\n- Translate multi-sentence dynamic status and error text one sentence at a time.\n- Use the current locale's `ListFormatter` for account, language and app lists.\n- Add explicit localized cancel actions to app-owned confirmation dialogs so every button follows the selected interface language.\n- Verify Chinese and English switching in account management, device extraction, local Mac model extraction and FairPlay credential management. Reopen the app to synchronize native menus and window dialogs.\n\n## iOS 1.1.2 (build 12)\n\n- Apply the same complete-template and locale-aware list handling to the iOS account, history, credential and extraction interfaces.\n- Restore the selected language after relaunch, including the iPhone and iPad account sheet and app-owned confirmation actions.\n- Verify Chinese and English switching on an iPhone 17 simulator. App-owned UI strings update immediately.\n\n## Validation\n\n- `bash scripts/test.sh`\n- 973 English translations with placeholder, cache-isolation and dynamic-status regressions\n- macOS Release build, ad-hoc signature and installation-bundle checks\n- iOS device Release and iPhone simulator builds\n- Manual Chinese and English switching on macOS and iOS\n- GitHub Source checks passed on commit `8514730`\n\n## 中文\n\n本版本清理英语界面中剩余的动态中文片段，并将 macOS 与 iOS 同步到完整的中英文双语实现。账户管理、任务队列、许可证提取、完成提示、多句状态及列表分隔均使用完整翻译模板。应用内确认框的按钮会跟随界面语言，重新打开应用后系统菜单和窗口同步为所选语言。\n\n## Downloads / 下载\n\n- `IPA-Decrypt-macOS-1.2.3-arm64.dmg` · Apple Silicon · macOS 15+. Ad-hoc signed and not notarized.\n- `IPA-Decrypt-iOS-1.1.2-unsigned.ipa` · iOS 16+. Sign with a method supported by your device before installation.\n- `IPA-Decrypt-source.zip` · Source preparation archive. Generated runtime resources must be prepared as described in the build guide.\n- `SHA256SUMS` · SHA-256 checksums for all release assets.\n\nThe iOS package remains unsigned. macOS uses an ad-hoc signature and requires the standard Gatekeeper confirmation documented in the installation guide.\n\n\nUpstream release: https://github.com/Re13orn/IPA-Decrypt/releases/tag/v1.2.4",
+          "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.4/IPA-Decrypt-iOS-1.1.2-unsigned.ipa",
+          "size": 100155088,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.1",
           "buildVersion": "11",
           "date": "2026-12-02",
@@ -2021,6 +2039,15 @@
       "bundleIdentifier": "com.epiboly.legado",
       "versions": [
         {
+          "version": "0.1.21",
+          "buildVersion": "36",
+          "date": "2026-12-08",
+          "localizedDescription": "小浣熊阅读 0.1.21（构建 36），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 从其他应用分享 TXT 文件时，小说会加入书架，书源 JSON 会打开导入预览。\n- HTTP 朗读规则支持直接使用 speakText 和数值型 speakSpeed，修复语速计算和文本转义问题。\n- 文字阅读的覆盖和仿真翻页动画延伸至整个阅读页面，保留正文排版与边距。\n- 换源和刷新时保留自定义封面，修复退出后仍可能保存图片的问题。相册和文件选图上限为 32 MiB。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。可用同页的 SHA256SUMS 校验文件。本版尚未进行真机安装验证。应用不提供书源或在线书库，在线阅读请自行导入书源。\n\n\nUpstream release: https://github.com/Aminark/legado-ios/releases/tag/v0.1.21",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.21/legado-ios-v0.1.21-build36-unsigned.ipa",
+          "size": 30456190,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.20",
           "buildVersion": "35",
           "date": "2026-12-04",
@@ -2139,6 +2166,15 @@
     {
       "bundleIdentifier": "opensource.pikapika",
       "versions": [
+        {
+          "version": "1.8.30",
+          "buildVersion": "53",
+          "date": "2026-12-07",
+          "localizedDescription": "<!--\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n\r\n-->\r\n\r\n如果进去是浏览器, 在当前页面找密码输入到地址栏回车\r\n\r\n更新内容: 增加了一些功能, 设置里找, 修复了patreon发电, 阅读器中的菜单变得丰富\r\n\r\n发电功能已经恢复,  订单有一小时到几天延迟 \r\n[用爱发电](https://github.com/niuhuan/crops/releases/tag/v.0.0.1) 限时活动, 填写推荐人, 双方多拿时长. \r\n\r\n若在软件里点了“网络加速”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\npk://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n点击版本号7次注册\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lier](https://6ib4vimleel7ljjuf3o6ovevmi0hsekc.lambda-url.us-west-2.on.aws/gen_login_url?scheme=pikapika)\r\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动打开APP，请到软件内闪电图标最下方寻找入口。有问题及时提出issue。 / （最大で1時間程度の遅延が\n\n…",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.30/pikapika-v1.8.30-ios_nosign-flutter_3.38.4.ipa",
+          "size": 19320721,
+          "minOSVersion": "13.0"
+        },
         {
           "version": "1.8.29",
           "buildVersion": "52",
@@ -2532,6 +2568,15 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "versions": [
         {
+          "version": "1.0.68",
+          "buildVersion": "93",
+          "date": "2026-12-08",
+          "localizedDescription": "### 新功能\n\n- 动态页标签布局重做：\n  - 手机上顶部只留「全部 / 投稿 / 番剧 / 专栏」一行和发动态按钮。\n  - UP 主头像栏是列表的第一行，随列表滚走；正在直播的排前面，有更新的带小点。\n  - 点 UP 主进入「某某的动态」页，页内头像栏可以直接换别的 UP 主。\n  - iPad 和展开的 Duo 默认用左侧栏。\n- 「N 人正在看」回来了：显示在视频页数据行末尾、全屏标题后面和竖屏视频返回键旁边，每 15 秒更新一次。竖屏视频标题下多一行播放量，点它和点标题一样打开简介。\n- 多 P 视频的选集右边加了「共 N P ›」：点开用两列列出全部分 P，停在正在播的那一 P，点哪个切哪个。\n- UP 主投稿列表：在这位 UP 的「播放全部」里看过时，「播放全部」旁边会出现「定位至上次观看」，滚到上次看的视频并短暂标亮。\n- 评论的长按菜单和 ⋮ 菜单里直接加了「在本机屏蔽此用户」，不用再进「举报评论」翻到底。\n\n### 改进\n\n- 动态详情的点赞列表照官方重做：头像、等级、签名，右边按关系显示「关注 / 回关 / 已关注 / 已互粉」。\n- 直播间全屏时，侧边的聊天等面板点旁边画面就能收起，✕ 也更好点了。\n\n### 修复\n\n- 默认画面尺寸设成 16:9、4:3 或拉伸时，竖屏视频不再被压成横条，按原比例显示。\n- 关掉「听视频」面板后声音会停下，视频从听到的位置接着播。\n- 竖屏刷视频时开着「后台继续播放」，离开 App 不再停播。\n- 后台继续播放回到 App 时，画面不再停在旧的一帧一秒多才跳。\n- 竖屏视频横过手机不再自动进全屏。\n- 从搜索结果打开视频后侧划返回，有时整个搜索被滑走、再点搜索框又跳回视频。\n- 动态页 UP 主头像栏只能加载第一页。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。\n\n\nUpstream release: https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.68",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.68/LiLite-1.0.68-unsigned.ipa",
+          "size": 37140992,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.67",
           "buildVersion": "92",
           "date": "2026-12-07",
@@ -2573,6 +2618,15 @@
     {
       "bundleIdentifier": "me.rrmm.douduo",
       "versions": [
+        {
+          "version": "2.2.0",
+          "buildVersion": "147",
+          "date": "2026-12-08",
+          "localizedDescription": "# 抖多 2.2.0 · 直播横屏 · 自动续火花 · 双指手势 · 音多上线\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新 App：音多 YinDuo · 音乐本无门户\n我们做了一个多平台音乐聚合播放器「音多」，歌词逐字落进鱼池，半折叠时上半屏封面歌词、下半屏鱼池。目前支持汽水 · 网易云 · QQ · 酷狗 · 波点，还会继续增加。已在 GitHub 开源：[81199000/YinDuo](https://github.com/81199000/YinDuo)。\n- [▶ 看演示视频：【無為的作品】音多 YinDuo 音乐本无门户](https://v.douyin.com/f5C47rVQCFo/)\n\n## 直播\n- 直播间右侧加横屏按钮，横屏看直播；退出直播自动回竖屏。\n- 弹幕可切「纯文字」，白字黑描边更清楚，长弹幕完整显示。\n- 横屏挂机一会儿，控件自动收起。\n\n## 私信与续火花\n- 新增「自动续火花」（设置里打开，默认关）：每天给选中的好友发一句续火花。\n- 只有对方真能看到才算成功，审核中或对方看不到的会写「对方还看不到」，不再假报成功。\n- 进私信页、会话刷新时不再卡主线程。\n\n## 刷视频更顺\n- 预加载后面 5 条视频，划过去秒开；长视频多缓一点，后半段不再等数据。\n- 弱网下自动调整缓冲；关注页首屏和起播更快，点「关注」页签可再刷新。\n- 登录态失效会自己恢复；设置里可一键导出诊断日志，反馈问题更方便。\n\n## 手势\n- **双指滑动**：双指左滑打开作者主页，双指上下滑进出沉浸，左右切分类；第一次进首页会弹一次说明。\n\n## 播放\n- 环境光的黑边样式可以在设置里选「延展」或「倒影」，切换当场生效。\n- 直板机竖屏看完整画面的视频，摆放位置偏上，不再压着底部操作区。\n- 默认模式去掉右侧栏的沉浸按钮，恢复「更多」菜单入口。\n\n## 互动\n- 点评论里的头像和昵称直接进作者主页。\n- 复制抖音主页链接回到抖多，自动打开这个人的主页，可以直接关注。\n- 私信：进过的会话清掉未读；分享后点「去看看」进会话会主动加载聊天记录。\n- 直播间进房后，顶部按钮避开灵动岛。\n- 离线推荐页的「重试」不再没反应。\n\n## 关于\n- 新增「关注我们」：点「去关注」在抖多里打开無為的抖音主页。\n- 新增「我们的其他 App」：音多、果多、果多 TV。\n- 关于页图标换成抖多自己的图标。\n\n## 感谢贡献者\n- 直播横屏、纯文字弹幕、自动续火花、视频预加载与弱网优化、续火花「对方可见才算成功」和私信卡顿优化，来自 [@linmuxuan](https://github.com/linmuxuan) 的提交（[#102](https://github.com/81199000/DouDuo/pull/102)、[#103](https://github.com/81199000/DouDuo/pull/103)），谢谢！\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n\nUpstream release: https://github.com/81199000/DouDuo/releases/tag/v2.2.0",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.2.0/DouDuo-2.2.0-unsigned.ipa",
+          "size": 22620807,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "2.1.1",
           "buildVersion": "146",
@@ -3078,6 +3132,15 @@
       "bundleIdentifier": "com.lollipopkit.toolbox",
       "versions": [
         {
+          "version": "1.0.2072",
+          "buildVersion": "2072",
+          "date": "2026-12-08",
+          "localizedDescription": "### Added\n\n- **Built-in file previews and high-performance editor:** preview images, SVGs, archives, structured files and large text files directly in the file browser; lifted the 1 MB editor size limit with chunked reading, Rust incremental syntax highlighting, and owner/ACL/xattr preservation on save.\n- **Desktop launch at login and start minimized to tray:** launch ServerBox automatically on system startup and optionally start minimized to the system tray on desktop platforms.\n- **Terminal palette studio, built-in palettes and import/export:** added curated built-in terminal palettes with distinct light-mode ANSI colors, schema-validated palette import/export, and a redesigned palette studio.\n- **Terminal color and light/dark scheme reporting:** answer terminal color and appearance queries from CLI and TUI programs so they adapt automatically.\n- **ServerChan Max and ServerChan3 notifications:** Monitor alert channels now support ServerChan Max and ServerChan3 sendkeys.\n\n### Changed\n\n- **Redesigned Status, Terminal, Remote Desktop, Share Poster and Workbench UIs:** refreshed status card styles and server detail telemetry, redesigned the terminal tab, remote desktop hub/viewer controls/tunnel strip, server status share poster page, and the server, file, snippet, credentials, uptimer and BMC workbenches.\n- **Terminal engine and transport hardening:** migrated the terminal emulator to `xterm_plus` and hardened transport, terminal session and polling paths.\n\n### Fixed\n\n- **Bidirectional SSH / Monitor HTTP automatic failover:** unified ordered transport failover across status polling, remote commands, interactive terminals, file browsing, background transfers and port forwarding (including jump-host `alterUrl` reuse and active-transport cooldown/recovery), while preventing security rejections and explicit prompt cancellations from silently failing over.\n- **Remote desktop reconnect and VNC password handling:** remote desktop viewers now render the new session cleanly after reconnecting, and a refused VNC password is no longer retried automatically.\n- **Windows tray, dark mode and SSH containers:** fixed Windows owner-drawn tray menu rendering, initial dark mode detection, and container commands on Windows SSH hosts.\n- **Terminal background and tmux queries:** fixed terminal background rendering and kept local color, scheme and mode queries scoped properly under tmux.\n- **Server CPU readings and loopback proxy bypass:** preserved non-delta CPU readings and bypassed the system proxy for loopback connections.\n- **Android signing and reproducible F-Droid builds:** enabled Android v1+v2 release signing and upgraded `age` to 0.13 in `fl_lib` and Monitor.\n\n中文更新日志：https://serverbox.lollipopkit.com/docs/zh/changelog/\n\n**Full Changelog**: https://github.com/lollipopkit/flutter_server_box/compare/v1.0.2028...v1.0.2072\n\n\nUpstream release: https://github.com/lollipopkit/flutter_server_box/releases/tag/v1.0.2072",
+          "downloadURL": "https://github.com/lollipopkit/flutter_server_box/releases/download/v1.0.2072/ServerBox_v1.0.2072_NoSign.ipa",
+          "size": 53730517,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.2028",
           "buildVersion": "2028",
           "date": "2026-12-04",
@@ -3171,6 +3234,15 @@
     {
       "bundleIdentifier": "app.airhand.ios",
       "versions": [
+        {
+          "version": "0.4.3",
+          "buildVersion": "1",
+          "date": "2026-12-08",
+          "localizedDescription": "## Downloads\n\n| Platform | File |\n|---|---|\n| Windows 10 / 11 (x64) | [Airhand_0.4.3_windows-x64-setup.exe](https://github.com/sqlpxc/airhand/releases/download/v0.4.3/Airhand_0.4.3_windows-x64-setup.exe) |\n| macOS 13+ (Apple silicon) | [Airhand_0.4.3_macos-arm64.dmg](https://github.com/sqlpxc/airhand/releases/download/v0.4.3/Airhand_0.4.3_macos-arm64.dmg) |\n| macOS 13+ (Intel) | [Airhand_0.4.3_macos-x64.dmg](https://github.com/sqlpxc/airhand/releases/download/v0.4.3/Airhand_0.4.3_macos-x64.dmg) |\n| Linux x64 (Debian 12+ / Ubuntu 24.04+) | [Airhand_0.4.3_linux-x64.deb](https://github.com/sqlpxc/airhand/releases/download/v0.4.3/Airhand_0.4.3_linux-x64.deb) |\n| Linux arm64 (Debian 12+ / Ubuntu 24.04+) | [Airhand_0.4.3_linux-arm64.deb](https://github.com/sqlpxc/airhand/releases/download/v0.4.3/Airhand_0.4.3_linux-arm64.deb) |\n| Android 7+ (phones, tablets, Android TV / Google TV) | [Airhand_0.4.3_android.apk](https://github.com/sqlpxc/airhand/releases/download/v0.4.3/Airhand_0.4.3_android.apk) |\n| iOS / iPadOS 17+ (unsigned) | [Airhand_0.4.3_ios-unsigned.ipa](https://github.com/sqlpxc/airhand/releases/download/v0.4.3/Airhand_0.4.3_ios-unsigned.ipa) |\n| Relay server, Linux x64 | [airhand-server_0.4.3_linux-x64.tar.gz](https://github.com/sqlpxc/airhand/releases/download/v0.4.3/airhand-server_0.4.3_linux-x64.tar.gz) |\n| Relay server, Linux arm64 | [airhand-server_0.4.3_linux-arm64.tar.gz](https://github.com/sqlpxc/airhand/releases/download/v0.4.3/airhand-server_0.4.3_linux-arm64.tar.gz) |\n| Relay server, Windows x64 | [airhand-server_0.4.3_windows-x64.zip](https://github.com/sqlpxc/airhand/releases/download/v0.4.3/airhand-server_0.4.3_windows-x64.zip) |\n\n- **macOS**: ad-hoc signed, not notarized, so macOS refuses to open it (\"damaged\" / \"can't be verified\"). After dragging Airhand into Applications, run this once in Terminal: `xattr -dr com.apple.quarantine /Applications/Airhand.app`\n- **Android TV / Google TV**: the same APK; sideload it (e.g. `adb install`) and it shows up in the TV's launcher. View only, operated entirely with the remote\n- **Linux**: `sudo apt install ./Airhand_0.4.3_linux-x64.deb` (pulls in the tray, audio and GStreamer dependencies)\n- **iOS**: the IPA has no real signature; re-sign it (Sideloadly, AltStore or your own certificate) before installing\n- **Relay server**: keeps its certificate and database in `data/` next to the program; see [Deployment](https://github.com/sqlpxc/airhand/blob/v0.4.3/docs/deploy.md#relay-server). The Linux builds need glibc 2.31+\n- Checksums: [SHA256SUMS.txt](https://github.com/sqlpxc/airhand/releases/download/v0.4.3/SHA256SUMS.txt)\n\n## Docker images\n\nlinux/amd64 and linux/arm64. Stable releases also update the `latest` tag.\n\n| | Image |\n|---|---|\n| Relay server | `ghcr.io/sqlpxc/airhand-server:0.4.3` |\n| Web console | `ghcr.io/sqlpxc/airhand-web:0.4.3` |\n\nThe repository's `docker-compose.yml` and `web/docker-compose.yml` use these images: upgrade with `docker compose pull && docker compose up -d` (back up the relay's `data/` first). See [Deployment → Images and upgrades](https://github.com/sqlpxc/airhand/blob/v0.4.3/docs/deploy.md#images-and-upgrades).\n\n\n\n## What's Changed\n* feat(clipboard): sync screenshots and copied images between desktops by @sqlpxc in https://github.com/sqlpxc/airhand/pull/174\n* fix(clipboard): keep Windows file reads within the offered paths by @sqlpxc in https://github.com/sqlpxc/airhand/pull/175\n* build(android): upgrade the release toolchain to Gradle 9.9.3 by @sqlpxc in https://github.com/sqlpxc/airhand/pull/176\n* chore: release 0.4.3 by @sqlpxc in https://github.com/sqlpxc/airhand/pull/177\n\n\n**Full Changelog**: https://github.com/sqlpxc/airhand/compare/v0.4.2...v0.4.3\n\nUpstream release: https://github.com/sqlpxc/airhand/releases/tag/v0.4.3",
+          "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.4.3/Airhand_0.4.3_ios-unsigned.ipa",
+          "size": 7140132,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.4.2",
           "buildVersion": "1",
@@ -3754,6 +3826,15 @@
       "bundleIdentifier": "io.s2arm.games",
       "versions": [
         {
+          "version": "0.7.3",
+          "buildVersion": "1",
+          "date": "2026-12-08",
+          "localizedDescription": "# S2Arm v0.7.4\n\n这一版只修一个安卓问题：0.7.3 里安卓的声音明显落后画面。只需更新安卓 App，已装的游戏不用重新出包。安卓仍是 Beta。\n*This release fixes a single Android issue: in 0.7.3, sound on Android lagged noticeably behind the picture. Just update the Android app — installed games don't need to be rebuilt. Android is still in Beta.*\n\n## 修复\n\n- **安卓：声音延迟回到 0.7.2 水平**：0.7.3 起声音输出改成先走系统省电通道，延迟从约 111 ms 变成约 248 ms；现在改回先走低延迟通道，手机不支持时才退回省电通道。感谢 zFitness（@zFitness）和其他反馈这个问题的玩家（#2739）。\n  *Android: audio latency is back to 0.7.2 levels. Since 0.7.3, audio output opened the system's power-saving path first, raising latency from about 111 ms to about 248 ms; it now opens the low-latency path first and only falls back to power saving when the phone doesn't support it. Thanks to zFitness (@zFitness) and the other players who reported this (#2739).*\n\n## Mac / Windows / iPhone\n- 这一版只更新安卓。Mac、Windows 的安装包和 S2Arm.ipa 与 v0.7.3 完全相同（逐字节同一份，sha256 见 SHA256SUMS.txt），已装的不用更新，启动器也不会提示更新。\n  *This release only updates Android. The Mac and Windows packages and S2Arm.ipa are byte-for-byte the same as v0.7.3 (sha256 in SHA256SUMS.txt); if you already have them there is nothing to update, and the launcher will not prompt you.*\n\n\nUpstream release: https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.7.4",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.7.4/S2Arm.ipa",
+          "size": 23601346,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.2",
           "buildVersion": "1",
           "date": "2026-12-06",
@@ -4014,6 +4095,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1228",
+          "date": "2026-12-08",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1228.ipa",
+          "size": 146554554,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1163",
           "date": "2026-12-07",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.\n\nUpstream source: https://provenance-emu.com/apps.json",
@@ -4073,6 +4163,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iFly",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1796678731",
+          "date": "2026-12-07",
+          "localizedDescription": "iFly 1.0.0 (build 1796678731) for iOS\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796678731/iFly-1.0.0-1796678731.ipa",
+          "size": 111335347,
+          "minOSVersion": "17.4"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1796632990",
