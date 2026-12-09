@@ -447,6 +447,15 @@
       "bundleIdentifier": "thewonderofyou.Feather",
       "versions": [
         {
+          "version": "2.10.0",
+          "buildVersion": "2.10.0",
+          "date": "2026-12-09",
+          "localizedDescription": "Thank you for all your feedback and contributions!\r\n\r\n> [!TIP]\r\n> For `idevice` configuration, you can use [Impactor](https://github.com/claration/Impactor?tab=readme-ov-file#pairing-file) for easily retrieving a pairing file for installing!\r\n\r\n## What's Changed\r\n* Added app update checker inside of library.\r\n* Added option to merge entitlements inside of signing options.\r\n* Added option to force disable Liquid Glass in signing options by @ssalggnikool  in #678\r\n* Added Korean localization by @seomin0610 in #674\r\n* Added an alert before initiating a download via URL scheme.\r\n* Added minimum iOS information within app details by @Am1nCmd in #721\r\n* Added MikeBuildsApps as a default source.\r\n* Fixed Mac Catalyst importing issues by @Nyasami in #763\r\n* Fixed crash when checking certificate revocation.\r\n* Removed unused settings bundle.\r\n\r\n## New Contributors\r\n* @seomin0610 made their first contribution in https://github.com/claration/Feather/pull/674\r\n\r\n**Full Changelog**: https://github.com/claration/Feather/compare/v2.9.0...v2.10.1\n\nUpstream release: https://github.com/claration/feather/releases/tag/v2.10.1",
+          "downloadURL": "https://github.com/claration/feather/releases/download/v2.10.1/Feather.ipa",
+          "size": 14207944,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "2.9.0",
           "buildVersion": "1",
           "date": "2026-07-05",
@@ -1874,6 +1883,15 @@
       "bundleIdentifier": "local.ipalab.app",
       "versions": [
         {
+          "version": "1.1.3",
+          "buildVersion": "13",
+          "date": "2026-12-09",
+          "localizedDescription": "# IPA Decrypt · macOS 1.2.4 / iOS 1.1.3\n\nThis release fixes the contradictory “license required” and “license already exists” state shown when retrying a free App Store download.\n\n## macOS 1.2.4 (build 16)\n\n- Treat Apple `5002 / license-exists` during license acquisition as a successful reusable entitlement instead of an error.\n- Continue from a historical license-required failure into download preparation without leaving an error alert on screen.\n- Preserve the existing behavior for genuinely missing licenses and `license-conflict` responses.\n- Add a focused regression for the three license states.\n\n## iOS 1.1.3 (build 13)\n\n- Apply the same `license-exists` handling to the iOS acquisition and retry flow.\n- Continue the original failed download after Apple confirms that the current account already owns the app.\n- Keep Chinese and English feedback aligned with the actual outcome.\n\n## Why\n\nThe original failed record correctly stored the earlier `license required` response. A later acquisition request, however, returned Apple `5002`, indicating that the license existed by then. The app previously surfaced those two states together. The revised flow accepts the newer, authoritative response and continues the retry.\n\n## Validation\n\n- `bash scripts/test.sh`\n- 975 English translations with localization coverage and dynamic template checks\n- macOS Release build and launch smoke test\n- iOS device Release and simulator builds\n- GitHub Source checks passed on commit `5145646`\n\n## 中文\n\n本版本修复免费 App 下载重试时同时出现“没有授权”和“已经拥有许可证”的矛盾状态。Apple 返回 `5002 / license-exists` 时，现在会视为许可证已可复用并继续原下载。真正缺少许可证以及许可证冲突仍按错误处理。\n\n## Downloads / 下载\n\n- `IPA-Decrypt-macOS-1.2.4-arm64.dmg` · Apple Silicon · macOS 15+. Ad-hoc signed and not notarized.\n- `IPA-Decrypt-iOS-1.1.3-unsigned.ipa` · iOS 16+. Sign with a method supported by your device before installation.\n- `IPA-Decrypt-source.zip` · Source preparation archive. Generated runtime resources must be prepared as described in the build guide.\n- `SHA256SUMS` · SHA-256 checksums for all release assets.\n\nThe iOS package remains unsigned. macOS uses an ad-hoc signature and requires the standard Gatekeeper confirmation documented in the installation guide.\n\n\nUpstream release: https://github.com/Re13orn/IPA-Decrypt/releases/tag/v1.2.5",
+          "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.5/IPA-Decrypt-iOS-1.1.3-unsigned.ipa",
+          "size": 100154929,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.2",
           "buildVersion": "12",
           "date": "2026-12-08",
@@ -2110,6 +2128,15 @@
     {
       "bundleIdentifier": "com.readaware.app",
       "versions": [
+        {
+          "version": "0.7.0",
+          "buildVersion": "0.7.0",
+          "date": "2026-12-08",
+          "localizedDescription": "ReadAware 0.7.0 「Recalire」 opens a new series: more kinds of books on the shelf, a book's full information in your hands, and moving over from Calibre, Kindle, KOReader and Kobo.\n\n> **Plugin settings have moved.** Plugins no longer add their own entries to the Settings sidebar. Open Settings → Plugins and select a plugin: its settings are on its own page, along with its permissions.\n\n## New\n\n- **More formats.** Word (.docx), OpenDocument (.odt), RTF and Markdown files open as books, with headings, lists, tables, images, links and footnotes. RTF in GBK, Big5 and Shift_JIS reads correctly. CB7 and CBT comics open like CBR.\n- **Book information.** Every book carries its full metadata — publisher, series, identifiers, description and more — plus your own tags and star rating. Edit it in book details, or select several books and edit them together. Tags can be renamed, merged or removed.\n- **Covers by source.** Choose a book's cover from the file, a metadata provider or your own image, and go back to the automatic one at any time.\n- **Author sort name.** Ordering the shelf by author follows each author's sort name, read from the file and editable in book details.\n- **Open Library.** A built-in plugin that looks up a book's publisher, publication date, subjects, description, page count, rating and cover.\n- **Calibre Import.** A built-in plugin that brings a Calibre library over, with titles, authors, series, tags, ratings, publishers, identifiers, descriptions and covers. The Calibre folder is only read, never changed. (Desktop.)\n- **Import highlights and notes** from Kindle, KOReader and Kobo. Each one is placed in the book only where its passage can be found for certain, and keeps the time it was made.\n- **Look up, share and send to apps.** The selection menu offers what your system provides: Look Up in the system dictionary on macOS and iOS, Share, and on Android the installed dictionary and translator apps (#55).\n- **Faster dictionary.** A lookup streams in, the short meaning of the word in its passage first, then the senses, context and origin. Dictionary can use its own model, picked on its plugin page.\n- **The agent and your books.** Ask the agent to turn spoiler protection on or off for a book, or to read and edit a book's information, tags and rating.\n\n## Improved\n\n- **Plugins.** Each plugin opens its own page with its version, author, permissions, schedules and settings. One Install plugin entry asks for a zip or a folder. Plugins that offer model choices let you pick a model per plugin.\n- **Plugins in your language.** Built-in plugins are named and described in all eight app languages.\n- **Reading.** Page turns and layout are faster: the reader measures less on every turn and lays out paginated chapters from their own column breaks.\n- **Phones.** When the header runs out of room, the remaining destinations move into the More menu instead of scrolling out of sight.\n- **Opening books on macOS.** The import dialog opens without delay.\n- **Chinese.** The agent is called 伴读 (伴讀) throughout, and Chinese copy uses full-width punctuation.\n- **Update notice.** It no longer asks for a web search key after every update.\n\n## Fixed\n\n- PDF pages on older Android WebViews no longer show their text layer painted over the page (#59).\n- Google AI Studio (Gemini) keys work again for connection tests and chat.\n- A wide table in a zoomed book scrolls instead of misplacing its contents.\n- Lists in dialogs and the highlights & notes page scroll all the way to their edge.\n- Features that a platform cannot offer say so plainly instead of \"not ready yet\".\n- Asking the agent to tell you despite spoiler protection is a one-off, not a setting change.\n\n**Full Changelog**: https://github.com/ahpxex/read-aware/compare/v0.6.12...v0.7.0\n\n\nUpstream release: https://github.com/ahpxex/read-aware/releases/tag/v0.7.0",
+          "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.7.0/ReadAware-ios-arm64.ipa",
+          "size": 16767671,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.6.12",
           "buildVersion": "0.6.12",
@@ -2568,6 +2595,15 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "versions": [
         {
+          "version": "1.0.69",
+          "buildVersion": "94",
+          "date": "2026-12-09",
+          "localizedDescription": "### 新功能\n\n- 画中画小窗显示字幕：选了人工 / AI 字幕（含双语和导入的字幕）后，mpv 和系统播放器两个内核的小窗里都会跟着显示，切字幕、拖动、倍速都同步。\n- 杜比全景声：mpv 内核自己解 E-AC-3 / AC-3 音轨，不再悄悄换成系统播放器。连着蓝牙耳机时按 5.1 多声道输出，AirPods 等耳机可以打开空间音频（还没在 AirPods 上实测，欢迎反馈）；用扬声器时照旧混成立体声，并做了归一化，不再爆音。系统播放器只给多声道音轨开空间音频，普通立体声不再被空间化。\n- 竖屏刷视频：\n  - 新增「竖屏播完自动翻页」开关。\n  - 新增「单双击」设置：默认单击暂停、双击点赞；也可以改成双击暂停、单击进入沉浸（清屏）。在竖屏右上角 ⋯ 菜单和播放设置里都能改。\n  - 评论区会记住看到的楼层，关掉再打开还在原处。\n- 竖屏视频点标题打开的面板照官方客户端重做：\n  - 「简介 / 评论」两个标签，可点也可横滑。\n  - 简介里有标题、播放 / 弹幕 / 日期 / BV 号和合集入口，下面是两列相关视频，点一个就在竖屏里接着播。\n  - 面板默认占屏幕约三分之二，右上角按钮展开或收起，下滑关闭。\n  - iPad 和折叠屏内屏上放在右侧栏。\n\n### 改进\n\n- 动态页：\n  - 手机头像栏里的直播收进一格，点一下展开或收起。\n  - 有更新的 UP 主排在前面。\n  - 点 UP 主在原地筛选，不再推出新页面。\n- 首页顶栏：搜索放进底栏后，频道上移到头像旁那一行；消息放进底栏后不再显示铃铛。\n- 视频页：从评论打开的楼中楼往上滑时，暂停的播放器会跟着折起来。\n- 评论里楼中楼预览的名字和「共 N 条回复」不再用主题色：名字灰色，年度大会员粉色，和楼主名字一致。\n- 弹幕设置等滑块拖动时跟手不掉帧。\n- 听视频时 App 不再每 8 秒整体重算一次，旧的收听进度会自动迁移。\n\n### 修复\n\n- 画中画：\n  - 竖屏视频进小窗不再灰屏。\n  - mpv 内核横屏视频进小窗时画面不再卡一下。\n  - mpv 内核从小窗回到 App 时不再卡死、被系统关掉。\n  - mpv 内核在小窗里播完、自动连播下一个时，小窗接着放新视频；不再变黑、显示成直播，回到 App 后小窗也不再一直浮着。\n- mpv 内核播 4K 等高负载视频、开高倍速时，从画中画或后台回到 App 不再只有声音、画面一直黑着。\n- 后台连播下一个视频时不再报 audio output initialization failed、没有声音。定时关闭恰好在换视频时到点，也会停下来。\n- iPad、折叠屏内屏上，应用内小窗点还原后不再自己缩回去。\n- 「外观」选浅色时，竖屏、视频页播放器、直播间等黑底页面的状态栏改为白字，不再看不清。\n- 顶栏渐变模糊停在顶部时，不再糊住第一排卡片的上沿。\n- iPad 切回首页时，首页标签不再先跑到顶栏旁边、又掉到下一行。\n- 展开的 Duo 横过来时，视频页下方不再留出一大块空白。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。\n\n\nUpstream release: https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.69",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.69/LiLite-1.0.69-unsigned.ipa",
+          "size": 37302136,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.68",
           "buildVersion": "93",
           "date": "2026-12-08",
@@ -2851,6 +2887,15 @@
       "bundleIdentifier": "app.getopencode.mobile",
       "versions": [
         {
+          "version": "1.0.191",
+          "buildVersion": "191",
+          "date": "2026-12-08",
+          "localizedDescription": "## What's Changed\n* [Taskfeed] #139 [Feature]: Do not replay the last reply when leaving conversation mode by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/141\n* fix: scope MCP elicitation replies to their project location by @Yitter96 in https://github.com/alvarolorentedev/opencode-mobile/pull/145\n* feat(android): add a local x86_64 emulator build by @donbowman in https://github.com/alvarolorentedev/opencode-mobile/pull/130\n* [Taskfeed] #137 [Bug]: Android: imported per-connection CA (feature from #92) is accepted by the native TLS probe but not applied to HTTP requests — \"could not reach the server\" by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/142\n* [Taskfeed] #140 [Feature]: Show tool activity inside the conversation overlay by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/143\n\n## New Contributors\n* @Yitter96 made their first contribution in https://github.com/alvarolorentedev/opencode-mobile/pull/145\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.190...v1.0.191\n\nUpstream release: https://github.com/alvarolorentedev/opencode-mobile/releases/tag/v1.0.191",
+          "downloadURL": "https://github.com/alvarolorentedev/opencode-mobile/releases/download/v1.0.191/opencode-mobile.ipa",
+          "size": 58822766,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.0.190",
           "buildVersion": "190",
           "date": "2026-12-05",
@@ -3102,6 +3147,15 @@
     {
       "bundleIdentifier": "com.fluxdown.app",
       "versions": [
+        {
+          "version": "0.6.11",
+          "buildVersion": "20261209.072153",
+          "date": "2026-12-09",
+          "localizedDescription": "<!-- fluxdown:release:begin components=app,extension,server,cli,mobile,ios expected=app,extension,server,cli,mobile,ios docker=ok -->\n<details>\n<summary>📦 下载与安装说明（服务器 / CLI / Android / iOS）· 文件校验见 SHA256SUMS.txt</summary>\n\n## 📦 Headless 服务器：直接下载运行（免 Docker）\n\n| 平台 | 资产 |\n|---|---|\n| Windows x64 / ARM64 | `FluxDown-Server-0.6.11-windows-{x64,arm64}.zip` |\n| macOS Intel / Apple Silicon | `FluxDown-Server-0.6.11-macos-{x64,arm64}.tar.gz` |\n| Linux x64 / ARM64（musl 静态链接，任意发行版可用） | `FluxDown-Server-0.6.11-linux-{x64,arm64}.tar.gz` |\n| OpenWrt 软路由 24.10 及更早（opkg，x86_64 / aarch64 各子架构） | `fluxdown-server_0.6.11_<arch>.ipk` + `luci-app-fluxdown_0.6.11_all.ipk` |\n| OpenWrt 软路由 25.12 起（apk，x86_64 / aarch64 各子架构） | `fluxdown-server_0.6.11_<arch>.apk` + `luci-app-fluxdown_0.6.11_all.apk` |\n| QNAP NAS（QTS x86_64 / ARM64） | `FluxDown-Server-0.6.11-qnap-{x64,arm64}.qpkg` |\n| 群晖 NAS（DSM 7 / DSM 6，x86_64 / ARM64） | `FluxDown-Server-0.6.11-synology-{dsm7,dsm6}-{x64,arm64}.spk` |\n| 飞牛 fnOS NAS（x86 / ARM） | `FluxDown-Server-0.6.11-fnos-{x64,arm64}.fpk` |\n\n解压后运行 `fluxdown-agent --server`（Windows 为 `fluxdown-agent.exe --server`），浏览器访问 `http://127.0.0.1:17800`。\n**包内两个可执行文件必须放在同一目录**：`fluxdown-agent`（含 Web 控制台，已编译进二进制）与 `fluxdownd`（下载 daemon，由 agent 自动拉起、退出时一并关停），无需附带任何静态资源目录。\n首次启动请在浏览器里完成「初始化 FluxDown Server」向导。向导需要数据目录 `agent/setup-bootstrap` 里的一次性口令（Docker 为 `/data/agent/setup-bootstrap`）；无人值守部署可用 `FLUXDOWN_TOKEN` 预置并跳过向导。\n\n**OpenWrt**：24.10 及更早用 `opkg install fluxdown-server_*.ipk luci-app-fluxdown_*.ipk`；25.12 起用 `apk add --allow-untrusted fluxdown-server_*.apk luci-app-fluxdown_*.apk`（包未用 OpenWrt 官方密钥签名）。`<arch>` 取路由器 `/etc/apk/arch`（或 `opkg print-architecture`）中的架构名。LuCI「服务 → FluxDown」页管理，Web 界面在 `http://路由器IP:17800`。agent 二进制含完整 Web UI，另附 fluxdownd，需 overlay 空间充足的软路由设备。\n**QNAP**：App Center → 手动安装 `.qpkg`（需在设置中允许安装未经验证的应用），装完点应用图标直达 Web 界面。\n**群晖**：套件中心 → 手动安装 `.spk`（需在「设置 → 信任来源」允许任何发行者）。DSM 7.x 装 `dsm7` 包（以套件专属用户运行），DSM 6.x 装 `dsm6` 包；Intel/AMD 机型选 x64，ARM 机型（rtd1296/rtd1619b 等）选 arm64。装完在套件中心点「打开」直达 Web 界面（端口 17800）。\n**飞牛 fnOS**：应用中心 → 手动安装 `.fpk`；x86 机型选 x64，ARM 机型选 arm64。以专用应用用户 `fluxdown` 运行，默认保存到安装时创建的 `fluxdown` 共享文件夹，其他目录在应用设置「授权目录」中添加。装完点桌面图标直达 Web 界面（端口 17800）。\n\n## 🐳 Headless 服务器：Docker（linux/amd64 · linux/arm64）\n\n```bash\ndocker pull ghcr.io/zerx-lab/fluxdown-server:0.6.11\ndocker run -d -p 17800:17800 -v fluxdown-data:/data \\\n  ghcr.io/zerx-lab/fluxdown-server:0.6.11\n```\n\nCompose 部署见仓库 `docker/docker-compose.yml`。首次打开 Web 界面时按向导设置访问密钥（须先读取数据卷里的 `agent/setup-bootstrap`），或用 `-e FLUXDOWN_TOKEN=...` 预置。\n\n## 📦 命令行 CLI\n\n| 平台 | 资产 |\n|---|---|\n| Windows x64 / ARM64 | `FluxDown-CLI-0.6.11-windows-{x64,arm64}.zip` |\n| macOS Intel / Apple Silicon | `FluxDown-CLI-0.6.11-macos-{x64,arm64}.tar.gz` |\n| Linux x64 / ARM64（musl 静态链接，任意发行版可用） | `FluxDown-CLI-0.6.11-linux-{x64,arm64}.tar.gz` |\n\n解压后得到 `fluxdown`（Windows 为 `fluxdown.exe`），放入 PATH 即可使用；也可从源码安装：\n`cargo install --git https://github.com/zerx-lab/FluxDown fluxdown_cli`。\n\n```bash\nfluxdown ping                         # 探活（需 FluxDown App / server 运行中）\nfluxdown add https://example.com/f.zip\nfluxdown ls\n```\n\n服务地址经 `--url` 或 `FLUXDOWN_URL`（默认 `http://127.0.0.1:17800`），管理 token 经 `--token` 或 `FLUXDOWN_TOKEN`。\n\n## 📱 Android\n\n| 设备 | 资产 |\n|---|---|\n| 不确定架构（通用包） | `FluxDown-0.6.11-android-universal.apk` |\n| 64 位 ARM（绝大多数手机） | `FluxDown-0.6.11-android-arm64-v8a.apk` |\n| 32 位 ARM | `FluxDown-0.6.11-android-armeabi-v7a.apk` |\n| x86_64（模拟器 / Chromebook） | `FluxDown-0.6.11-android-x86_64.apk` |\n\n⚠️ **从旧版（Flutter 版）升级**：新版 Android 客户端换用了新的签名证书，不能直接覆盖安装旧版（系统可能提示「应用未安装」「软件包无效」「无法降级」或签名冲突）。\n请先在旧版中记下需要保留的下载任务与设置，卸载旧版后再安装新版；卸载会清除旧版的本地数据，已下载到公共目录的文件不受影响。\n\n## 📱 iOS（侧载，未签名）\n\n| 版本 | 资产 |\n|---|---|\n| 完整版：含 BitTorrent / eD2K，远端主机的插件 / 组件管理可用 | `FluxDown-0.6.11-ios-sideload-unsigned.ipa` |\n\nIPA 未签名，需用 AltStore / SideStore / Sideloadly 等工具以自己的 Apple ID 签名后安装；免费 Apple ID 的签名 7 天后过期，需重新签名（AltStore / SideStore 可自动续签）。\n不想自签可加入 T\n\n…",
+          "downloadURL": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.11/FluxDown-0.6.11-ios-sideload-unsigned.ipa",
+          "size": 35770848,
+          "minOSVersion": "26.1"
+        },
         {
           "version": "0.6.10",
           "buildVersion": "20261203.124344",
@@ -3482,6 +3536,15 @@
     {
       "bundleIdentifier": "sb.moe.tamio",
       "versions": [
+        {
+          "version": "0.8.0",
+          "buildVersion": "0.8.0",
+          "date": "2026-12-08",
+          "localizedDescription": "### Changed\n- **Updated `Packages/AssistantKit` to v0.2.0 and brought its composer, attachment, template, export, and MCP upgrades to macOS and iOS.** Replaces the macOS SwiftUI composer field with a native AppKit `NSTextView` editor supporting CJK IME-safe Return handling, configurable `Return` vs `⌘ + Return` send shortcuts, `⌘/⇧/⌥/⌃ + Return` newline insertion, clipboard image/file paste, and auto-attaching large pasted text; adds ImageIO attachment normalization and EXIF/GPS scrubbing, PDF import (text extraction or rendered page images), iOS `PhotosPicker`, per-conversation `draftAttachments` preserved across switches, model vision/tool/reasoning capability detection with a non-vision image warning guard, 15-minute streaming timeouts with optional per-provider `temperature` and `maxOutputTokens`, Prompt Caching and custom system prompt preferences, built-in Chat Templates (`Code Reviewer`, `Technical Writer`, `Translator`), a zero-dependency HTTP/SSE MCP client card in macOS preferences, **Copy as Image** and macOS **Save Image…** conversation/reply snapshot export, macOS workspace shortcuts (`⌘N`, `⌘K`, `⌘.`, `⌘⇧C`), and updated 5-language localizations while preserving Tamio's bounded multi-line command scroll containers (`AssistantBoundedScrollView`).\n\n### Fixed\n- **Fixed composer draft text lingering after sending and premature partial submits during CJK IME composition.** Observed draft buffers in `AssistantManager`, flushed drafts on send and conversation switches across macOS and iOS (including the iOS tab-bar accessory composer), and explicitly cleared `NSTextView` content and active IME marked text before sending.\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.8.0.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.8.0-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n\n\nUpstream release: https://github.com/zxfccmm4/tamio/releases/tag/v0.8.0",
+          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.8.0/TamioMobile-v0.8.0.ipa",
+          "size": 36311416,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.7.2",
           "buildVersion": "0.7.2",
@@ -4095,6 +4158,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1239",
+          "date": "2026-12-09",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1239.ipa",
+          "size": 146563963,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1228",
           "date": "2026-12-08",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.\n\nUpstream source: https://provenance-emu.com/apps.json",
@@ -4163,6 +4235,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iFly",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1796752269",
+          "date": "2026-12-08",
+          "localizedDescription": "iFly 1.0.0 (build 1796752269) for iOS\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796752269/iFly-1.0.0-1796752269.ipa",
+          "size": 111349465,
+          "minOSVersion": "17.4"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1796678731",
