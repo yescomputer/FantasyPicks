@@ -994,6 +994,15 @@
       "bundleIdentifier": "com.aimessoft.nipaplay",
       "versions": [
         {
+          "version": "1.11.13",
+          "buildVersion": "1.11.13",
+          "date": "2026-12-10",
+          "localizedDescription": "## 新功能与体验改进\n\n- **外挂字幕与内嵌字幕可同时显示** ([#1147](https://github.com/AimesSoft/NipaPlay-Reload/pull/1147))\n  现在可以同时显示内嵌字幕轨和外挂 SRT 字幕。选中或取消某一条字幕只影响这一条。两个主题中的“关闭字幕”以及遥控器的关闭命令会关闭全部字幕，并记住这个选择。同时修正了 Media Kit 内核下内嵌轨的字幕可见性，以及切换或移除外挂 ASS/SSA 后旧字幕仍显示的问题。\n\n- **弹弹play 协议来源支持加载外挂字幕** ([#998](https://github.com/AimesSoft/NipaPlay-Reload/pull/998))\n  通过 `dandanplay://` 协议播放时，现在和 HTTP 流一样会发现并加载远程外挂字幕。弹弹play 服务端只会列出与视频同目录、同名或文件名包含视频文件名的字幕，完全异名的字幕不会被列出，可以手动选择本地外挂字幕。关联：[#527](https://github.com/AimesSoft/NipaPlay-Reload/issues/527)\n\n- **改善自定义 Bangumi 镜像下的封面加载** ([#1095](https://github.com/AimesSoft/NipaPlay-Reload/pull/1095))\n  使用自定义 Bangumi 镜像时，首页推荐的高清封面加载慢甚至卡住。现在同一镜像和条目的封面请求会合并，成功的结果会复用。404、410 缓存十分钟，429、5xx 和超时等临时错误会在之后重试，镜像恢复后封面可以升级为高清图。关联：[#1123](https://github.com/AimesSoft/NipaPlay-Reload/issues/1123)\n\n- **修复快捷键被吞并调整媒体信息页** ([#1166](https://github.com/AimesSoft/NipaPlay-Reload/pull/1166))\n  修复了在播放器以外的页面快捷键输入被吞掉的问题，以及 macOS 启用液态玻璃时媒体信息页按钮组的样式错误。媒体信息页的背景遮罩更明亮，安卓版的液态玻璃导航栏也已升级。\n\n- **Erika 播放内核升级到 0.3.9** ([#1210](https://github.com/AimesSoft/NipaPlay-Reload/pull/1210))\n  此版本带来的改进：\n  - 在拒绝大范围 Range 请求的服务端（如弹弹play 远程媒体库）上，可正常跳转并续播超过 2 GiB 的位置。\n  - HTTP 播放的音频提前量与本地文件一致。\n  - 退出时会中断尚未完成的 HTTP 打开请求。\n  - 修复 GPU 设备被移除后的 D3D11 恢复问题。\n  - 修复 TrueHD 等短帧音频的欠载问题。\n  - 修复宽幅 ASS 字幕帧导致的 wgpu 崩溃。\n\n  由于 Apple 平台改用 Xcode 27 构建，最低系统版本随之调整：macOS 从 11.0 升至 12.0，tvOS 从 13.0 升至 15.0。仍停留在 macOS 11 的设备请继续使用旧版本。关联：[#1170](https://github.com/AimesSoft/NipaPlay-Reload/issues/1170)\n\n## Bug 修复\n\n- **修复 SMB 无法播放** ([#1190](https://github.com/AimesSoft/NipaPlay-Reload/pull/1190))\n  修复了 1.11.12 起 Windows 和 macOS 上通过 SMB 播放全部失败的问题，与所用播放内核无关。关联：[#1169](https://github.com/AimesSoft/NipaPlay-Reload/issues/1169)（该问题由 [#1131](https://github.com/AimesSoft/NipaPlay-Reload/issues/1131) 引入）\n\n- **Android 支持“打开方式”传入的链接和视频** ([#1183](https://github.com/AimesSoft/NipaPlay-Reload/pull/1183))\n  从其他应用选择“用 NipaPlay 打开”时，http、https、rtsp 链接和 content:// 视频现在都能正常播放，冷启动和应用已在运行时均已验证。\n\n- **Emby / Jellyfin 刷新或短暂断网后不再清空媒体库** ([#1193](https://github.com/AimesSoft/NipaPlay-Reload/pull/1193))\n  刷新失败、断网恢复或同一服务器重连时，已加载的列表会保留，并给出错误提示，加载成功后再整体替换。只有部分媒体库失败时，其余媒体库仍会正常显示。关联：[#1184](https://github.com/AimesSoft/NipaPlay-Reload/issues/1184)\n\n- **单个媒体库计数失败不再导致列表为空** ([#1196](https://github.com/AimesSoft/NipaPlay-Reload/pull/1196))\n  Emby / Jellyfin 加载媒体库列表时，某个库的条目数请求失败，会让所有库都显示不出来。现在失败的库数量记为 0，其他库照常显示。计数请求也改为只取一条记录，避免部分服务器返回整个库的内容导致缓慢或超时。关联：[#1091](https://github.com/AimesSoft/NipaPlay-Reload/issues/1091)\n\n- **Jellyfin / Emby 电影在跳过弹幕匹配时可正常播放** ([#1000](https://github.com/AimesSoft/NipaPlay-Reload/pull/1000))\n  修复了在电影详情页跳过弹幕匹配，或匹配无结果时点击播放出错的问题。关联：[#614](https://github.com/AimesSoft/NipaPlay-Reload/issues/614)、[#992](https://github.com/AimesSoft/NipaPlay-Reload/issues/992)\n\n- **修复 Android 播放时闪退** ([#1199](https://github.com/AimesSoft/NipaPlay-Reload/pull/1199))\n  Next2 弹幕引擎在无法写入调试日志时会导致进程崩溃，常见于未设置可写临时目录的 Android 系统。现在日志打不开时改写 stderr，任何情况下都不会崩溃。该修复尚未在 Android 真机上验证，相关问题保持开启，等待复测。关联：[#831](https://github.com/AimesSoft/NipaPlay-Reload/issues/831)、[#841](https://github.com/AimesSoft/NipaPlay-Reload/issues/841)\n\n- **修复退出播放后再打开时的旧播放器干扰** ([#1165](https://github.com/AimesSoft/NipaPlay-Reload/pull/1165))\n  退出播放时会退役当前的 Erika 播放器，下一次打开使用全新的播放器。这样迟到的旧进度不会覆盖新视频，从慢速网络打开中退出后也能正常播放下一部。倍速、音量、弹幕偏移和字幕样式在退出重开后会保留。退出后内存偏高的反馈尚未确认存在原生内存泄漏。关联：[#1147](https://github.com/AimesSoft/NipaPlay-Reload/pull/1147)\n\n- **修复 Apple TV 上新增和编辑共享客户端无法输入** ([#1167](https://github.com/AimesSoft/NipaPlay-Reload/pull/1167))\n  修复了打开“新增共享客户端”表单时因控制器被提前释放而报错的问题。系统键盘和手机扫码输入均可正常回填名称与地址。\n\n- **修复 iOS 从其他应用打开的视频占用空间且无法清理** ([#1206](https://github.com/AimesSoft/NipaPlay-Reload/pull/1206))\n  通过“用 NipaPlay 打开”导入的视频现在保存在 `Documents/Opened Files`，可在“文件”App 的 NipaPlay 目录下查看并删除，且仍不参与备份。旧版本已导入的文件会在启动时自动迁移，历史记录、续播位置和弹幕匹配不受影响。尚未在真机上验证。关联：[#1168](https://github.com/AimesSoft/NipaPlay-Reload/issues/1168)\n\n- **记住自定义弹幕服务器、Windows 关闭时间轴预览、AppImage 不再打包 libva** ([#1200](https://github.com/Aim\n\n…",
+          "downloadURL": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.13/NipaPlay_1.11.13_iOS_arm64.ipa",
+          "size": 86748921,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.11.12",
           "buildVersion": "1.11.12",
           "date": "2026-11-20",
@@ -1415,6 +1424,15 @@
       "bundleIdentifier": "org.ppsspp.ppsspp",
       "versions": [
         {
+          "version": "20000.0.0",
+          "buildVersion": "20000.0.0",
+          "date": "2026-12-09",
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/release-2.0/) for what's new, and the [downloads page](https://www.ppsspp.org/download/) for all platforms.\r\n\r\nNOTE: It's recommended to use the official downloads on https://www.ppsspp.org/download/ instead of these.\r\n\r\nNOTE: If you still want to run the Mac DMG from here:\r\n\r\n```\r\nxattr -dr com.apple.quarantine PPSSPPSDL.app.\r\n```\r\n\r\nThis will be fixed for future releases.\n\nUpstream release: https://github.com/hrydgard/ppsspp/releases/tag/v2.0",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0/PPSSPP-iOS-v2.0.ipa",
+          "size": 20422762,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.20.4",
           "buildVersion": "1.20.4",
           "date": "2026-05-16",
@@ -1524,6 +1542,15 @@
     {
       "bundleIdentifier": "com.stik.stikdebug",
       "versions": [
+        {
+          "version": "3.3.0",
+          "buildVersion": "1",
+          "date": "2026-12-10",
+          "localizedDescription": "- Migrate off LocalDevVPN\r\n- Location simulation and route screen overhaul.\r\n- LiVe AcTiViTiEs! Try a new route simulation then leave the app! (Doesn't work in LC) This was really fun to make lol.\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.2.2...3.3.0\n\nUpstream release: https://github.com/StikDebug/StikDebug/releases/tag/3.3.0",
+          "downloadURL": "https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+          "size": 17353262,
+          "minOSVersion": "17.4"
+        },
         {
           "version": "3.2.2",
           "buildVersion": "1",
@@ -1761,11 +1788,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "111",
-          "date": "2026-12-07",
-          "localizedDescription": "* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit of a Bun release\n* Port the driver and the CLI to Linux and Windows\n*\n\n…",
+          "buildVersion": "112",
+          "date": "2026-12-09",
+          "localizedDescription": "* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack options for ZIP archives\n* Replace the hand-written ZIP code of the CLI with fflate\n* Simplify screen streaming and recording\n* Share one atomic file write\n* Fix mDNS browsing and name conflict handling\n* Simplify the JavaScriptCore adapter\n* Add swipt driver to serve a device from the computer\n* Build the Linux and Windows driver with the WebKit\n\n…",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 65661138,
+          "size": 65667311,
           "minOSVersion": "16.4"
         }
       ],
@@ -2595,6 +2622,15 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "versions": [
         {
+          "version": "1.0.70",
+          "buildVersion": "95",
+          "date": "2026-12-09",
+          "localizedDescription": "### 新功能\n\n- 主题商店（GitHub 版）：\n  - 在「我的 › 主题装扮」里浏览、搜索主题，下载就能用。\n  - 可以用 B 站账号署名发布自己做的主题（显示头像、昵称和等级），校验通过就自动上架，也可以举报。\n  - 主题存放在公开仓库 [LiLite-Themes](https://github.com/liuliuya2333/LiLite-Themes)，那里有制作文档，还有让 AI 帮你做主题的技能。\n- 「我的」页的入口改名「主题装扮」。主题页改成带预览的卡片网格，导入前的确认页也重做了。\n- 主题能改的东西更多了：\n  - 排布：底栏只显示图标、「我的」页头图从屏幕顶端铺满、磨砂卡片、圆体或衬线字。\n  - 视频详情里简介和评论区的底色，列表页的壁纸。\n  - 点赞特效：视频页和竖屏右栏点赞、双击画面点赞、长按三连成功、动态和评论点赞，都能换成主题自己的动画；已赞图标也能换。\n  - 下拉刷新动画：可以分四段（下拉中、拉够可以松手、刷新中、刷新完成），也可以像官方装扮那样用一段动画从下拉一直播到收起。\n  - 动画帧率不再固定每秒 8 帧，每段动画都能自己定帧率或每帧时长；帧数和尺寸也放宽了，官方装扮的 20 帧原图可以原样放进来。\n  - 首页右上角竖屏和扫一扫按钮的图标。\n  - 可以导入只有配色的 theme.json，也能从剪贴板导入。\n- 竖屏刷视频：从右往左滑，进入这个 UP 主的投稿连刷，上下翻看前后的投稿；向右滑或点返回，回到原来的视频。照官方客户端做的。\n- 首页顶栏右上角的按钮可以选：自动、消息中心、竖屏刷视频、扫一扫、搜索或不显示，带实时预览（设置 › 导航布局 › 首页顶栏）。「收起首页搜索框」也能关掉，让搜索框一直显示。\n- GitHub 版能打开 bilibili:// 链接，比如网页里的「打开 App」、别的 App 分享过来的链接。同时装了官方客户端时，由系统决定用哪个打开。\n\n### 改进\n\n- 推荐过滤：「发布时间」现在也筛已关注 UP 主的视频。豁免已关注 UP 主时，只免掉时长、播放量、点赞率和关键词这几项。\n- 首页点「不感兴趣」后，提示改成顶部的提示条，带「撤销」，卡片列表不再被挤下去。\n- 竖屏半屏评论的发评论改成和视频页一样的右下角圆钮：往下读时收起，往上滑时回来。\n- 主题给的卡片颜色和页面底色几乎一样时，卡片会自动调亮一档，分组不会再看不出边缘。\n\n### 修复\n\n- 用主题时：\n  - 动态和消息列表没用上主题颜色。\n  - 「我的」页头像时隐时现、顶部被裁掉。\n  - 点发评论后，视频页和竖屏页被盖成一片灰。\n  - 二级页面的导航栏画成一条实色带，往上滚时顶边没有渐变模糊（iOS 26 起已恢复，iOS 17/18 照旧）。\n- 底栏没有「消息」时，「我的」上有红点却找不到消息入口。现在「我的」列表的第一项是消息中心。\n- 从「回复我的」打开竖屏视频的评论详情时，播放器能跟着缩小了。评论详情的 ✕ 移到了右边。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。\n\n\nUpstream release: https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.70",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.70/LiLite-1.0.70-unsigned.ipa",
+          "size": 37697627,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.69",
           "buildVersion": "94",
           "date": "2026-12-09",
@@ -2887,6 +2923,15 @@
       "bundleIdentifier": "app.getopencode.mobile",
       "versions": [
         {
+          "version": "1.0.192",
+          "buildVersion": "192",
+          "date": "2026-12-09",
+          "localizedDescription": "## What's Changed\n* docs: target emulator serial explicitly in Android install guide by @Mustikx in https://github.com/alvarolorentedev/opencode-mobile/pull/148\n* [Taskfeed] #147 Keep the microphone paused when voice confirmation Retry is tapped during a pending request by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/149\n\n## New Contributors\n* @Mustikx made their first contribution in https://github.com/alvarolorentedev/opencode-mobile/pull/148\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.191...v1.0.192\n\nUpstream release: https://github.com/alvarolorentedev/opencode-mobile/releases/tag/v1.0.192",
+          "downloadURL": "https://github.com/alvarolorentedev/opencode-mobile/releases/download/v1.0.192/opencode-mobile.ipa",
+          "size": 58822730,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.0.191",
           "buildVersion": "191",
           "date": "2026-12-08",
@@ -3147,6 +3192,15 @@
     {
       "bundleIdentifier": "com.fluxdown.app",
       "versions": [
+        {
+          "version": "0.6.13",
+          "buildVersion": "20261210.114013",
+          "date": "2026-12-10",
+          "localizedDescription": "<!-- fluxdown:release:begin components=app,extension,server,cli,mobile,ios expected=app,extension,server,cli,mobile,ios docker=ok -->\n<details>\n<summary>📦 下载与安装说明（服务器 / CLI / Android / iOS）· 文件校验见 SHA256SUMS.txt</summary>\n\n## 📦 Headless 服务器：直接下载运行（免 Docker）\n\n| 平台 | 资产 |\n|---|---|\n| Windows x64 / ARM64 | `FluxDown-Server-0.6.13-windows-{x64,arm64}.zip` |\n| macOS Intel / Apple Silicon | `FluxDown-Server-0.6.13-macos-{x64,arm64}.tar.gz` |\n| Linux x64 / ARM64（musl 静态链接，任意发行版可用） | `FluxDown-Server-0.6.13-linux-{x64,arm64}.tar.gz` |\n| OpenWrt 软路由 24.10 及更早（opkg，x86_64 / aarch64 各子架构） | `fluxdown-server_0.6.13_<arch>.ipk` + `luci-app-fluxdown_0.6.13_all.ipk` |\n| OpenWrt 软路由 25.12 起（apk，x86_64 / aarch64 各子架构） | `fluxdown-server_0.6.13_<arch>.apk` + `luci-app-fluxdown_0.6.13_all.apk` |\n| QNAP NAS（QTS x86_64 / ARM64） | `FluxDown-Server-0.6.13-qnap-{x64,arm64}.qpkg` |\n| 群晖 NAS（DSM 7 / DSM 6，x86_64 / ARM64） | `FluxDown-Server-0.6.13-synology-{dsm7,dsm6}-{x64,arm64}.spk` |\n| 飞牛 fnOS NAS（x86 / ARM） | `FluxDown-Server-0.6.13-fnos-{x64,arm64}.fpk` |\n\n解压后运行 `fluxdown-agent --server`（Windows 为 `fluxdown-agent.exe --server`），浏览器访问 `http://127.0.0.1:17800`。\n**包内两个可执行文件必须放在同一目录**：`fluxdown-agent`（含 Web 控制台，已编译进二进制）与 `fluxdownd`（下载 daemon，由 agent 自动拉起、退出时一并关停），无需附带任何静态资源目录。\n首次启动请在浏览器里完成「初始化 FluxDown Server」向导。向导需要数据目录 `agent/setup-bootstrap` 里的一次性口令（Docker 为 `/data/agent/setup-bootstrap`）；无人值守部署可用 `FLUXDOWN_TOKEN` 预置并跳过向导。\n\n**OpenWrt**：24.10 及更早用 `opkg install fluxdown-server_*.ipk luci-app-fluxdown_*.ipk`；25.12 起用 `apk add --allow-untrusted fluxdown-server_*.apk luci-app-fluxdown_*.apk`（包未用 OpenWrt 官方密钥签名）。`<arch>` 取路由器 `/etc/apk/arch`（或 `opkg print-architecture`）中的架构名。LuCI「服务 → FluxDown」页管理，Web 界面在 `http://路由器IP:17800`。agent 二进制含完整 Web UI，另附 fluxdownd，需 overlay 空间充足的软路由设备。\n**QNAP**：App Center → 手动安装 `.qpkg`（需在设置中允许安装未经验证的应用），装完点应用图标直达 Web 界面。\n**群晖**：套件中心 → 手动安装 `.spk`（需在「设置 → 信任来源」允许任何发行者）。DSM 7.x 装 `dsm7` 包（以套件专属用户运行），DSM 6.x 装 `dsm6` 包；Intel/AMD 机型选 x64，ARM 机型（rtd1296/rtd1619b 等）选 arm64。装完在套件中心点「打开」直达 Web 界面（端口 17800）。\n**飞牛 fnOS**：应用中心 → 手动安装 `.fpk`；x86 机型选 x64，ARM 机型选 arm64。以专用应用用户 `fluxdown` 运行，默认保存到安装时创建的 `fluxdown` 共享文件夹，其他目录在应用设置「授权目录」中添加。装完点桌面图标直达 Web 界面（端口 17800）。\n\n## 🐳 Headless 服务器：Docker（linux/amd64 · linux/arm64）\n\n```bash\ndocker pull ghcr.io/zerx-lab/fluxdown-server:0.6.13\ndocker run -d -p 17800:17800 -v fluxdown-data:/data \\\n  ghcr.io/zerx-lab/fluxdown-server:0.6.13\n```\n\nCompose 部署见仓库 `docker/docker-compose.yml`。首次打开 Web 界面时按向导设置访问密钥（须先读取数据卷里的 `agent/setup-bootstrap`），或用 `-e FLUXDOWN_TOKEN=...` 预置。\n\n## 📦 命令行 CLI\n\n| 平台 | 资产 |\n|---|---|\n| Windows x64 / ARM64 | `FluxDown-CLI-0.6.13-windows-{x64,arm64}.zip` |\n| macOS Intel / Apple Silicon | `FluxDown-CLI-0.6.13-macos-{x64,arm64}.tar.gz` |\n| Linux x64 / ARM64（musl 静态链接，任意发行版可用） | `FluxDown-CLI-0.6.13-linux-{x64,arm64}.tar.gz` |\n\n解压后得到 `fluxdown`（Windows 为 `fluxdown.exe`），放入 PATH 即可使用；也可从源码安装：\n`cargo install --git https://github.com/zerx-lab/FluxDown fluxdown_cli`。\n\n```bash\nfluxdown ping                         # 探活（需 FluxDown App / server 运行中）\nfluxdown add https://example.com/f.zip\nfluxdown ls\n```\n\n服务地址经 `--url` 或 `FLUXDOWN_URL`（默认 `http://127.0.0.1:17800`），管理 token 经 `--token` 或 `FLUXDOWN_TOKEN`。\n\n## 📱 Android\n\n| 设备 | 资产 |\n|---|---|\n| 不确定架构（通用包） | `FluxDown-0.6.13-android-universal.apk` |\n| 64 位 ARM（绝大多数手机） | `FluxDown-0.6.13-android-arm64-v8a.apk` |\n| 32 位 ARM | `FluxDown-0.6.13-android-armeabi-v7a.apk` |\n| x86_64（模拟器 / Chromebook） | `FluxDown-0.6.13-android-x86_64.apk` |\n\n⚠️ **从旧版（Flutter 版）升级**：新版 Android 客户端换用了新的签名证书，不能直接覆盖安装旧版（系统可能提示「应用未安装」「软件包无效」「无法降级」或签名冲突）。\n请先在旧版中记下需要保留的下载任务与设置，卸载旧版后再安装新版；卸载会清除旧版的本地数据，已下载到公共目录的文件不受影响。\n\n## 📱 iOS（侧载，未签名）\n\n| 版本 | 资产 |\n|---|---|\n| 完整版：含 BitTorrent / eD2K，远端主机的插件 / 组件管理可用 | `FluxDown-0.6.13-ios-sideload-unsigned.ipa` |\n\nIPA 未签名，需用 AltStore / SideStore / Sideloadly 等工具以自己的 Apple ID 签名后安装；免费 Apple ID 的签名 7 天后过期，需重新签名（AltStore / SideStore 可自动续签）。\n不想自签可加入 T\n\n…",
+          "downloadURL": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.13/FluxDown-0.6.13-ios-sideload-unsigned.ipa",
+          "size": 35822879,
+          "minOSVersion": "26.1"
+        },
         {
           "version": "0.6.11",
           "buildVersion": "20261209.072153",
@@ -3536,6 +3590,15 @@
     {
       "bundleIdentifier": "sb.moe.tamio",
       "versions": [
+        {
+          "version": "0.8.1",
+          "buildVersion": "0.8.1",
+          "date": "2026-12-10",
+          "localizedDescription": "### Changed\n- **Updated Ghostty, Sparkle, and website Wrangler dependencies.** Upgraded `libghostty-spm` to `2.2.2026120701` (with `font-thicken` defaulting to off for cleaner Latin and CJK strokes), `Sparkle` to `2.10.1`, and `wrangler` to `4.172.1`.\n\n### Fixed\n- **Server status no longer holds on to every reading it took.** Finished SSH command channels in `NSRemoteShell` are now released immediately in the event loop instead of accumulating until the connection closes.\n- **Tamio no longer leaks session memory over days on quiet links.** `NSRemoteShell` now shuts down the underlying socket before `libssh2_session_free` after sending disconnect, preventing `EAGAIN` timeouts from stranding closed sessions and channels in memory.\n- **Opening Servers on macOS 15 no longer crashes** when AppKit lays out custom Lucide toolbar menu icons, by pinning `RXIcon.appKitImage` to `.medium` symbol scale.\n- **Fixed a debug-only `CFString` retain leak in `AES.swift`** by taking a retained value from `IORegistryEntryCreateCFProperty`.\n- **iOS iCloud KVS sync now refreshes before reading and recognizes App Store builds.** Added `SyncTransport.refresh()` before `CloudSync.sync()` reads and handled `SC_Info` bundles without `embedded.mobileprovision`.\n- **Username-less SSH identities no longer show \"Unknown Error\" in `RDIdentity.shortDescription()`** and instead format their auth description and comment.\n- **Returning to Tamio on iOS no longer reconnects every server from scratch.** Entering the background pauses `LiveStatusCenter` and `MonitorCenter` polling without tearing down active `MonitorSession` connections or discarding cached readings.\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.8.1.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.8.1-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n\n\nUpstream release: https://github.com/zxfccmm4/tamio/releases/tag/v0.8.1",
+          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.8.1/TamioMobile-v0.8.1.ipa",
+          "size": 36397996,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.8.0",
           "buildVersion": "0.8.0",
@@ -4156,6 +4219,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iCube",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1240",
+          "date": "2026-12-09",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1240.ipa",
+          "size": 146563951,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1239",
