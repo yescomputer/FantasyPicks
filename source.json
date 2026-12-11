@@ -1877,6 +1877,15 @@
       "bundleIdentifier": "com.rileytestut.AltStore",
       "versions": [
         {
+          "version": "2.3.4",
+          "buildVersion": "76",
+          "date": "2026-12-10",
+          "localizedDescription": "• Fixed installing apps with Remote AltServer when installed via AltStore PAL (thanks @pamplemouche!)\n• Fixed repeated 2FA prompts when using Remote AltServer (thanks @sshane & @ehfreema!)\n• Fixed 2FA failing for Apple IDs with Advanced Data Protection enabled (thanks @Daan-25!)\n• Fixed additional 503 errors when sideloading and refreshing apps with AltServer\n• Fixed \"A Mac with macOS version 10.13 or later is required\" error when signing in\n\nUpstream source: https://cdn.altstore.io/file/altstore/apps.json",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_4.ipa",
+          "size": 40617151,
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.3.3",
           "buildVersion": "75",
           "date": "2026-11-09",
@@ -2055,6 +2064,15 @@
       "bundleIdentifier": "com.github.cyrilpeng.veneranext",
       "versions": [
         {
+          "version": "1.20.0",
+          "buildVersion": "257",
+          "date": "2026-12-11",
+          "localizedDescription": "### 新增\n\n- 升级后新增「更新完成」提示，可查看本次更新、进入赞助页、打开 GitHub 或反馈问题。跳转返回后保留提示，主动关闭后本版本不再自动显示；首次安装和同版本重装不会提示。\n- 评论支持源定义的图文顺序、折叠剧透和图片放大，详情评论与阅读器章节评论使用相同的展示方式（#232）。\n- 漫画源可为缩略图提供加载失败恢复配置，在下载失败或空响应时切换地址进行有限重试（#220）。\n- 单源搜索结果支持多选已加载且未被屏蔽的漫画，并一次加入同一本地收藏夹。分页模式下可选择当前页的作品（#163）。\n- 应用、官网和项目说明同时提供爱发电、Ko-fi 赞助入口。\n- 单独鸣谢合并当前与历史记录，用分隔线区分置顶与普通名单；各组按最近赞助时间排序，续费后更新顺序，保留已有鸣谢权益。\n\n### 改进\n\n- 从升级提示打开更新日志时直接选中当前安装版本，离线也能查看；若该版本没有附带说明，会明确提示。\n- 安装包与分发信息中的作者统一显示为「Cyril Peng」；Windows 升级继续沿用原来的数据和缓存目录。\n- 支持源提供有序章节列表，保留章节与分组顺序（#232）。\n- 归档列表可先显示最近获取的名单并后台刷新，刷新失败时保留已有列表，减少反复进入大目录时的等待（#238）。\n- 探索和分类支持「下拉列表／横向标签」两种切换方式，分别记住本机选择；可按页面名或源名快速查找，切换后保留当前页面与滚动位置（#230）。\n- 「管理与排序」入口固定在搜索旁，可集中管理探索、分类、网络收藏和搜索源。长按排序手柄拖动，轻点可上移或下移，减少滑动时的误触（#230）。\n- 搜索范围改为可筛选的选择器，方便查找单个源，并保留聚合搜索（#230）。\n- 阅读菜单的小锁支持长按拖动并吸附到上下左右边缘，分别记住横竖屏位置；以锁形图标呈现，闲置时去掉底色、操作时增强反馈，也可在阅读器设置中快捷定位和恢复默认位置（#241）。\n- 赞助页优先展示单独鸣谢，集体鸣谢改为独立入口。App 移除昵称搜索与人数统计，网页保留全名单搜索，默认收起集体名单。\n- 改进 Android 自定义存储目录的本地漫画读取，减少翻页时反复扫描文件夹的开销（#239）。\n- 提高鸿蒙安装包的构建稳定性，减少依赖下载中断造成的构建失败。\n\n### 修复\n\n- 漫画资料与章节加载期间保留返回按钮，图片尚未就绪时也能点按唤出菜单；加载失败可重试或导出日志，避免 iOS 用户因请求卡住而无法退出阅读器（#254）。\n- 修复瀑布流和连续阅读从历史续读时可能跳回前一页的问题；读到较短的末页时，书尾也不会留下多余空白。\n- 修复 Android 平板侧栏的设置按钮被系统导航栏遮挡的问题；较矮窗口中的侧栏可滚动访问全部入口（#247）。\n- 修复 Android 自定义存储目录中删除本地漫画时，勾选「同时删除磁盘上的文件」后文件仍保留的问题（#240）。\n- 赞助者取消展示后，旧版兼容名单也会同步隐藏；赞助名单刷新失败时保留已加载的新版名单，避免回退后丢失 Ko-fi 记录。\n- 修复正式版发布后官网更新清单未及时刷新的问题，让无法连接 GitHub 的设备也能及时看到新版本。\n- 完善官网、AltStore 与 WinGet 的发布同步，减少安装渠道更新遗漏。\n\n\nUpstream release: https://github.com/CyrilPeng/Venera-Next/releases/tag/v1.20.0",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.20.0/VeneraNext-ios-1.20.0%2B257.ipa",
+          "size": 22098051,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "1.19.0",
           "buildVersion": "256",
           "date": "2026-12-03",
@@ -2083,6 +2101,15 @@
     {
       "bundleIdentifier": "com.epiboly.legado",
       "versions": [
+        {
+          "version": "0.1.22",
+          "buildVersion": "37",
+          "date": "2026-12-11",
+          "localizedDescription": "小浣熊阅读 0.1.22（构建 37），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 阅读预设支持分别导入日间与夜间自定义背景图片，并可独立设置与重置文字颜色，开启外观联动后可跟随系统自动切换。\n- 修复 iOS 17 等环境下无法选定 JSON 文件导入朗读引擎的问题，增强各类编码与字段格式兼容；微软 Edge 在线朗读扩展至 14 个中文音色（含云扬 `zh-CN-YunyangNeural`）。\n- 修复快速连续点击翻页时偶发动画中断瞬跳的问题（覆盖、滑动、仿真模式）。\n- 修复 iOS 15 退出阅读后底部标签栏消失、批量测试书源崩溃及多处稳定性问题。\n\n下载附件中的未签名 IPA，使用自己的签名工具安装。可用同页的 SHA256SUMS 校验文件。本版尚未进行真机安装验证。应用不提供书源或在线书库，在线阅读请自行导入书源。\n\n\nUpstream release: https://github.com/Aminark/legado-ios/releases/tag/v0.1.22",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.22/legado-ios-v0.1.22-build37-unsigned.ipa",
+          "size": 30550874,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.1.21",
           "buildVersion": "36",
@@ -2431,6 +2458,15 @@
       "bundleIdentifier": "com.ligg.animeflow",
       "versions": [
         {
+          "version": "2.8.0",
+          "buildVersion": "2.8.0",
+          "date": "2026-12-11",
+          "localizedDescription": "## 更新内容\n\n# 2.8.0 更新\n\n## 新增\n\n- 新增弹幕人物避让，通过ai识别人物位置实现避让(不支持mdk播放器内核)\n- android需要连续返回两次才会退出应用\n- 番剧详情页标题、简介、详情信息可以选择复制 #140\n\n## 优化\n\n- 重构播放器的实时网速展示通过让dart直接调用原生平台api方式获取数据优化性能\n- 统一应用缓存文件存放位置，更新后自动迁移 #141\n- 移除android设备使用经典导航的背景色\n- 缩小壁纸页面局部刷新范围避免滑动加载更多时返回顶部按钮闪烁\n\n## 修复\n\n- 修复番剧详情页未登录时的收藏按钮样式问题\n- 修复多个页面安全边距问题，避免页面内容被刘海或导航遮挡\n\n---\n\n## 下载\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``\n\n\nUpstream release: https://github.com/openAnimeFlow/AnimeFlow/releases/tag/v2.8.0",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.0/AnimeFlow-ios-2.8.0.ipa",
+          "size": 40010764,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.7.1",
           "buildVersion": "2.7.1",
           "date": "2026-11-29",
@@ -2520,6 +2556,15 @@
     {
       "bundleIdentifier": "sb.moe.kumone-ios",
       "versions": [
+        {
+          "version": "0.4.1",
+          "buildVersion": "498",
+          "date": "2026-12-11",
+          "localizedDescription": "### Added\n\n- **Downloads**: a separate download quality (by default the playback quality), and songs NetEase won't let you download can come from your enabled audio sources, checked before they are kept (#260, #256).\n- **Downloads**: export downloaded songs as “Artist - Title” files — to a folder on macOS, through the share sheet on iOS (#260, #256).\n\n### Fixed\n\n- **Lyrics**: after relaunching, lyrics appear right away instead of after 4–5 seconds (#254).\n- **macOS**: switches in Settings use the app's red instead of the system blue, and the Spatial Audio description uses the full row width (#258, #255).\n- **macOS**: entering or leaving a playlist no longer flickers (#258, #255).\n- **macOS**: card grids no longer break their columns when the sidebar is shown or hidden (#253).\n- **iOS**: the comments page opened from the lyrics is no longer empty, and the Personal FM, artist and podcast play buttons respond again (#258, #257, #259).\n- **iOS**: lyric lines no longer show twice at line changes, and Daily Recs no longer shows its title twice (#258, #254).\n- **iOS**: Import Source in Settings looks like the other rows, and testing a custom source right after importing it no longer reports a failure (#261).\n\n### Improved\n\n- **macOS**: the first opening of Now Playing after launch is smoother, and showing or hiding the sidebar costs less (#252, #253).\n\n---\n\n### 新增\n\n- **下载**：可以单独设置下载音质（默认跟随播放音质）；网易云不让下载的歌会从已启用的音源下载，校验通过后才保存（#260、#256）。\n- **下载**：已下载的歌曲可以导出为「歌手 - 歌名」文件，macOS 存到指定文件夹，iOS 通过分享面板（#260、#256）。\n\n### 修复\n\n- **歌词**：重新打开应用后，歌词会马上显示，不用再等 4–5 秒（#254）。\n- **macOS**：设置里的开关改用应用的红色，不再是系统蓝；「空间音频」说明会占满整行（#258、#255）。\n- **macOS**：进入或返回歌单时不再闪烁（#258、#255）。\n- **macOS**：显示或隐藏侧边栏时，卡片网格不再错位（#253）。\n- **iOS**：从歌词右滑打开的评论页不再是空的，私人漫游、歌手和播客的播放按钮可以正常点了（#258、#257、#259）。\n- **iOS**：换行时歌词不再出现重影，每日推荐的标题不再显示两遍（#258、#254）。\n- **iOS**：设置里的「导入音源」和其他行样式一致，导入后马上点「测试」也不会再报失败（#261）。\n\n### 改进\n\n- **macOS**：启动后第一次打开播放页更流畅，显示或隐藏侧边栏的开销更小（#252、#253）。\n\n\nUpstream release: https://github.com/missuo/kumone/releases/tag/v0.4.1",
+          "downloadURL": "https://github.com/missuo/kumone/releases/download/v0.4.1/Kumone-iOS-0.4.1.ipa",
+          "size": 4771288,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.3.38",
           "buildVersion": "470",
@@ -2622,6 +2667,15 @@
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "versions": [
         {
+          "version": "1.0.72",
+          "buildVersion": "97",
+          "date": "2026-12-11",
+          "localizedDescription": "### 新功能\n\n- CarPlay 可以听视频（#34）：\n  - 车机上有稍后再看、观看历史、我的收藏、离线缓存四个标签，点开就用听视频播放，支持上一首、下一首和待播列表。\n  - 离线缓存在车上没网也能听，进度会记回缓存。\n  - 签名用的证书要带 CarPlay 音频权限，车机上才会出现轻哩；多数自签证书没有这项权限。还没在真车上测过。\n- 离线缓存可以无损导出为 MP4 或 MOV（#40）：\n  - 已缓存的视频在行内「…」菜单、长按菜单和离线播放器的「更多」里选「无损导出」。\n  - 只换封装、不重新编码，画质不变；有进度、可取消。\n  - 可以存到相册，也可以分享或存到「文件」。\n- 视频页返回键旁加了「回首页」按钮：\n  - 连着点进好几个视频，或从搜索、空间进来时出现，一下回到首页。\n  - 从首页直接点开的视频不显示。\n- 内置「哔哩哔哩」应用图标，带深色和着色版本。\n- 主题可以声明适配 iPad 和 iPhone Duo：声明后宽屏上也显示首页和「我的」页头图，可以单独给宽屏图。\n- 主题商店：\n  - 官方装扮移植的主题作者显示为「哔哩哔哩官方」，仅大会员可下载，卡片上有「大会员」标记。\n  - 旧版本不认这个限制。\n\n### 改进\n\n- 进度条拖动改成官方手感：\n  - 按手指移动的距离拖，按下时进度不会跳到手指处。\n  - 半屏和全屏可以点按跳转。\n  - 竖屏视频的进度条更高，点按不跳转，长按拖动会吸附章节。\n- 后台画中画更省电：\n  - 小窗限 30 帧，后台暂停直播聊天、弹幕排布等高频刷新。\n  - 能拿到硬解画面时直接交给小窗，不再经过软件缩放。\n- 首页单列模式在「外观与布局 › 布局与交互」里也能开关，设置搜索「单排」也能找到（#41）。\n- 视频线路测速：边缘节点和 bcache 地址也能换到各家镜像，不再全是「样片不提供」（#38）。\n- 空降助手：和内置备用地址相同的服务器显示为备用，打开页面时只同步一次（#39）。\n- 直播间的关注按钮改用直播间样式。\n- 听视频开始或继续时，会暂停正在播放的视频、直播和画中画，避免两路声音同时响。\n\n### 修复\n\n- 评论区的 GIF 图片会动了。\n- 从搜索结果进视频，右滑会回到搜索结果，不再回到首页。\n- 弱网下启动检查不再一直转圈、重试不停。\n- iPhone Duo 横放时，视频页的标签胶囊避开了屏幕圆角；放大界面后，首页和动态的页头也会避开状态栏。\n\n附件为未签名 IPA，需要自行签名安装。`LiLite-source.json` 可在 AltStore Classic 和 SideStore 中订阅更新。\n\n\nUpstream release: https://github.com/liuliuya2333/LiLite/releases/tag/v1.0.72",
+          "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.72/LiLite-1.0.72-unsigned.ipa",
+          "size": 38264595,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.70",
           "buildVersion": "95",
           "date": "2026-12-09",
@@ -2690,6 +2744,15 @@
     {
       "bundleIdentifier": "me.rrmm.douduo",
       "versions": [
+        {
+          "version": "2.3.0",
+          "buildVersion": "151",
+          "date": "2026-12-10",
+          "localizedDescription": "# 抖多 2.3.0 · 画中画连播 · 群聊续火花 · 双指手势自定义\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 感谢贡献者\n- 群聊续火花、多选会话、「对方真能看到才算成功」的送达校验、网页登录账号也能续火花，以及当前视频优先下载、预加载不抢带宽，来自 [@linmuxuan](https://github.com/linmuxuan) 的提交（[#105](https://github.com/81199000/DouDuo/pull/105)、[#108](https://github.com/81199000/DouDuo/pull/108)），谢谢！\n\n## 画中画\n- 小窗里播完自动切下一条，画面和声音一起换；跟「自动连播」设置走，关了就循环当前这条。\n- 小窗连播自动跳过直播间和图文；切换时不再停在暂停状态。\n\n## 私信与续火花\n- 续火花可以多选会话，群聊也能续。\n- 发出后确认对方能看到才算成功，没确认会过一会儿重试，不会当天锁死。\n- 网页登录的账号不再被误判「需要先登录」。\n\n## 手势\n- 双指上、下、左、右四个方向的动作可以在设置里自己选。\n\n## 播放\n- 当前在看的视频优先下载，后面的预加载排队，弱网下起播更快。\n- 沉浸模式横滑快进时显示预览和进度条。\n- 竖屏手机打开评论时，横屏视频移到面板上方，不被挡住。\n- 图集里的实况照片会循环播放它的短视频。\n\n## 直播\n- 清晰度菜单补上「原画」。\n- 弹幕黑描边改成单独绘制，白字更清楚。\n- 简洁模式预览状态下，横屏按钮让开右侧功能栏。\n\n## 通知\n- 新增「通知」：新功能、使用教程会推送到 App 里，打开时弹一次；设置 →「反馈与通知」→「通知」可以随时看历史。\n\n## 其他\n- 评论区里作者本人的评论和回复带「作者」标记。\n- 私信分享的视频被隐藏时，点头像仍能进作者主页。\n- 未登录搜索时直接提示先登录。\n- 冷启动丢了登录会自动恢复。\n- 储存空间新增缓存上限，超出自动清理（不含离线视频）。\n- 关于页「关注我们」「我们的其他 App」改从官网拉取，内容以后随时更新。\n\n## 验证\n作者在 iPhone Duo 上真机验证过：画中画自动连播与跳过直播间、续火花多选（含群聊）、双指手势自定义。\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)，官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n\nUpstream release: https://github.com/81199000/DouDuo/releases/tag/v2.3.0",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.3.0/DouDuo-2.3.0-unsigned.ipa",
+          "size": 22719774,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "2.2.0",
           "buildVersion": "147",
@@ -3192,6 +3255,15 @@
     {
       "bundleIdentifier": "com.fluxdown.app",
       "versions": [
+        {
+          "version": "0.6.14",
+          "buildVersion": "20261211.014156",
+          "date": "2026-12-11",
+          "localizedDescription": "<!-- fluxdown:release:begin components=app,extension,server,cli,mobile,ios expected=app,extension,server,cli,mobile,ios docker=ok -->\n<details>\n<summary>📦 下载与安装说明（服务器 / CLI / Android / iOS）· 文件校验见 SHA256SUMS.txt</summary>\n\n## 📦 Headless 服务器：直接下载运行（免 Docker）\n\n| 平台 | 资产 |\n|---|---|\n| Windows x64 / ARM64 | `FluxDown-Server-0.6.14-windows-{x64,arm64}.zip` |\n| macOS Intel / Apple Silicon | `FluxDown-Server-0.6.14-macos-{x64,arm64}.tar.gz` |\n| Linux x64 / ARM64（musl 静态链接，任意发行版可用） | `FluxDown-Server-0.6.14-linux-{x64,arm64}.tar.gz` |\n| OpenWrt 软路由 24.10 及更早（opkg，x86_64 / aarch64 各子架构） | `fluxdown-server_0.6.14_<arch>.ipk` + `luci-app-fluxdown_0.6.14_all.ipk` |\n| OpenWrt 软路由 25.12 起（apk，x86_64 / aarch64 各子架构） | `fluxdown-server_0.6.14_<arch>.apk` + `luci-app-fluxdown_0.6.14_all.apk` |\n| QNAP NAS（QTS x86_64 / ARM64） | `FluxDown-Server-0.6.14-qnap-{x64,arm64}.qpkg` |\n| 群晖 NAS（DSM 7 / DSM 6，x86_64 / ARM64） | `FluxDown-Server-0.6.14-synology-{dsm7,dsm6}-{x64,arm64}.spk` |\n| 飞牛 fnOS NAS（x86 / ARM） | `FluxDown-Server-0.6.14-fnos-{x64,arm64}.fpk` |\n\n解压后运行 `fluxdown-agent --server`（Windows 为 `fluxdown-agent.exe --server`），浏览器访问 `http://127.0.0.1:17800`。\n**包内两个可执行文件必须放在同一目录**：`fluxdown-agent`（含 Web 控制台，已编译进二进制）与 `fluxdownd`（下载 daemon，由 agent 自动拉起、退出时一并关停），无需附带任何静态资源目录。\n首次启动请在浏览器里完成「初始化 FluxDown Server」向导。向导需要数据目录 `agent/setup-bootstrap` 里的一次性口令（Docker 为 `/data/agent/setup-bootstrap`）；无人值守部署可用 `FLUXDOWN_TOKEN` 预置并跳过向导。\n\n**OpenWrt**：24.10 及更早用 `opkg install fluxdown-server_*.ipk luci-app-fluxdown_*.ipk`；25.12 起用 `apk add --allow-untrusted fluxdown-server_*.apk luci-app-fluxdown_*.apk`（包未用 OpenWrt 官方密钥签名）。`<arch>` 取路由器 `/etc/apk/arch`（或 `opkg print-architecture`）中的架构名。LuCI「服务 → FluxDown」页管理，Web 界面在 `http://路由器IP:17800`。agent 二进制含完整 Web UI，另附 fluxdownd，需 overlay 空间充足的软路由设备。\n**QNAP**：App Center → 手动安装 `.qpkg`（需在设置中允许安装未经验证的应用），装完点应用图标直达 Web 界面。\n**群晖**：套件中心 → 手动安装 `.spk`（需在「设置 → 信任来源」允许任何发行者）。DSM 7.x 装 `dsm7` 包（以套件专属用户运行），DSM 6.x 装 `dsm6` 包；Intel/AMD 机型选 x64，ARM 机型（rtd1296/rtd1619b 等）选 arm64。装完在套件中心点「打开」直达 Web 界面（端口 17800）。\n**飞牛 fnOS**：应用中心 → 手动安装 `.fpk`；x86 机型选 x64，ARM 机型选 arm64。以专用应用用户 `fluxdown` 运行，默认保存到安装时创建的 `fluxdown` 共享文件夹，其他目录在应用设置「授权目录」中添加。装完点桌面图标直达 Web 界面（端口 17800）。\n\n## 🐳 Headless 服务器：Docker（linux/amd64 · linux/arm64）\n\n```bash\ndocker pull ghcr.io/zerx-lab/fluxdown-server:0.6.14\ndocker run -d -p 17800:17800 -v fluxdown-data:/data \\\n  ghcr.io/zerx-lab/fluxdown-server:0.6.14\n```\n\nCompose 部署见仓库 `docker/docker-compose.yml`。首次打开 Web 界面时按向导设置访问密钥（须先读取数据卷里的 `agent/setup-bootstrap`），或用 `-e FLUXDOWN_TOKEN=...` 预置。\n\n## 📦 命令行 CLI\n\n| 平台 | 资产 |\n|---|---|\n| Windows x64 / ARM64 | `FluxDown-CLI-0.6.14-windows-{x64,arm64}.zip` |\n| macOS Intel / Apple Silicon | `FluxDown-CLI-0.6.14-macos-{x64,arm64}.tar.gz` |\n| Linux x64 / ARM64（musl 静态链接，任意发行版可用） | `FluxDown-CLI-0.6.14-linux-{x64,arm64}.tar.gz` |\n\n解压后得到 `fluxdown`（Windows 为 `fluxdown.exe`），放入 PATH 即可使用；也可从源码安装：\n`cargo install --git https://github.com/zerx-lab/FluxDown fluxdown_cli`。\n\n```bash\nfluxdown ping                         # 探活（需 FluxDown App / server 运行中）\nfluxdown add https://example.com/f.zip\nfluxdown ls\n```\n\n服务地址经 `--url` 或 `FLUXDOWN_URL`（默认 `http://127.0.0.1:17800`），管理 token 经 `--token` 或 `FLUXDOWN_TOKEN`。\n\n## 📱 Android\n\n| 设备 | 资产 |\n|---|---|\n| 不确定架构（通用包） | `FluxDown-0.6.14-android-universal.apk` |\n| 64 位 ARM（绝大多数手机） | `FluxDown-0.6.14-android-arm64-v8a.apk` |\n| 32 位 ARM | `FluxDown-0.6.14-android-armeabi-v7a.apk` |\n| x86_64（模拟器 / Chromebook） | `FluxDown-0.6.14-android-x86_64.apk` |\n\n⚠️ **从旧版（Flutter 版）升级**：新版 Android 客户端换用了新的签名证书，不能直接覆盖安装旧版（系统可能提示「应用未安装」「软件包无效」「无法降级」或签名冲突）。\n请先在旧版中记下需要保留的下载任务与设置，卸载旧版后再安装新版；卸载会清除旧版的本地数据，已下载到公共目录的文件不受影响。\n\n## 📱 iOS（侧载，未签名）\n\n| 版本 | 资产 |\n|---|---|\n| 完整版：含 BitTorrent / eD2K，远端主机的插件 / 组件管理可用 | `FluxDown-0.6.14-ios-sideload-unsigned.ipa` |\n\nIPA 未签名，需用 AltStore / SideStore / Sideloadly 等工具以自己的 Apple ID 签名后安装；免费 Apple ID 的签名 7 天后过期，需重新签名（AltStore / SideStore 可自动续签）。\n不想自签可加入 T\n\n…",
+          "downloadURL": "https://github.com/zerx-lab/FluxDown/releases/download/v0.6.14/FluxDown-0.6.14-ios-sideload-unsigned.ipa",
+          "size": 35825390,
+          "minOSVersion": "26.1"
+        },
         {
           "version": "0.6.13",
           "buildVersion": "20261210.114013",
@@ -4221,6 +4293,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1264",
+          "date": "2026-12-11",
+          "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1264.ipa",
+          "size": 145950797,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1240",
           "date": "2026-12-09",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.\n\nUpstream source: https://provenance-emu.com/apps.json",
@@ -4307,6 +4388,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iFly",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1796967011",
+          "date": "2026-12-11",
+          "localizedDescription": "iFly 1.0.0 (build 1796967011) for iOS\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796967011/iFly-1.0.0-1796967011.ipa",
+          "size": 111204963,
+          "minOSVersion": "17.4"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1796752269",
