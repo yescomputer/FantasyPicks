@@ -2349,6 +2349,15 @@
       "bundleIdentifier": "com.readaware.app",
       "versions": [
         {
+          "version": "0.7.1",
+          "buildVersion": "0.7.1",
+          "date": "2026-12-20",
+          "localizedDescription": "ReadAware 0.7.1 「Recalire」 gives your account a home of its own, makes sync something you can see and trust across desktop, iPhone and Android, and adds reading reminders and exporting your original book files.\n\n> **Account has its own page.** Your plan, storage, devices and recovery kit moved out of Data & Sync to **Settings → Account**, the first entry in Settings. Data & Sync keeps the sync status, Sync now, the books waiting to upload, backups and the data folder.\n\n## New\n\n- **Account page.** See who is signed in, your plan and how much of it you use, every device on your account, and your encryption and recovery kit, in one place. Plans compare in the app: the next plan, what it adds and its price, with one button to upgrade (where purchase is allowed).\n- **Devices.** Every device signed in to your account is listed by name, with when it was last active. Sign any of them out from another device: it stops syncing at once and keeps its books. After your first sync on a new device, ReadAware tells you how many devices your library is now on.\n- **Recovery kit.** Save a recovery kit when you set your passphrase, or later from Settings → Account. If you forget your passphrase, connect a device with the recovery key instead. Typos are caught before anything is tried.\n- **A more generous free plan.** Reading place, highlights and notes now sync without a practical limit on every plan; the free plan caps only book files, at 50 MB.\n- **Sync you can see.** While a sync runs, the header shows it, with what is uploading or downloading; it disappears when the sync is done. Nothing shows when sync is idle.\n- **Pick up where another device left off.** With a book open, ReadAware offers the place you reached on another device. It moves there only when you choose Go there.\n- **Reading reminders.** Settings → Reminders sets reading reminders and alarms that ring as system notifications on desktop, iPhone and Android, and the agent can set them when you ask. On desktop, ReadAware can keep running in the system tray so reminders still ring after the window closes.\n- **Export original files.** Save a book's original file from its menu, or several at once from the selection toolbar, under a readable name. The agent can do it on request, and the `ra` CLI has `ra books export`.\n- **Collections on the shelf.** Drop a book on another to gather them in a new collection, or add a book to one from its menu.\n- **Docks in the reader.** Side panels float over the page unless you pin them beside it, and the top bar can be pinned above the page.\n- **Vercel AI Gateway** as an AI provider.\n\n## Improved\n\n- **Sync across devices.** Large book files upload and download part by part and resume where they stopped; a very long note or conversation no longer holds up the changes behind it; sync reconnects at once after sleep or a lost connection; removing a book frees its space on your account.\n- **Sync in plain words.** Every sync and account message speaks of books, devices and space, in all eight languages. A full library or a book too large for your plan is a calm notice of what still works, not an error.\n- **Big books.** In-book search, the shelf search and positions are much faster in long books, and search no longer gives up on very large sections.\n- **The agent's activity.** The live activity holds still while the agent works, its reasoning renders as formatted text, and replies flow in at the pace they arrive.\n- **Memory** works with stores of any size.\n\n## Fixed\n\n- A reading place is no longer taken back when the window is resized or a layout settles after syncing, and a page turned on a device with a wrong clock still wins.\n- Reading time is recorded on devices whose clock was reset.\n- Importing the same file twice at once makes one book.\n- Escape closes only the menu or dialog opened last, so a dialog inside Settings leaves Settings open.\n- The page scrol\n\n…",
+          "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.7.1/ReadAware-ios-arm64.ipa",
+          "size": 17743024,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "0.7.0",
           "buildVersion": "0.7.0",
           "date": "2026-12-08",
@@ -3019,6 +3028,15 @@
       "bundleIdentifier": "me.rrmm.douduo",
       "versions": [
         {
+          "version": "3.1.0",
+          "buildVersion": "159",
+          "date": "2026-12-20",
+          "localizedDescription": "# DouDuo 3.1.0\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n\n### 界面模式\n- 新增「TikTok 概念版」：互动按钮横排到文案下方，四格等宽；直播频道的按钮也排到底部，界面更接近抖音\n- 新增「胶囊靠左」：设置 → 界面打开后，互动按钮列和导航胶囊整列贴到屏幕左缘，标题跟着让位；简洁、极简、默认、概念、TikTok 概念版都支持（经典模式的按钮由系统竖栏绘制，位置不变）\n- 通知 / 我的页、直播间、信息页的按钮列和留白同样跟着换边\n\n### 胶囊与按钮\n- 导航胶囊颜色可选：设置 → 胶囊 → 导航胶囊颜色\n- 默认 / 简洁 / 极简的按钮列：原来的全屏键换成「转发」，铺满收进「更多」\n- 「更多」弹层全模式统一成概念模式同款对话框，尖角指着点的那颗按钮\n- 标题宽度自适应：长标题不再挤掉右侧按钮\n- 导航胶囊上的播放进度条更明显（加粗一半，保留底轨）\n- 上下两根胶囊的玻璃质感统一，深色下轮廓更清楚\n\n### 弹幕\n- 「弹」按钮在所有界面模式都会显示（博主名上方），设置里可关掉，改回从「更多」发弹幕\n- 弹幕设置单独成一组\n\n### 设置\n- 设置项按当前界面模式和机型显示，不再列出用不到的开关\n\n## 修复\n- 评论：打开 / 关闭评论面板时，右侧按钮列不再压在面板上\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n\nUpstream release: https://github.com/81199000/DouDuo/releases/tag/v3.1.0",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa",
+          "size": 24535315,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "3.0.6",
           "buildVersion": "158",
           "date": "2026-12-19",
@@ -3151,6 +3169,15 @@
     {
       "bundleIdentifier": "ai.offgridmobile",
       "versions": [
+        {
+          "version": "0.0.136",
+          "buildVersion": "1797798800",
+          "date": "2026-12-20",
+          "localizedDescription": "## Highlights\n\nA calmer Home. What you can do sits in a grid you can take in at a glance, with See all for the rest. One selector picks the model you talk to, and the Models sheet holds every kind (pictures, video, voice) with its own picker.\n\nPictures of people come out the way you asked. Plain prompts like \"beautiful tall blonde\" no longer end in \"Image not made\", and the prompt rewriter never turns your own words into a refusal. If a picture is ever held back, Try again draws a new one.\n\nModel pages still list catalogue models when Hugging Face can't be reached, with no error sheets, and search keeps its catalogue matches.\n\nAsk while a model downloads. Your message waits, says when the download is paused, and stays if you remove the download so you can pick another model.\n\nStop really stops a picture. A failed picture's note stays in the chat it failed in.\n\nEach download keeps its own notification, with the file's real name, and clears it when the download ends.\n\nOn a 4 GB phone, setup always leaves you a way to start chatting, and a model your phone can't hold is no longer offered as if it could.\n\n**Full Changelog**: https://github.com/off-grid-ai/OGAM/compare/v0.0.135...v0.0.136\n\n\nUpstream release: https://github.com/off-grid-ai/OGAM/releases/tag/v0.0.136",
+          "downloadURL": "https://github.com/off-grid-ai/OGAM/releases/download/v0.0.136/OffgridMobile-0.0.136-beta.4.ipa",
+          "size": 134086557,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.130",
           "buildVersion": "1796375273",
@@ -3322,6 +3349,15 @@
     {
       "bundleIdentifier": "app.getopencode.mobile",
       "versions": [
+        {
+          "version": "1.0.205",
+          "buildVersion": "205",
+          "date": "2026-12-20",
+          "localizedDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.204...v1.0.205\n\nUpstream release: https://github.com/alvarolorentedev/opencode-mobile/releases/tag/v1.0.205",
+          "downloadURL": "https://github.com/alvarolorentedev/opencode-mobile/releases/download/v1.0.205/opencode-mobile.ipa",
+          "size": 59411648,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.0.203",
           "buildVersion": "203",
@@ -3703,6 +3739,15 @@
       "bundleIdentifier": "com.lollipopkit.toolbox",
       "versions": [
         {
+          "version": "1.0.2155",
+          "buildVersion": "2155",
+          "date": "2026-12-20",
+          "localizedDescription": "### Added\n\n- **Updated app icons and in-app icon switcher:** refreshed the default app icon (with a vertical charcoal dark-mode background gradient matching iOS home screen icons), added Berry and borderless Pride alternate icons, and added an icon switcher in settings for iOS and Android.\n- **macOS Dock icon mode:** added a three-state Dock icon setting (`Show`, `When closed`, `Hide`) on macOS, ensuring the menu bar tray icon is active before hiding the Dock icon.\n- **Connection trace and visual trace sheet:** added connection tracing with redacted export for bug reports and a graphical connection trace sheet opened from the route overview.\n- **Onboarding LAN discovery:** folded credential discovery sources in onboarding and added mobile LAN discovery with improved Tailscale onboarding handling.\n- **Release build provenance attestations:** added build provenance attestations for release artifacts.\n\n### Changed\n\n- **Snippet run flow, container ports, About page and status layout:** refined snippet execution into a single Pick, Confirm and Run sheet with password masking and countdown guards; pinned container port pills to the right with overflow handling; updated the About page with an unread X badge, centered hero layout and a fixed random sample of contributors and participants with a \"Show all\" sheet; restored snippet card spacing and tightened disconnected narrow status rows; removed the default Terminal highlight in the server function bar.\n- **Monitor Agent v0.5.1:** includes the MCP container action restriction, `trusted_proxies` support, stream relay half-close, tmux control mode, ServerChan Max/ServerChan3 notifications, and the migration to `aws-lc-rs`.\n\n### Fixed\n\n- **MCP container action restriction:** restricted MCP `container_action` to container lifecycle and image actions.\n- **SSH ed25519 and modern pubkey fallback:** updated `dartssh2` so unlisted non-SHA-1 algorithms (such as `ssh-ed25519`) are still tried as deferred fallbacks when `server-sig-algs` omits them (fixing RouterOS 7 ed25519 authentication), and reported tried authentication methods more accurately.\n- **Android hardening, compatibility and Impeller fallback:** migrated `ForegroundService` to `specialUse` with timeout handling, disabled Impeller automatically when EGL context, PBuffer or `makeCurrent` initialization fails, hardened core lifecycle/notifications, home widgets, incoming share/drop handling and `LinuxDocumentsProvider`, and aligned release signing on v1+v2.\n- **Hidden route focus stealing:** centralized route visibility checks so hidden pages do not steal focus or raise the soft keyboard on other tabs.\n- **Windows SSH status timeouts and CPU readings:** prevented Windows SSH status timeouts and improved CPU usage readings.\n- **Linux Wayland tray restore:** restored Wayland window rendering after hiding to the system tray.\n- **Server detail IP display and secret scrolling:** removed the duplicate public IP from the server detail header strip and enabled horizontal scrolling on revealed secret text fields.\n- **UI overflow, Russian localization and socket errors:** fixed loose-constraint expansion and trailing overflow, corrected Russian translation issues, and included target ports in async `SocketException` connection errors.\n\n中文更新日志：https://serverbox.lollipopkit.com/docs/zh/changelog/\n\n**Full Changelog**: https://github.com/lollipopkit/ServerBox/compare/v1.0.2129...v1.0.2155\n\n\nUpstream release: https://github.com/lollipopkit/ServerBox/releases/tag/v1.0.2155",
+          "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2155/ServerBox_v1.0.2155_NoSign.ipa",
+          "size": 67842051,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.2129",
           "buildVersion": "2129",
           "date": "2026-12-16",
@@ -3823,6 +3868,15 @@
     {
       "bundleIdentifier": "app.airhand.ios",
       "versions": [
+        {
+          "version": "0.5.5",
+          "buildVersion": "1",
+          "date": "2026-12-21",
+          "localizedDescription": "## Downloads\n\n| Platform | File |\n|---|---|\n| Windows 10 / 11 (x64) | [Airhand_0.5.5_windows-x64-setup.exe](https://github.com/sqlpxc/airhand/releases/download/v0.5.5/Airhand_0.5.5_windows-x64-setup.exe) |\n| macOS 13+ (Apple silicon) | [Airhand_0.5.5_macos-arm64.dmg](https://github.com/sqlpxc/airhand/releases/download/v0.5.5/Airhand_0.5.5_macos-arm64.dmg) |\n| macOS 13+ (Intel) | [Airhand_0.5.5_macos-x64.dmg](https://github.com/sqlpxc/airhand/releases/download/v0.5.5/Airhand_0.5.5_macos-x64.dmg) |\n| Linux x64 (Debian 12+ / Ubuntu 24.04+) | [Airhand_0.5.5_linux-x64.deb](https://github.com/sqlpxc/airhand/releases/download/v0.5.5/Airhand_0.5.5_linux-x64.deb) |\n| Linux arm64 (Debian 12+ / Ubuntu 24.04+) | [Airhand_0.5.5_linux-arm64.deb](https://github.com/sqlpxc/airhand/releases/download/v0.5.5/Airhand_0.5.5_linux-arm64.deb) |\n| Android 7+ (phones, tablets, Android TV / Google TV) | [Airhand_0.5.5_android.apk](https://github.com/sqlpxc/airhand/releases/download/v0.5.5/Airhand_0.5.5_android.apk) |\n| iOS / iPadOS 17+ (unsigned) | [Airhand_0.5.5_ios-unsigned.ipa](https://github.com/sqlpxc/airhand/releases/download/v0.5.5/Airhand_0.5.5_ios-unsigned.ipa) |\n| Relay server, Linux x64 | [airhand-server_0.5.5_linux-x64.tar.gz](https://github.com/sqlpxc/airhand/releases/download/v0.5.5/airhand-server_0.5.5_linux-x64.tar.gz) |\n| Relay server, Linux arm64 | [airhand-server_0.5.5_linux-arm64.tar.gz](https://github.com/sqlpxc/airhand/releases/download/v0.5.5/airhand-server_0.5.5_linux-arm64.tar.gz) |\n| Relay server, Windows x64 | [airhand-server_0.5.5_windows-x64.zip](https://github.com/sqlpxc/airhand/releases/download/v0.5.5/airhand-server_0.5.5_windows-x64.zip) |\n\n- **macOS**: ad-hoc signed, not notarized, so macOS refuses to open it (\"damaged\" / \"can't be verified\"). After dragging Airhand into Applications, run this once in Terminal: `xattr -dr com.apple.quarantine /Applications/Airhand.app`\n- **Android TV / Google TV**: the same APK; sideload it (e.g. `adb install`) and it shows up in the TV's launcher. View only, operated entirely with the remote\n- **Linux**: `sudo apt install ./Airhand_0.5.5_linux-x64.deb` (pulls in the tray, audio and GStreamer dependencies)\n- **iOS**: the IPA has no real signature; re-sign it (Sideloadly, AltStore or your own certificate) before installing\n- **Relay server**: keeps its certificate and database in `data/` next to the program; see [Deployment](https://github.com/sqlpxc/airhand/blob/v0.5.5/docs/deploy.md#relay-server). The Linux builds need glibc 2.31+\n- Checksums: [SHA256SUMS.txt](https://github.com/sqlpxc/airhand/releases/download/v0.5.5/SHA256SUMS.txt)\n\n## Docker images\n\nlinux/amd64 and linux/arm64. Stable releases also update the `latest` tag.\n\n| | Image |\n|---|---|\n| Relay server | `ghcr.io/sqlpxc/airhand-server:0.5.5` |\n| Web console | `ghcr.io/sqlpxc/airhand-web:0.5.5` |\n\nThe repository's `docker-compose.yml` and `web/docker-compose.yml` use these images: upgrade with `docker compose pull && docker compose up -d` (back up the relay's `data/` first). See [Deployment → Images and upgrades](https://github.com/sqlpxc/airhand/blob/v0.5.5/docs/deploy.md#images-and-upgrades).\n\n\n\n## What's Changed\n* test(macos): play the loopback test tone in a separate process by @sqlpxc in https://github.com/sqlpxc/airhand/pull/342\n* fix(windows,input): send scan codes to focused VMware consoles by @sqlpxc in https://github.com/sqlpxc/airhand/pull/343\n* fix(macos): keep lid-close wake active after the screen turns off by @sqlpxc in https://github.com/sqlpxc/airhand/pull/344\n* ci(android): retry Gradle plugin resolution in release builds by @sqlpxc in https://github.com/sqlpxc/airhand/pull/345\n* feat(android,ios): save and switch between multiple relay servers by @sqlpxc in https://github.com/sqlpxc/airhand/pull/347\n* fix(client,input): add Ctrl+Alt+Del to the shortcut menu for Windows hosts by @sqlpxc in https://github.com/\n\n…",
+          "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.5.5/Airhand_0.5.5_ios-unsigned.ipa",
+          "size": 7860840,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.5.4",
           "buildVersion": "1",
@@ -4302,6 +4356,15 @@
     {
       "bundleIdentifier": "com.tntlikely.beecount",
       "versions": [
+        {
+          "version": "4.2.0",
+          "buildVersion": "338",
+          "date": "2026-12-20",
+          "localizedDescription": "\n## 变更记录\n- fix(ui): 修复开启半透明皮肤时弹窗内控件随背景透明不可见的问题 (#751) ([636cc722](https://github.com/TNT-Likely/BeeCount/commit/636cc7229b28f808da51fdeb6fe602cc9d1dc9e7)) [@TNT-Likely](https://github.com/TNT-Likely)\n- fix(sync): 将 App 推荐的云端版本更新为 1.12.0 (#726) ([cd2cd83b](https://github.com/TNT-Likely/BeeCount/commit/cd2cd83b5160f5f9c1674903c5ca9f0e77b11207)) [@TNT-Likely](https://github.com/TNT-Likely)\n- feat(update): APK 渠道自动检查新版本并在首页提醒 (#747) ([3a167018](https://github.com/TNT-Likely/BeeCount/commit/3a1670180df6e8df83728a813c47f1c4f657bf85)) [@TNT-Likely](https://github.com/TNT-Likely)\n- fix(account): 修复多账户选择弹窗在 iOS 下滚不动并弹回顶部的问题 (#711) ([82d9c19c](https://github.com/TNT-Likely/BeeCount/commit/82d9c19c9a037d2f6ee90e2bcc8273aeb8627c14)) [@baozi-jpg](https://github.com/baozi-jpg)\n- fix(i18n): 修正繁中与韩文分类名称超长提示的上限数字 (#744) ([b761ecc6](https://github.com/TNT-Likely/BeeCount/commit/b761ecc6295f96943132ac9b5ed5ec4a432019cf)) [@TNT-Likely](https://github.com/TNT-Likely)\n- docs(readme): 新增 Awesome BeeCount 社区项目板块 (#743) ([14eb91e4](https://github.com/TNT-Likely/BeeCount/commit/14eb91e4f902627ae49a8b18d3d00e0e5cac269b)) [@TNT-Likely](https://github.com/TNT-Likely)\n- fix(recording): 修复内置计算器切换运算符归零及无法退格删除运算符 (#708) ([df8472ce](https://github.com/TNT-Likely/BeeCount/commit/df8472ce67b2da3aa52f0426419225fad2db0854)) [@baozi-jpg](https://github.com/baozi-jpg)\n- fix(release): 简化正式发布构建号 (#724) ([79780882](https://github.com/TNT-Likely/BeeCount/commit/7978088288b55fa6abf18201f1cf2260a7f1da69)) [@TNT-Likely](https://github.com/TNT-Likely)\n- feat(export): 支持按账本和时间范围导出账单 (#722) ([dcfbcd3d](https://github.com/TNT-Likely/BeeCount/commit/dcfbcd3d0257c54e083fdf706ad4c0bad1a5d012)) [@TNT-Likely](https://github.com/TNT-Likely)\n- feat(qa): 增加设计确认和验收交付校验 (#723) ([27ea2c9b](https://github.com/TNT-Likely/BeeCount/commit/27ea2c9bea5914eff03c5afa7ed8f6cb1f515144)) [@TNT-Likely](https://github.com/TNT-Likely)\n- feat(recurring): 支持周期账单选择标签 (#721) ([528d260a](https://github.com/TNT-Likely/BeeCount/commit/528d260aebc9f7022ee3c6b05aee3f562ea37910)) [@TNT-Likely](https://github.com/TNT-Likely)\n- feat(recording): 增加分类排序并修复保存后首页回顶 (#720) ([417a58de](https://github.com/TNT-Likely/BeeCount/commit/417a58de0c6d23422336730b5f919fb445d7cf9f)) [@TNT-Likely](https://github.com/TNT-Likely)\n- docs: 新增捐赠登记处理 skill (#719) ([77c714a6](https://github.com/TNT-Likely/BeeCount/commit/77c714a6c6b43495a134a372f361019fce91b4d6)) [@TNT-Likely](https://github.com/TNT-Likely)\n- feat(community): 新增捐赠支持者 wyhhhh(¥66) (#718) ([cbad4fae](https://github.com/TNT-Likely/BeeCount/commit/cbad4fae31fb01fff16b32f4dc44dd2c3c4def1b)) [@TNT-Likely](https://github.com/TNT-Likely)\n- feat(category): 支持一级分类直接记账与统一统计 (#716) ([0dfc8a08](https://github.com/TNT-Likely/BeeCount/commit/0dfc8a08b609f58febd60f6de476e01fda5d720a)) [@TNT-Likely](https://github.com/TNT-Likely)\n- docs(skills): PR 验收证据改走 Gist API 交付，移除浏览器上传路径 (#707) ([f405334d](https://github.com/TNT-Likely/BeeCount/commit/f405334d9cecc5a958ed2f398ffe9c69ff2cd88b)) [@TNT-Likely](https://github.com/TNT-Likely)\n- feat(account): 信用卡支持显示本期账单金额与本期应还明细 (#697) (#701) ([0e25ac66](https://github.com/TNT-Likely/BeeCount/commit/0e25ac66e0402e9ac4d702fb8b7cadb41d7d8b34)) [@TNT-Likely](https://github.com/TNT-Likely)\n- fix(category): 修复分类详情页日期分组头缺少年份 (#696) (#699) ([e8f3d71c](https://github.com/TNT-Likely/BeeCount/commit/e8f3d71c1a1ce1efc61a89972e36eba66477b0f3)) [@TNT-Likely](https://github.com/TNT-Likely)\n- docs: 对齐 PR 模板与 PR 质量规范 (#700) ([8b568d67](https://github.com/TNT-Likely/BeeCount/commit/8b568d670e7778595349ee13ee689a8ee5a5f0ff)) [@TNT-Likely](https://github.com/TNT-Likely)\n- fix(poll): 带皮肤时应用内投票使用透明背景 (#695) ([c9140ead](https://github.com/TNT-Likely/BeeCount/commit/c9140ead741cf9bd4f8a982d9c4e7f2691a780ec)) [@TNT-Likely](https://github.com/TNT-Likely)\n\n\n\nUpstream release: https://github.com/TNT-Likely/BeeCount/releases/tag/4.2.0",
+          "downloadURL": "https://github.com/TNT-Likely/BeeCount/releases/download/4.2.0/beecount-4.2.0-unsigned.ipa",
+          "size": 24971079,
+          "minOSVersion": "15.5"
+        },
         {
           "version": "4.1.1",
           "buildVersion": "306",
@@ -4801,6 +4864,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1551",
+          "date": "2026-12-21",
+          "localizedDescription": "iCube nightly #1551 · unsigned iOS build\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1551.ipa",
+          "size": 146460189,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1391",
           "date": "2026-12-19",
           "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.\n\nUpstream source: https://provenance-emu.com/apps.json",
@@ -5149,6 +5221,15 @@
     {
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "versions": [
+        {
+          "version": "0.9.80",
+          "buildVersion": "143",
+          "date": "2026-12-20",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.80\n\nWindows let you keep several folders open and switch between them. Thumbnails load more reliably. SQLite databases now keep their -wal when you copy, delete, import or restore them, so rows don't go missing. Counts read correctly in every language. This version also has many smaller fixes from a full code review.\n\n## New\n\n- **Windows (#121):** keep several places open at once, like windows in Filza or tabs in Safari.\n  - **Opening:** touch and hold a folder, a container on Home, a Favorite or an app's container in Apps, and choose **Open in New Window**. Or tap **+** in the switcher to copy the window you're in, with all its tabs.\n  - **Switching:** the **Windows** button, always at the top left, shows how many windows are open. Tap it on any tab to see a card for each window, with a preview of where you left it, then tap one to switch.\n  - **Each window has its own tabs:** Home, Apps, Clean and Backups. A window remembers the tab you were on and what you opened in each one, so one window can be in Cache Cleaner while another is in an app's folder.\n  - **Closing:** use **×** on a card, or **Close Other Windows** in the ••• menu. Closing the last window takes you back to Home.\n  - **Limit:** up to 12 windows.\n  - **Restore Windows:** turn it on in Settings to get every window back after a relaunch. If a folder is gone, its window opens at the nearest folder that's still there. When it's off, only the window in front comes back, if **Reopen Last Folder** is on. After the update, the folder **Reopen Last Folder** remembered opens in the first window.\n  - **Language and text size:** places like App Data and App Backups are named in the language you use now, even in windows saved before you changed it. The window cards follow your text size.\n  - **Unsaved changes:** a window with unsaved changes asks before it closes.\n  - **Availability:** windows are in the new design only.\n- **Favorites order (#123):** tap **Edit** in the Favorites list, or **Edit Order…** in the Favorites ••• menu on Home, and drag a Favorite to its place.\n- **Plural forms:** item counts, selections, Delete, Move and Copy questions and app counts use the correct plural in 32 languages, following the language picked in WQ Files. English no longer says \"1 keys\".\n\n## Improved\n\n- **Thumbnails (#118):**\n  - Pictures just below the first screen often stayed blank although their thumbnail was ready; they now appear as they scroll in.\n  - A file that couldn't be read once is tried again instead of staying without a thumbnail.\n  - A video whose frame can't be made gives up after 8 seconds.\n- **Search:** Stop and the Search Limit take effect inside very large folders. A new search cancels the one under way, and results are sorted without freezing the screen.\n- **SQLite viewer:**\n  - Large tables and long text values open faster and use less memory. **Show Whole Value** reads a long value in full.\n  - **Stop** and leaving the screen end a slow query, and a stopped page keeps the rows already shown.\n- **Faster in large folders:** sorting, filters, thumbnails and App Store icon caches all do less work.\n- **App Store requests:** they no longer wait forever and are cancelled when you change your search in the icon picker.\n\n## Fixed\n\n- **Minimal theme:** Favorites are rows like \n\n…",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.80/WQFiles.ipa",
+          "size": 4250537,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.75",
           "buildVersion": "141",
