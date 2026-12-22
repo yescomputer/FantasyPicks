@@ -1102,6 +1102,15 @@
       "bundleIdentifier": "com.example.kazumi",
       "versions": [
         {
+          "version": "2.5.1",
+          "buildVersion": "20501",
+          "date": "2026-12-21",
+          "localizedDescription": "- 为低功耗设备新增仅锐化超分辨率支持 (@StevenKxy)\r\n- 新增超分辨率着色器缓存支持 (@Predidit)\r\n- 改善 webdav 兼容性 (#2952) (@billet-doux-j)\r\n- 修复部分 Linux 设备上视频解析器可能导致主线程冻结的问题 (#2964) (@lhfchym)\r\n- 优化 macOS/iOS 播放器性能 (@tanyaoting)\n\nUpstream release: https://github.com/Predidit/Kazumi/releases/tag/2.5.1",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.1/Kazumi_ios_2.5.1_no_sign.ipa",
+          "size": 31561544,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.5.0",
           "buildVersion": "20500",
           "date": "2026-12-13",
@@ -3028,6 +3037,15 @@
       "bundleIdentifier": "me.rrmm.douduo",
       "versions": [
         {
+          "version": "3.1.1",
+          "buildVersion": "160",
+          "date": "2026-12-21",
+          "localizedDescription": "# DouDuo 3.1.1\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 胶囊大小可调：设置 → 胶囊 → 胶囊大小，点进去回到首页，屏幕中间出滑块，拖动时右侧按钮列和导航胶囊实时变大变小；没调过时折叠屏展开会自动放大一些\n- 私信：进聊天马上就能打字，点发送后消息立刻上屏，后台等私信连上再发出，不用再盯着「输入框连接中」干等\n\n## 修复\n- 秒开：打开 App 时偶尔又要转圈加载，现在 Wi-Fi 下会提前留好几条短视频，冷启动直接开播（省流量模式下也保留）\n- 私信：发送一条后键盘不再自动收起，可以连续发\n- 关注：在视频页点关注成功后，头像旁的加号立刻变成对勾\n- 「我的」：从菜单点「我的」不再跳到信息页\n- 转发面板：窄屏上分享按钮不再被截断，放不下时自动缩小\n- 概念模式：从作者主页点开的视频，右侧按钮不再压住时间和电量\n- 评论：在作者主页、搜索等列表里打开的视频，评论里点头像能进作者主页\n- 灵动岛：偶尔出现横跨整屏的空胶囊圈\n\n## 优化\n- 清理了一批用不到的旧代码，安装包更精简\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。作者抖音 [抖音 · 無為（抖音号 102071606）](https://www.douyin.com/user/MS4wLjABAAAAngpQC5c8sepqe-05JX9zV8agpTy34e9rOeLOLUGIWZQ)。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n\nUpstream release: https://github.com/81199000/DouDuo/releases/tag/v3.1.1",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa",
+          "size": 24542189,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "3.1.0",
           "buildVersion": "159",
           "date": "2026-12-20",
@@ -3222,6 +3240,15 @@
       "bundleIdentifier": "app.cogwheel.conduit",
       "versions": [
         {
+          "version": "4.3.5",
+          "buildVersion": "160",
+          "date": "2026-12-21",
+          "localizedDescription": "## Highlights\r\n\r\n- **Inbuilt Tailscale.** Conduit can run its own Tailscale node, so servers on your tailnet are reachable without the Tailscale app and without taking the phone's one VPN slot. It's off until you turn it on in Settings › Tailscale.\r\n- **Open WebUI 0.14.1, 0.14.2 and 0.14.3** are supported. On 0.14.2 and later, a password or LDAP sign-in no longer ends after 15 minutes, and single sign-on, trusted-header and sign-in-proxy sign-ins work again through the server's own sign-in page.\r\n- **Waiting for You.** A chat stopped on an approval, a question or a form alerts you after ten seconds, on every backend that can stop for you. Hermes pushes it while Conduit is closed.\r\n- **More from Open WebUI's push:** scheduled tasks that finish or fail, calendar events while the app is closed, and replies and mentions in channel threads. These need Conduit Push 1.5.1.\r\n- **The chat list is grouped by date**, and a run of thinking, searches and tool calls folds into one group, as in Open WebUI 0.14. Charts from Open WebUI's visualization tool are drawn in the answer.\r\n\r\n## Inbuilt Tailscale\r\n\r\n- Settings › Tailscale on iOS and Android turns on an embedded `tsnet` node. Sign in through the browser or with an auth key, or set a Headscale server in Control server URL. The server forms gain **Pick from Tailscale**. (#1485)\r\n- Each Open WebUI server, Direct connection and Hermes connection has a **Tailscale routing** choice: Automatic (`*.ts.net`, `100.64.0.0/10` and tailnet devices go through Tailscale), Always, or Direct only. LibreChat follows Automatic. Apple's models make no connection of their own, so there is nothing to route. (#1485)\r\n- A server set to **Always** is never contacted over the ordinary network. While Tailscale isn't connected, a request to it is refused before any connection opens or its name is looked up; at launch, a request waits up to ten seconds for Tailscale first. An address saved both as Always and as Direct only counts as Always, and a host matches however it is written (short IPv4 such as `10.1`, IPv6 forms, punycode). (#1862, #1887, #1888, #1891)\r\n- Each refusal says why: \"This server is set to always use Tailscale, and Tailscale isn't connected.\" That covers replies on every backend, sign-in, the add-server checks, and queued answers, which no longer say they're waiting for the server to be reachable. (#1874, #1875, #1910, #1914)\r\n- Messages and edits held for Tailscale go out when it connects, including for an account that wasn't open at the time. A read refused for Tailscale is tried again as soon as the server's setting lets it through. (#1893, #1899)\r\n- Sign-in pages (single sign-on, sign-in proxy, LibreChat single sign-on, the Hermes dashboard) and terminal port previews go through the node too, and wait for the Always rule at start-up and while a server is being added. (#1485, #1905)\r\n- **Privacy.** When on, the node talks only to the coordination server (Tailscale's, or your Headscale), your tailnet's devices and the relays that server lists. It is built with Tailscale's log uploads compiled out and keeps its keys in platform secure storage. The privacy policy says the same. (#1485)\r\n- Tailscale opened from a server address screen is the same page as in Settings. A sign-out that can't finish leaves Tailscale off, with Sign out still offered. A build made without Go still builds, and Settings › Tailscale says inbuilt Tailscale isn't included. (#1485, #1507, #1602)\r\n\r\n## Open WebUI 0.14.1 to 0.14.3\r\n\r\n- 0.14.1, 0.14.2 and 0.14.3 connect without a compatibility notice. (#1859, #1926)\r\n- **Staying signed in on 0.14.2 and later.** The server now gives an app's password sign-in a 15-minute token with nothing to renew it, so Conduit was signed out a quarter of an hour later, and at once on a server upgraded from 0.14.1. A password or LDAP sign-in now opens a session the app renews (`POST /api/v1/auths/s\n\n…",
+          "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.3.5/conduit.ipa",
+          "size": 59348952,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "4.3.1",
           "buildVersion": "155",
           "date": "2026-11-11",
@@ -3349,6 +3376,15 @@
     {
       "bundleIdentifier": "app.getopencode.mobile",
       "versions": [
+        {
+          "version": "1.0.209",
+          "buildVersion": "209",
+          "date": "2026-12-21",
+          "localizedDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.208...v1.0.209\n\nUpstream release: https://github.com/alvarolorentedev/opencode-mobile/releases/tag/v1.0.209",
+          "downloadURL": "https://github.com/alvarolorentedev/opencode-mobile/releases/download/v1.0.209/opencode-mobile.ipa",
+          "size": 59441054,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.0.205",
           "buildVersion": "205",
@@ -3868,6 +3904,15 @@
     {
       "bundleIdentifier": "app.airhand.ios",
       "versions": [
+        {
+          "version": "0.5.7",
+          "buildVersion": "1",
+          "date": "2026-12-21",
+          "localizedDescription": "## Upgrade notes\n\n- **Using RIV? Update the host and controller together.** RIV v0.1.2 changes how the two ends agree on a video codec. If they share no video codec, the desktop now stays available in lossless-only mode. Fast motion may use more bandwidth and run at a lower frame rate. [Details](https://github.com/sqlpxc/airhand/pull/371)\n- **Self-hosting?** To see which saved devices are online, update the relay and your controllers, including the web console service if you use it. No database migration or new ports are needed. [Details](https://github.com/sqlpxc/airhand/pull/372)\n\n## Downloads\n\n| Platform | File |\n|---|---|\n| Windows 10 / 11 (x64) | [Airhand_0.5.7_windows-x64-setup.exe](https://github.com/sqlpxc/airhand/releases/download/v0.5.7/Airhand_0.5.7_windows-x64-setup.exe) |\n| macOS 13+ (Apple silicon) | [Airhand_0.5.7_macos-arm64.dmg](https://github.com/sqlpxc/airhand/releases/download/v0.5.7/Airhand_0.5.7_macos-arm64.dmg) |\n| macOS 13+ (Intel) | [Airhand_0.5.7_macos-x64.dmg](https://github.com/sqlpxc/airhand/releases/download/v0.5.7/Airhand_0.5.7_macos-x64.dmg) |\n| Linux x64 (Debian 12+ / Ubuntu 24.04+) | [Airhand_0.5.7_linux-x64.deb](https://github.com/sqlpxc/airhand/releases/download/v0.5.7/Airhand_0.5.7_linux-x64.deb) |\n| Linux arm64 (Debian 12+ / Ubuntu 24.04+) | [Airhand_0.5.7_linux-arm64.deb](https://github.com/sqlpxc/airhand/releases/download/v0.5.7/Airhand_0.5.7_linux-arm64.deb) |\n| Android 7+ (phones, tablets, Android TV / Google TV) | [Airhand_0.5.7_android.apk](https://github.com/sqlpxc/airhand/releases/download/v0.5.7/Airhand_0.5.7_android.apk) |\n| iOS / iPadOS 17+ (unsigned) | [Airhand_0.5.7_ios-unsigned.ipa](https://github.com/sqlpxc/airhand/releases/download/v0.5.7/Airhand_0.5.7_ios-unsigned.ipa) |\n| Relay server, Linux x64 | [airhand-server_0.5.7_linux-x64.tar.gz](https://github.com/sqlpxc/airhand/releases/download/v0.5.7/airhand-server_0.5.7_linux-x64.tar.gz) |\n| Relay server, Linux arm64 | [airhand-server_0.5.7_linux-arm64.tar.gz](https://github.com/sqlpxc/airhand/releases/download/v0.5.7/airhand-server_0.5.7_linux-arm64.tar.gz) |\n| Relay server, Windows x64 | [airhand-server_0.5.7_windows-x64.zip](https://github.com/sqlpxc/airhand/releases/download/v0.5.7/airhand-server_0.5.7_windows-x64.zip) |\n\n- **macOS**: ad-hoc signed, not notarized, so macOS refuses to open it (\"damaged\" / \"can't be verified\"). After dragging Airhand into Applications, run this once in Terminal: `xattr -dr com.apple.quarantine /Applications/Airhand.app`\n- **Android TV / Google TV**: the same APK; sideload it (e.g. `adb install`) and it shows up in the TV's launcher. View only, operated entirely with the remote\n- **Linux**: `sudo apt install ./Airhand_0.5.7_linux-x64.deb` (pulls in the tray, audio and GStreamer dependencies)\n- **iOS**: the IPA has no real signature; re-sign it (Sideloadly, AltStore or your own certificate) before installing\n- **Relay server**: keeps its certificate and database in `data/` next to the program; see [Deployment](https://github.com/sqlpxc/airhand/blob/v0.5.7/docs/deploy.md#relay-server). The Linux builds need glibc 2.31+\n- Checksums: [SHA256SUMS.txt](https://github.com/sqlpxc/airhand/releases/download/v0.5.7/SHA256SUMS.txt)\n\n## Docker images\n\nlinux/amd64 and linux/arm64. Stable releases also update the `latest` tag.\n\n| | Image |\n|---|---|\n| Relay server | `ghcr.io/sqlpxc/airhand-server:0.5.7` |\n| Web console | `ghcr.io/sqlpxc/airhand-web:0.5.7` |\n\nThe repository's `docker-compose.yml` and `web/docker-compose.yml` use these images: upgrade with `docker compose pull && docker compose up -d` (back up the relay's `data/` first). See [Deployment → Images and upgrades](https://github.com/sqlpxc/airhand/blob/v0.5.7/docs/deploy.md#images-and-upgrades).\n\n\n\n## What's Changed\n* feat(video): upgrade RIV to v0.1.1 and negotiate AV1 and HEVC on NVENC by @sqlpxc in https://github.com/sqlpxc/airhand/pull/370\n* fea\n\n…",
+          "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.5.7/Airhand_0.5.7_ios-unsigned.ipa",
+          "size": 7887721,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.5.5",
           "buildVersion": "1",
@@ -4568,6 +4613,15 @@
       "bundleIdentifier": "io.s2arm.games",
       "versions": [
         {
+          "version": "0.8.4",
+          "buildVersion": "1",
+          "date": "2026-12-21",
+          "localizedDescription": "# S2Arm v0.8.4\n\n这一版主要是修复和体验改进：安卓可以两只手柄分给两个玩家、导入金手指 zip 和其他工具的存档；iPhone / iPad 显存紧张时停住的情况减少；电脑端出包的报错更清楚，Windows 出 iPhone 包的几处缺漏补上了。\n*This release is mostly fixes and quality-of-life improvements: on Android you can give two controllers to two players and import cheat zips and saves from other tools; iPhone / iPad freezes when graphics memory runs low happen less often; build errors on desktop are clearer, and several gaps in iPhone builds made on Windows are fixed.*\n\n## 升级须知\n\n- **Windows 上出过 iPhone / iPad 包、而游戏文件夹名或 Windows 用户名里有空格、中文或全角字符的**：旧版出的包少编了一步随包画面管线，第一次遇到的画面会卡一下。用 0.8.4 重新出一次包就能补上；出包时间会相应变长，首次进游戏的卡顿会减少。只更新 App 补不上。\n  *If you built iPhone / iPad packages on Windows and the game's folder name or your Windows user name contains spaces, Chinese or full-width characters: earlier versions left out the bundled graphics pipelines, so scenes stutter briefly the first time they appear. Building the package again with 0.8.4 adds them; the build takes longer, and there is less stutter the first time you play. Updating the app alone doesn't add them.*\n- **更新里新加了子程序的游戏**：旧版出包时这类子程序没解出来，游戏要切过去时会找不到。用 0.8.4 重新出一次包。\n  *Games whose update adds an extra program: earlier versions didn't extract that program, so the game couldn't find it when switching to it. Build the package again with 0.8.4.*\n- **Mac / Linux：Apple ID 登录**：升级到 0.8.4 后，如果登录时提示「登录已过期 / 会话已过期」，请完整重新登录一次——点「登录 Apple ID / 换一个 Apple ID」，输入邮箱、密码并完成苹果设备上的双重认证验证码，不要只点「续签」。这是正常的：之前连不上服务器（503）挡住了重新登录，0.8.4 修好后这一步就能走通。\n  *Mac / Linux, Apple ID sign-in: after updating to 0.8.4, if you're told your login or session has expired when signing in, do a full re-login — tap \"Sign in with Apple ID\" / \"Switch Apple ID\", enter your email and password, and complete two-factor verification on your Apple device — rather than only tapping \"Renew\". This is expected: the server-connection error (503) that previously blocked re-login is fixed in 0.8.4, so this step will now go through.*\n- **Mac / Linux**：如果更新到 0.8.4 后登录还是不成，请不要连续快速重试（苹果会对频繁请求临时限流，越点反而越久）；隔一会儿（大约 1~2 小时）再登一次，还不行就导出诊断发给我们，看具体卡在哪一步。\n  *Mac / Linux: if sign-in still fails after updating to 0.8.4, don't retry rapidly in a row: Apple temporarily rate-limits frequent attempts, so repeated tapping only makes it worse. Wait a while (about 1-2 hours) and try once more; if it still fails, export a diagnostic and send it to us so we can see exactly where it stops.*\n- **Windows：Apple ID 登录被拒（503）这次还没修好**，修复跟下一版；在那之前请用手动办法：在 `%APPDATA%\\PlumeImpactor\\` 里新建文件 `anisette-v3-url`（没有扩展名），内容写一行 `https://ani.sidestore.io`，然后重新登录。\n  *Windows: Apple ID sign-in being rejected (503) is not fixed in this release yet; the fix is coming in the next version. Until then, use the manual workaround: in `%APPDATA%\\PlumeImpactor\\` create a file named `anisette-v3-url` (no extension) containing the single line `https://ani.sidestore.io`, then sign in again.*\n\n## 新功能\n\n### 安卓\n\n- 两只手柄各当一个玩家：先按键的当 1P、第二只当 2P；也可以在游戏内齿轮菜单的「分配玩家…」里手动指定，或恢复自动（#3180）。\n  *Two controllers, two players: the first one you press a button on is 1P, the second is 2P. You can also assign them yourself under \"Assign players…\" in the in-game gear menu, or go back to automatic (#3180).*\n- 金手指可以直接导入 zip 包，会自动解出里面的 txt（含中文标题）（#3034）。\n  *Cheats can be imported straight from a zip; the txt files inside are extracted automatically, including Chinese titles (#3034).*\n- 可以导入其他模拟器或工具导出的存档（#3268）。\n  *Saves exported from other emulators or tools can be imported (#3268).*\n- 性能浮层可以分别关掉帧数、内存、温度（#3252）。\n  *The performance overlay can hide frame rate, memory and temperature separately (#3252).*\n- 触屏按键可以单独选中一个键，分别调大小、不透明度或隐藏（和 iOS 一样）。\n  *On-screen controls: select a single button to change its size and opacity or hide it, as on iOS.*\n- 触控层新增固定扇形轮盘、按键微震动、纯滑屏摇杆等模式。\n  *New touch modes: a fixed fan-shaped wheel, light vibration on button press, and a swipe-only stick.*\n- 游戏库加了「帧率」开关，社区帧率补丁可以自己开关（#3176）。\n  *A \"Frame rate\" swi\n\n…",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.4/S2Arm.ipa",
+          "size": 76234273,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.8.3",
           "buildVersion": "1",
           "date": "2026-12-14",
@@ -4862,6 +4916,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iCube",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1576",
+          "date": "2026-12-22",
+          "localizedDescription": "iCube nightly #1576 · unsigned iOS build\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1576.ipa",
+          "size": 146570543,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1551",
