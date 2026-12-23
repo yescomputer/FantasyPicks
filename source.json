@@ -781,6 +781,15 @@
       "bundleIdentifier": "com.minh-ton.Reynard",
       "versions": [
         {
+          "version": "0.26.0",
+          "buildVersion": "a61e151",
+          "date": "2026-12-23",
+          "localizedDescription": "## Changes\r\n\r\n**Full Changelog**: https://github.com/minh-ton/reynard-browser/compare/0.25.0...0.26.0\r\n\r\n### New Features\r\n- You can now share any text to the browser from the share sheet, which opens it as a link or a search in a new tab.\r\n\r\n### Bug Fixes & Improvements\r\n- Significantly improved JIT performance on TXM-capable devices on iOS 26+ (by @maksym-chubatyuk).\r\n- The tab overview, tab bar, toolbar, and Homepage are now faster and smoother, with improved animations.\r\n- Swiping between pages and pulling to refresh are now easier.\r\n- Fixed an issue where pressing Enter or Backspace on a physical keyboard would sometimes register twice on some text editors.\r\n- Fixed an issue where saved passwords would sometimes not show up in autofill suggestions for email fields on login forms.\r\n- Fixed an issue where webpages would not fill the window when moved to a screen with a different scale (by @hcbarry).\r\n\r\n### Engine\r\nUpdated Gecko to [162.0.2](https://github.com/mozilla-firefox/firefox/commit/FIREFOX_162_0_2_RELEASE) (released Dec 21, 2026).\n\nUpstream release: https://github.com/minh-ton/reynard-browser/releases/tag/0.26.0",
+          "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.26.0/Reynard.ipa",
+          "size": 111340787,
+          "minOSVersion": "13.0"
+        },
+        {
           "version": "0.25.1",
           "buildVersion": "b23e5be",
           "date": "2026-12-15",
@@ -1491,6 +1500,15 @@
       "bundleIdentifier": "org.ppsspp.ppsspp",
       "versions": [
         {
+          "version": "20000.2.0",
+          "buildVersion": "20000.2.0",
+          "date": "2026-12-22",
+          "localizedDescription": "PPSSPP is a cross-platform PSP emulator. See the [release announcement](https://www.ppsspp.org/news/release-2.0/) for what's new, and the [downloads page](https://www.ppsspp.org/download/) for all platforms.\n\n\nUpstream release: https://github.com/hrydgard/ppsspp/releases/tag/v2.0.2",
+          "downloadURL": "https://github.com/hrydgard/ppsspp/releases/download/v2.0.2/PPSSPP-iOS-v2.0.2.ipa",
+          "size": 20556282,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "20000.1.0",
           "buildVersion": "20000.1.0",
           "date": "2026-12-16",
@@ -2184,6 +2202,15 @@
     {
       "bundleIdentifier": "com.github.cyrilpeng.veneranext",
       "versions": [
+        {
+          "version": "1.21.0",
+          "buildVersion": "260",
+          "date": "2026-12-22",
+          "localizedDescription": "## v1.21.0\n\n### 修复\n\n- 阅读时网络短暂中断，停在原页也能自动重试加载图片（#301）。\n- 浏览大型本地收藏夹时，后台更新封面不再让列表突然跳回顶部（#296）。\n- 修复切换封面或离开页面后，缩略图加载失败仍可能被误报为应用异常的问题。\n\n### 新增\n\n- 图片加载失败时，可点击单张图片重试，也可用阅读器顶栏的刷新按钮批量重试（#301）。\n- 漫画详情页新增「跨源搜索」，可以用书名在其他漫画源查找作品，也能修改关键词后再搜（#295）。\n- 单源搜索支持跨页多选，可把多页选中的漫画一起加入本地收藏夹。搜索结果和本地收藏都支持区间选择（#163、#283）。\n- WebDAV 漫画归档支持按文件名搜索和拖动滚动条快速定位，切换筛选时保留已勾选的文件（#279、#280）。\n- 漫画源可在自己的设置里提供工具页，展示账号、签到日历或线路测速结果（#222）。\n- 支持漫画源在评论中只遮住剧透文字。点击可逐处揭开，复制时未揭开的内容仍会被遮住（#300）。\n- 应用新增韩语，可跟随系统或在「设置 → 应用 → 语言」切换。官网和 README 也提供韩文版。\n\n### 改进\n\n- 优先加载正在阅读的图片，复用同一站点的连接，减少重复连接的等待。预加载默认 4 张、最多 20 张，可按漫画源或单本漫画调整（#301、#309）。\n- 「漫画源」页可直接管理排序，搜索首页、结果页和聚合搜索都沿用所选顺序（#297）。\n- 「上次阅读」按所在分组显示进度，不再把连载和单行本的章数加在一起（#285）。\n- 网络收藏可点击整行添加或移除漫画（#281）。\n- 从应用打开官网鸣谢名单时，页面跟随应用语言。官网可查看隐私政策和 Windows 代码签名政策。\n- Windows 安装程序和主程序显示一致的完整版本号。\n\n### Windows 安装提示\n\n本版 Windows 安装程序和主程序仍未签名。请从项目官网或 GitHub Releases 下载。\n\n## Windows\n\n[代码签名政策 / Code signing policy](https://cyrilpeng.github.io/Venera-Next/code-signing/)\n\n\nUpstream release: https://github.com/CyrilPeng/Venera-Next/releases/tag/v1.21.0",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.21.0/VeneraNext-ios-1.21.0%2B260.ipa",
+          "size": 22276471,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "1.20.2",
           "buildVersion": "259",
@@ -3036,6 +3063,15 @@
     {
       "bundleIdentifier": "me.rrmm.douduo",
       "versions": [
+        {
+          "version": "3.1.2",
+          "buildVersion": "161",
+          "date": "2026-12-22",
+          "localizedDescription": "# DouDuo 3.1.2\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 沉浸模式：从作者主页、搜索、分享点进去的视频也能进沉浸，双指手势同样可用\n- 直板机可以在沉浸播放时隐藏时间和电池，暂停后恢复：设置 → 进度与状态栏 → 沉浸时隐藏时间 / 电池，默认关闭\n\n## 修复\n- 播放：长视频划过去播几秒就卡住、长按两倍速容易卡住\n- 播放：偶尔画面停住只有声音，现在会自动恢复\n- 点赞：在推荐里点的赞，第一次打开「我的」后不再丢失同步\n- 概念模式：从作者主页点开的视频，右侧按钮和首页一样让开时间和电量那一列\n- 胶囊靠左时，分享面板不再超出屏幕\n- 评论：面板底部不再露出后面的视频\n\n## 优化\n- 设置里说明了胶囊大小、颜色和图标选项在哪种界面模式下出现\n- 关于页不再显示抖音号\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n\nUpstream release: https://github.com/81199000/DouDuo/releases/tag/v3.1.2",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.1.2/DouDuo-3.1.2-unsigned.ipa",
+          "size": 24562638,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "3.1.1",
           "buildVersion": "160",
@@ -4613,6 +4649,15 @@
       "bundleIdentifier": "io.s2arm.games",
       "versions": [
         {
+          "version": "0.8.5",
+          "buildVersion": "1",
+          "date": "2026-12-22",
+          "localizedDescription": "# S2Arm v0.8.5\n\n热修：修好 0.8.4 引入的六个问题——iPhone / iPad 上部分游戏运行中途闪退；安卓上部分手机每次进游戏都要重新准备画面、导致卡顿；安卓上部分游戏开场黑屏、进游戏后画面过曝；安卓上部分大型 3D 游戏整屏发白、雾和曝光不对；Windows 电脑端出安卓包、iPhone 包失败；电脑端同一款游戏第二次出包失败；另外修好安卓上部分 Switch 2 游戏开局报错、进不了游戏的问题。安卓更新 S2Arm App 即可，已经出好的游戏包不用重新出；电脑端更新 S2Arm 即可。iPhone / iPad：更新后请重新安装游戏到手机。\n*Hotfix for six problems introduced in 0.8.4: on iPhone / iPad some games crashed partway through play; on some Android phones the graphics had to be prepared again every time a game was started, causing stutter; on Android some games showed a black screen at the start and an over-exposed picture in game; on Android some large 3D games turned the whole screen white with fog and exposure shown incorrectly; packing an Android or iPhone package on Windows failed; packing the same game a second time on the computer failed; it also fixes some Switch 2 games on Android failing with an error at startup and never reaching the game. On Android just update the S2Arm app: game packages you already built do not need to be built again. On the computer just update S2Arm. On iPhone / iPad: after updating, reinstall the game to your phone.*\n\n## 修复\n\n- **安卓：部分游戏开场黑屏、进游戏后画面过曝（0.8.4 引入，#3130）**：读取着色器信息时会误用后台先记下的一条失败记录，相关画面算错。在一台骁龙 8 至尊版安卓手机上用同一个游戏包对比：0.8.4 开场黑屏、进游戏过曝；只换成这一版的 App，开场有画面、曝光正常。用 0.8.4 重新出包不能绕过。另有两份玩家诊断（天玑、骁龙机型各一台）出问题时的报错特征与此相同，原机没有复跑。iPhone / iPad / Mac 不走这段代码，不受影响。\n  *Android: black screen at the start and an over-exposed picture in game in some games (introduced in 0.8.4, #3130): when reading shader information the app could pick up a failure record left earlier by a background task, so the affected passes were computed wrong. Compared on a Snapdragon 8 Elite Android phone with the same game package: 0.8.4 showed a black start and an over-exposed picture in game; with only the app changed to this release, the start is drawn and the exposure is normal. Building the package again with 0.8.4 does not avoid it. Two more player diagnostics (one Dimensity and one Snapdragon device) show the same error signature; those devices were not re-tested. iPhone / iPad / Mac do not use this code and are not affected.*\n- **Windows：电脑端出安卓包、iPhone 包在「打包」一步失败（0.8.4 引入，#2896、#3403）**：报错 `module 'os' has no attribute 'pread'`。在 Windows 上实测：同一款游戏连续出三次安卓包都成功，之后再出一次 iPhone 包也成功。Mac / Linux 不受影响。\n  *Windows: packing an Android or iPhone package failed at the \"pack\" step (introduced in 0.8.4, #2896, #3403), with the error `module 'os' has no attribute 'pread'`. Tested on Windows: the same game was packed for Android three times in a row, all successful, and then packed for iPhone, also successful. Mac / Linux are not affected.*\n- **电脑端：同一款游戏第二次出包整单失败（0.8.4 引入）**：之前交付的 .img 被删掉、或共用的解包被清掉 / 重新解过以后，再出同一款，准备资源这一步报「RomFS 镜像软链失效」整单失败。现在会重建镜像接着出，只多一行黄色提示。在 Linux 和 Mac 上实测：删掉 .img 和解包后第二次出包，0.8.4 失败，这一版成功；Windows 上用这一版的安装包实测，同样成功。\n  *Computer: packing the same game a second time failed entirely (introduced in 0.8.4): after the previously delivered .img was deleted, or the shared extracted files were cleaned up or extracted again, packing the same game again failed at resource preparation with \"RomFS image link is invalid\". The image is now rebuilt and packing continues, with one extra yellow notice. Tested on Linux and Mac: with the .img and extracted files deleted, a second pack failed on 0.8.4 and succeeds on this release; tested on Windows with this release's package, it also succeeds.*\n\n\n- **安卓：部分 Switch 2 游戏开局报错、进不了游戏（#3401）**：高通、联发科芯片的手机上都出现过。更新 S2Arm App 即可，已经出好的游戏包不用重新出。iPhone / iPad / Mac 不受影响。安卓手机实测：一款 Switch 2 游戏开局不再报错，能正常进入游戏。\n  *Android: some Switch 2 games failed with an error at startup and never reached the game (#3401). Seen on phones with both Qualcomm and MediaTek chips. Update the S2Arm app; game packages you already built do not need to be built again. iPhone / iPad / Mac are not affected. Tested on an Android phone: a Switch 2 game no longer fails at startup and \n\n…",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.5/S2Arm.ipa",
+          "size": 76236687,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.8.4",
           "buildVersion": "1",
           "date": "2026-12-21",
@@ -4916,6 +4961,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iCube",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1609",
+          "date": "2026-12-23",
+          "localizedDescription": "iCube nightly #1609 · unsigned iOS build\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1609.ipa",
+          "size": 146677618,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1576",
@@ -5254,6 +5308,15 @@
       "bundleIdentifier": "com.huami.gestultx",
       "versions": [
         {
+          "version": "1.2.4",
+          "buildVersion": "12230121",
+          "date": "2026-12-22",
+          "localizedDescription": "English | [简体中文](https://github.com/huamidev/GestaltX/blob/v1.2.4/CHANGELOG_ZH-CN.md)\n\nBuild `12230121`.\n\n### Fixed\n\n- Fixed MobileGestalt token acquisition failing on iOS 27.3.1 after the App Group container path switches to another UUID.\n- Improved LiveContainer handling: safely supports an additional empty App Group on iOS 27.3+ while active and protected containers remain blocked.\n- Removed the ineffective legacy fallback after iOS 27.3+ race failures.\n\n\nUpstream release: https://github.com/huami1314/GestaltX/releases/tag/v1.2.4",
+          "downloadURL": "https://github.com/huami1314/GestaltX/releases/download/v1.2.4/GestaltX_1.2.4.ipa",
+          "size": 7142403,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.1.1",
           "buildVersion": "11140102",
           "date": "2026-11-13",
@@ -5284,6 +5347,15 @@
     {
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "versions": [
+        {
+          "version": "0.9.90",
+          "buildVersion": "144",
+          "date": "2026-12-22",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.90\n\nA pie chart shows what takes up the space in a folder. Importing a folder can merge into the one that's already there. You can search inside text files, use a more compact list, and open WebP pictures and animated GIFs. On iOS 27.2 and later, Library/Caches and Library/Preferences open again.\n\n## New\n\n- **Disk Usage (#133):** a pie chart of what takes up the space, in the ••• menu of every folder and of lists like App Data.\n  - Tap a slice or a row to go deeper. Small items are grouped as **Other**.\n  - A progress bar shows which folder is being measured. Percentages appear when it's done.\n  - Touch and hold a row and choose **Show in Folder** to delete, move or share the item.\n- **Merge folders on import (#132):** when a folder with the same name is already there, **Import Folder** now asks. Before, it always imported a second folder, like \"Documents 2\".\n  - **Merge and Replace** adds the new files and replaces those with the same name. Files that are only on the device stay.\n  - Replaced files are backed up first, together in one backup.\n  - The import is checked before anything changes. If a file fails later, everything is put back as it was.\n  - A SQLite database is replaced as a whole, so rows from the old one can't end up in the new one.\n  - Close the app that uses the files first.\n- **Search in text files (#126):** tap the magnifying glass in the text viewer. On iOS 16 and later it uses the iOS find bar, with previous and next.\n- **Compact List (#127):** a third folder view in the ••• menu, with one line per item and the size on the right, so about twice as many fit on the screen. Sorted by date, it shows the date instead.\n- **Swipe right to rename (#127)** in folders.\n\n## Improved\n\n- **Pictures (#129):** WebP, TIFF, BMP, ICO and every other picture format iOS can read now open directly as a picture. Many of them opened in the hex viewer before.\n- **Animated pictures (#129):** GIF, WebP and PNG animations play instead of showing only the first frame.\n- **Wi-Fi Sharing uploads:**\n  - The page checks before sending whether the file fits and may be uploaded, so a large upload isn't refused only at the end.\n  - When an upload fails, the page shows the real reason.\n  - If you leave WQ Files during an upload, it gets the extra time iOS allows to finish. For large files, keep WQ Files on screen.\n- **Apps list:** the background shows through the rows, as in folders.\n- **App Store Icons:** the text in Settings explains better why some app icons are missing.\n\n## Fixed\n\n- **iOS 27.2 and later with hotd0g (#101):** folders in /var/mobile/Library that iOS stopped opening on their own, such as Caches and Preferences, open again. A few files there stay read-only, for example com.apple.springboard.plist.\n- **Switching between List and Icons (#128)** no longer leaves both views on top of each other.\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Credit\n\nh6646163 asked for the disk usage chart ([#133](https://github.com/kolbicz/WQFiles/issues/133)). whatthesigmafeinfin asked to replace files on import ([#132](https://github.com/kolbicz/WQFiles/issues/132)). heinekenpsx asked for search in text files ([#126](https://github.com/kolbicz/WQFiles/issues/126)). yakknn asked for a view closer to Filza ([#127](https://git\n\n…",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.90/WQFiles.ipa",
+          "size": 4304521,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.80",
           "buildVersion": "143",
