@@ -1909,11 +1909,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "114",
-          "date": "2026-12-13",
-          "localizedDescription": "* Expose Darwin notifications to swiplets and support jailbroken iOS 16.4 in the builder\n* Fix missed taps on switches on jailbroken iOS\n* Retry accessibility reads while apps start on jailbroken iOS\n* Fix stale foreground app tracking after process termination on iOS\n* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with event-driven notifications\n* Fix sideload setup opening Settings after the Always location alert\n* Stream discovered devices into the CLI device picker\n* Request Always location access for the background service\n* Fix pairing, language updates and container SQLite in the driver\n* Fix cellular data being detected on Wi-Fi\n* Fix wrong and unsourced claims in comments\n* Fix the inner display of iPhone Duo being ignored\n* Translate the CLI with i18next\n* Enable strict type checking for the CLI and the dev tools\n* Add contexts to the CLI translations\n* Rework the swipt-driver interface and add API tokens to swipt driver\n* Fix the driver build tool ignoring unpack opti\n\n…",
+          "buildVersion": "115",
+          "date": "2026-12-25",
+          "localizedDescription": "* Fix iOS and macOS builds canceled for lack of GitHub runners\n* Fix iOS builds depending on runners with Xcode 27 preinstalled\n* Fix nightly being published after canceled builds\n* Fix app names not following the device language on iOS\n* Remove the pairing code from in-app pairing and fix Settings merging Swipt with other paired hosts\n* Add pairing with iPhone and iPad over the local network to the CLI\n* Add direct lockdown connections using the LDProbe technique\n* Fix taps on elements that replaced the target on iOS\n* Fix stale screen geometry after rotation and folding on iOS\n* Fix notification and resource usage watches stopping after reconnection on iOS\n* Expose Darwin notifications to swiplets and support jailbroken iOS 16.4 in the builder\n* Fix missed taps on switches on jailbroken iOS\n* Retry accessibility reads while apps start on jailbroken iOS\n* Fix stale foreground app tracking after process termination on iOS\n* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with even\n\n…",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 65666672,
+          "size": 65582438,
           "minOSVersion": "16.4"
         }
       ],
@@ -2294,6 +2294,15 @@
     {
       "bundleIdentifier": "com.epiboly.legado",
       "versions": [
+        {
+          "version": "0.1.29",
+          "buildVersion": "44",
+          "date": "2026-12-25",
+          "localizedDescription": "小浣熊阅读 0.1.29（构建 44），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 优化书源解析与大列表流畅度：规则表达式、JSONPath 与 CSS 选择器新增有界 LRU 缓存，同页多字段提取复用线程亲和的已解析 HTML/XPath 文档，将正文/评论/HTTP 朗读请求构建与登录检测中的同步 JS 移出 Swift 协作线程池，复用共享网络传输配置；发现页与书源管理共用预计算索引及查询缓存，改善海量书源场景下的列表响应速度。\n- 升级换源交互并新增失效书源自动切源：换源页展示当前来源状态、实时探测进度与候选响应延迟标签，支持按书源名/分组/最新章筛选、按响应速度排序、同作者过滤、按分组探测及长按候选项快捷置顶、编辑、停用或删除书源；阅读设置新增「书源失效时自动切换可用源」（默认开启），原书源已停用、被删或目录不可读时自动匹配健康同名源并对齐章节进度。\n- 新增后台悬浮听书与边听边自由浏览：退出阅读页后朗读可在后台继续并自动跨章续播，底栏上方浮现带封面缩略图与快捷控制的迷你听书条，点击随时回到当前听书章节；听书期间在阅读页内手动翻页或滚动浏览时不再强制拉回，底部弹出「回到朗读处」与「从此处续播」双键定位条。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 SHA256SUMS 校验文件。已完成 913 项核心与模型测试及 iOS 15 模拟器构建回归，尚未验证真机安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。\n\nUpstream release: https://github.com/Aminark/legado-ios/releases/tag/v0.1.29",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.29/legado-ios-v0.1.29-build44-unsigned.ipa",
+          "size": 33499879,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.1.27",
           "buildVersion": "42",
@@ -2836,6 +2845,15 @@
       "bundleIdentifier": "com.zarz.mornye",
       "versions": [
         {
+          "version": "5.6.0",
+          "buildVersion": "184",
+          "date": "2026-12-24",
+          "localizedDescription": "## What's New\n\n### Added\n\n- **A new look for the Material style**: The Material style has been redrawn for phones, tablets and computers so that pages are less crowded. Songs, settings and actions sit in grouped boxes, the navigation bar and the mini player float over the page, the top bars let the page show through, and the colors still follow your theme. The Mornye style and Android TV keep their look.\n- **Settings you can read at a glance**: In the Material style, long Settings pages are split into shorter parts with named groups, and many options show a small drawing or a live preview of what they change.\n- **Find a song inside a playlist or folder**: An opened playlist, Loved, Wishlist or Library folder can now be searched by title, artist or album. On a phone, choose *Find in this list* in the page's *More* menu, or tap the search button in a folder; on a computer, type in the short field in the toolbar. A song you play from the results carries on through the whole list, not only the matches.\n- **Copy your music to a portable player**: *Transfer to device*, on a playlist, a Library folder or a selection of songs, copies your downloaded songs to a folder on a music player or an SD card, on Android and on a computer. Songs are sorted into folders by artist and album, files already there are skipped, and your originals stay where they are. You can choose the audio format, save the playlist as an M3U8 file, and pick *Rockbox* for shorter paths and a cover image in each album folder.\n- **App icon in your color**: On Android and iOS, *Settings > Appearance* has an *App icon* choice with the Mornye mark in several colors. *Match the app color* picks the icon closest to the app's color. The icon changes once you leave the app.\n- **Choose the buttons shown while selecting songs**: In the Material style, *Settings > Appearance > Buttons when selecting* lets you drag the actions you use most into the bar that appears when you select songs. The others stay under *More*.\n- **More for the mouse and keyboard in the Material style**: On a computer, the Library and the Store have a short search field in the toolbar, Ctrl or Cmd with the wheel sizes the Library's cover grid, songs in Up Next have a right-click menu, the arrow keys move the selection in the song table, and Tab moves between the page, the player bar and the sidebar.\n- **More room for artwork and lyrics** in a resizable borderless window. Now Playing hides the title bar by default. Move the pointer to the top edge to bring back the window controls without shifting the lyrics. In *Settings > Appearance*, you can also hide the bar everywhere or keep it visible.\n- **Move the music between your devices**: Under *Devices*, your phone lists the other phones connected to the same computer, or to a phone you share, and shows which one plays. Choose one and the music moves there; if it cannot, the music keeps playing and Mornye says why. Each phone decides with *Let other phones move the music*. It starts on with a computer and off with a shared phone. Every phone needs this version.\n- **The player widget's earlier look on Android**: In the widget's settings, *Layout* now offers *Classic* beside *Detailed*. Classic draws the widget the way it looked before 5.5.5, with the cover, title and controls and without the progress line, times or the extras of the largest size. Style and Transparency still apply. Widgets you already placed keep their look until you choose Classic. The preview in the settings now shows the widget at the size it has on your home screen, since the two layouts differ most in small and large sizes, and a line under Layout says what the chosen one does.\n- **Choose what each paired device may do**: In Mornye Link on your computer, click a paired phone or Subsonic app to see what it may do there: control the player, browse the Library, play songs, copy songs, sync playl\n\n…",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.0/Mornye-v5.6.0-ios-unsigned.ipa",
+          "size": 41835656,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "5.5.5",
           "buildVersion": "183",
           "date": "2026-12-18",
@@ -3108,6 +3126,15 @@
     {
       "bundleIdentifier": "me.rrmm.douduo",
       "versions": [
+        {
+          "version": "3.2.0",
+          "buildVersion": "162",
+          "date": "2026-12-24",
+          "localizedDescription": "# DouDuo 3.2.0\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 电视遥控器：手机控制整个电视，一键打开抖多 TV；能看到电视正在放哪条，可以点赞、收藏、转发\n- 安装到电视：同一个 Wi‑Fi 下，把抖多 TV、果多 TV 直接装进安卓电视或盒子\n- 电视桌面和电视壁纸：给电视装 Aerial 桌面（随时能恢复），把手机里的图片、视频或抖音链接设成电视壁纸\n- 壁纸广场：浏览大家分享的电视壁纸，一键传到电视，也能下载到相册；上传可匿名\n- 转发面板可以直接「设为电视壁纸」或「发到壁纸广场」\n- 视频弹幕显示官方表情，输入条加了表情面板\n\n## 优化\n- 设置归成几类，点进去再看；「更多」里加了壁纸广场入口\n\n## 修复\n- 登录被抖音作废时会提示重新登录\n- 概念模式：右侧按钮让开时间和电量，胶囊不会过大\n- 评论面板开合时，右侧按钮不再压在面板上\n\n## 使用前要知道\n- 安装到电视、电视桌面和壁纸，需要先在电视上打开 ADB 调试\n- 抖音链接类壁纸由手机直接向抖音读取，作者删除或设为私密后就看不了\n- 壁纸广场的内容可以举报，侵权举报会先隐藏再复核\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n\nUpstream release: https://github.com/81199000/DouDuo/releases/tag/v3.2.0",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.2.0/DouDuo-3.2.0-unsigned.ipa",
+          "size": 25280361,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "3.1.2",
           "buildVersion": "161",
@@ -4223,6 +4250,15 @@
       "bundleIdentifier": "org.zhaohe.MiniWatts",
       "versions": [
         {
+          "version": "1.8.0",
+          "buildVersion": "30",
+          "date": "2026-12-25",
+          "localizedDescription": "Unsigned build — sign it with your own Apple ID before installing.\nhttps://github.com/ResistanceTo/MiniWatts#install\n\n## 新功能\n\n- **电池档案。** 历史 → 电池档案 可以导入 iOS 自己生成的分析日志（`Analytics-…`），查看循环次数、满充容量、最大容量、电芯内阻和每日电量区间，还能看趋势、导出 CSV。只在本机保存日期、时间和电池读数，不保存日志原文。日志需要先打开\"共享 iPhone 分析\"并至少等一天才会有，步骤写在页面里，部分设备可能没有。日志可以从系统分享菜单直接打开，也可以在页面里一次选多份导入。快捷指令里也多了\"导入电池日志\"操作。\n- **识别 AVS 可调电压。** 适配器页能认出 SPR AVS 档位，显示为范围（如 9–20 V × 3.00 A）并标明是推断；正在使用时，还会显示当前实际协商的电压和电流。iOS 没有给出电压的档位（多半是 PPS）现在也会列出来，不再隐藏。感谢 @JieHou3 提供 iPhone 18 Pro 的数据和实现。(#35, #36, #38)\n- **适配 iPhone Duo。** 内屏分成两栏，热力图画的是折叠屏的轮廓，灵动岛里的数值不再被截断。感谢 @rogercheng3 实现并在真机上测试。(#39)\n\n## 改进\n\n- 适配器页新增\"协议\"一行；\"协商档位\"改为显示实际协商的电压和电流，而不是菜单上限。\n- 设置 → 电池能量 可以采用根据最新日志满充容量估算的数值，不会自动修改。\n\n## 注意\n\n- 电池档案目前只用一台 iPhone Air（iOS 27）的真实日志验证过。其他机型如果导入失败，或者数值、日期看起来不对，请反馈。\n- 档案按日志覆盖的那一天记录，通常比文件名里的日期早一天。系统分享菜单每次只会传来一份日志，多份请用页面里的“导入日志”。\n- AVS 的界面在合并时做过调整，调整后只在模拟器里看过。如果你有支持 AVS 的手机和充电器，欢迎确认显示是否正确。\n- iPhone Duo 有两块电池。有用户实测，传感器只覆盖其中一块，所以显示的充电功率会明显低于实际值，这一版还没有处理。\n\n---\n\n## New\n\n- **Battery archive.** History → Battery archive imports the analytics logs iOS writes itself (`Analytics-…`) and shows cycle count, full charge capacity, maximum capacity, cell resistance and the daily level range, with trends and CSV export. Only dates, times and battery readings are stored, on the device; the log itself is not kept. The logs only exist once Share iPhone Analytics is on and at least a day has passed — the page has the steps — and some devices may have none. A log can be opened straight from the share sheet, or several picked at once on the page. Shortcuts gains an Import Battery Logs action.\n- **AVS profiles are recognised.** The Adapter page tells an SPR AVS profile from a fixed one, shows it as a range (such as 9–20 V × 3.00 A) marked as inferred, and, while it is in use, shows the voltage and current actually agreed on. Profiles iOS lists without a voltage, most likely PPS, are now listed too instead of hidden. Thanks to @JieHou3 for the iPhone 18 Pro data and the implementation. (#35, #36, #38)\n- **iPhone Duo support.** Two columns on the inner screen, a foldable outline in the heat map, and a Dynamic Island reading that is no longer cut off. Thanks to @rogercheng3, who built it and tested it on a Duo. (#39)\n\n## Improvements\n\n- The Adapter page names the protocol, and \"Negotiated max\" shows the voltage and current actually agreed on rather than the top of the menu entry.\n- Settings → Battery energy can take an estimate from the full charge capacity in the latest log. It is never applied by itself.\n\n## Notes\n\n- The battery archive has been checked against real logs from one iPhone Air on iOS 27 only. If an import fails on another model, or a value or date looks wrong, please report it.\n- Days are dated by what the log covers, usually the day before the one in its filename. The share sheet passes on one log at a time; for several, use Import logs on the page.\n- The AVS display was reworked while merging, and since then has only been seen in the simulator. If you have a phone and charger that support AVS, please tell me whether it looks right.\n- The iPhone Duo has two batteries. A user's measurements show the sensors covering only one of them, so the charging power shown is well below the real figure. This release does not address that yet.\n\n## New Contributors\n\n- @rogercheng3 made their first contribution in https://github.com/ResistanceTo/MiniWatts/pull/39\n- @JieHou3 made their first contribution in https://github.com/ResistanceTo/MiniWatts/pull/38\n\n**Full Changelog**: https://github.com/ResistanceTo/MiniWatts/compare/v1.7.1...v1.8.0\n\n\nUpstream release: https://github.com/ResistanceTo/MiniWatts/releases/tag/v1.8.0",
+          "downloadURL": "https://github.com/ResistanceTo/MiniWatts/releases/download/v1.8.0/MiniWatts-unsigned.ipa",
+          "size": 3533319,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.7.1",
           "buildVersion": "23",
           "date": "2026-12-06",
@@ -4899,6 +4935,15 @@
       "bundleIdentifier": "eu.vcmi.vcmiclient",
       "versions": [
         {
+          "version": "1.8",
+          "buildVersion": "2026-12-23-319be55",
+          "date": "2026-12-24",
+          "localizedDescription": "Note: saved games from 1.7 release can be loaded in 1.8\r\n\r\n### Changelog\r\n- Player Changelog: [1.7.5 -> 1.8.0](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#175---180)\r\n- Full Changelog: https://github.com/vcmi/vcmi/compare/1.7.5..1.8.0\r\n\r\n### Additional builds\r\n<!-- - Android release will be available on Google Play shortly -->\r\n<!-- - Linux release will be available on Flathub shortly -->\r\n<!-- - Ubuntu release will be available on VCMI PPA shortly -->\r\n<!-- - Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi) -->\r\n<!-- - Linux release is available on [Flathub](https://flathub.org/apps/eu.vcmi.VCMI) -->\r\n<!-- - Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa) -->\r\n\r\n- Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi) and [F-Droid](https://f-droid.org/en/packages/is.xyz.vcmi/)\r\n- iOS release is available on [TestFlight](https://testflight.apple.com/join/pJWHSbmu) (AppStore version coming soon)\r\n- Linux release is available on [Flathub](https://flathub.org/apps/eu.vcmi.VCMI)\r\n- Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)\r\n- macOS release can be installed via Homebrew: `brew install --cask vcmi` (official) or `brew install --cask vcmi/vcmi/vcmi` (from our tap)\n\nUpstream release: https://github.com/vcmi/vcmi/releases/tag/1.8.0",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.8.0/VCMI-iOS.ipa",
+          "size": 33501373,
+          "minOSVersion": "12.0"
+        },
+        {
           "version": "1.7.5",
           "buildVersion": "2026-08-13-6901839",
           "date": "2026-08-15",
@@ -4968,6 +5013,15 @@
       "bundleIdentifier": "eu.pokemmo.client",
       "versions": [
         {
+          "version": "36321",
+          "buildVersion": "36321",
+          "date": "2026-12-25",
+          "localizedDescription": "Updated from https://pokemmo.com/altstore/\n\nUpstream source: https://pokemmo.com/altstore/",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36321",
+          "size": 138245026,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "35835",
           "buildVersion": "35835",
           "date": "2026-12-16",
@@ -5033,6 +5087,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iCube",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1667",
+          "date": "2026-12-25",
+          "localizedDescription": "iCube nightly #1667 · unsigned iOS build\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1667.ipa",
+          "size": 146253072,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1634",
@@ -5428,6 +5491,15 @@
     {
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "versions": [
+        {
+          "version": "0.9.92",
+          "buildVersion": "161",
+          "date": "2026-12-24",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and iOS 27 it needs a FileProvider carrier. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.92\n\nPictures and videos open in full screen, and you can zoom into pictures. Files and whole folders can go to the Files app without a ZIP. When you move a file with a very long name, Cancel stays within reach. The Apps list no longer flickers during a scan.\n\n## New\n\n- **Zoom for pictures (#140):** pinch or double-tap to zoom in, and drag to move around.\n- **Save to Files… (#143):** hands files and folders to the Files app as they are, without a ZIP. Choose a folder on the device, in iCloud Drive or on a connected drive.\n  - It's in the touch and hold menu, also in search results. To save several items at once, tap **Select** and then the Share button.\n  - The originals stay where they are, and files keep their date.\n  - Items that can't be read and links are left out. WQ Files tells you how many before you choose the folder.\n  - The items are copied into WQ Files first, so a large folder needs that much free space for a while.\n\n## Improved\n\n- **Pictures in full screen (#140):** pictures open without bars. Tap once to show the filename, Share and Open As, and tap again to hide them. Close with ✕, by pulling the picture down or by swiping from the left edge.\n- **Videos in full screen (#140):** videos open directly in full screen, and ✕ or a swipe down leads straight back to the folder. Pinching switches between fitting and filling the screen; the iOS video player can't zoom further. Audio files open as before.\n- **WQ Files in the Files app (#143):** it always appears there under On My iPhone. Before, it was missing until the first backup, because the Files app hides apps with an empty folder.\n- **Share Names and Share Paths** in a selection are now in the menu of the Share button, next to Save to Files….\n\n## Fixed\n\n- **Flickering Apps list:** the rows stay still while a scan runs, and only the progress line changes. Before, the text could get lighter and darker each time new icons arrived, mostly with **App Store Icons** on. Icons in the Cache Cleaner and in folders now appear without the flicker too.\n- **Cancel when moving (#141):** a very long filename no longer pushes Cancel and Move Here off the screen.\n- **Missing bottom bar (#128):** if the bar disappears on a start screen, it should come back after about a second. The cause isn't known yet. If you see it happen, please send the Log; the line starts with `bottom bar:`.\n\n## Translations\n\n- Everything new is translated in every language.\n\n## Credit\n\nBionicblood asked for picture zoom and full screen ([#140](https://github.com/kolbicz/WQFiles/issues/140)), and reported the covered Cancel button ([#141](https://github.com/kolbicz/WQFiles/issues/141)) and the missing bottom bar ([#128](https://github.com/kolbicz/WQFiles/issues/128)). i0ntempest asked for better integration with the Files app ([#143](https://github.com/kolbicz/WQFiles/issues/143)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.\n\n\nUpstream release: https://github.com/kolbicz/WQFiles/releases/tag/v0.9.92",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
+          "size": 4390961,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.91",
           "buildVersion": "160",
