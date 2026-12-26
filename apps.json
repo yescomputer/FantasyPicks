@@ -1057,6 +1057,25 @@
     }
   },
   {
+    "name": "ApexDrama",
+    "github": "Sxuan-Coder/open-apex-drama",
+    "assetRegex": "^ApexDrama-[0-9]+\\.[0-9]+\\.[0-9]+_ios_unsigned\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "Sxuan-Coder",
+    "subtitle": "第三方短剧客户端",
+    "description": "ApexDrama 是一款第三方短剧客户端，支持剧集浏览、播放、收藏和离线下载。需要 iOS 15.0 或更高版本。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/Sxuan-Coder/open-apex-drama/v1.10.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+    "category": "entertainment",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "用于连接同一 Wi-Fi 下的电视并进行投屏"
+      }
+    }
+  },
+  {
     "name": "Off Grid AI",
     "github": "off-grid-ai/OGAM",
     "assetRegex": "^OffgridMobile-.*\\.ipa$",

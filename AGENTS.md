@@ -51,6 +51,7 @@
 | LiLite | `liuliuya2333/LiLite` | `^LiLite-.*-unsigned\.ipa$` |
 | DouDuo | `81199000/DouDuo` | `^DouDuo-.*-unsigned\.ipa$` |
 | Opaline | `verback2308/Opaline` | `^Opaline_.*\.ipa$` |
+| ApexDrama | `Sxuan-Coder/open-apex-drama` | `^ApexDrama-[0-9]+\.[0-9]+\.[0-9]+_ios_unsigned\.ipa$` |
 | Off Grid AI | `off-grid-ai/OGAM` | `^OffgridMobile-.*\.ipa$` |
 | Conduit | `cogwheel0/conduit` | `^conduit\.ipa$` |
 | Poki | `JosssphZhou/poki` | `^Poki-.*\.ipa$` |

@@ -12,12 +12,12 @@ https://yescomputer.github.io/FantasyPicks/source.json
 
 ## 收录应用
 
-当前收录 97 个应用，IPA 直接链接到原作者 GitHub Releases 或官方软件源。
+当前收录 98 个应用，IPA 直接链接到原作者 GitHub Releases 或官方软件源。
 
 | 方向 | 应用 |
 | --- | --- |
 | 阅读 | Aidoku、Venera、VeneraNext、Anx Reader、Breeze、小浣熊阅读、Fushi、ReadAware、EhPanda、Pikapika、Jasmine、Haka Comic、Absorb |
-| 影音 | PiliPlus、LiLite、Simple Live、NipaPlay-Reload、Kazumi、oneAnime、Animeko、AnimeFlow、Spotube、MeloX、Metrolist、Mornye、Kumone、Streamyfin、Cinetry、DouDuo、Opaline |
+| 影音 | PiliPlus、LiLite、Simple Live、NipaPlay-Reload、Kazumi、oneAnime、Animeko、AnimeFlow、Spotube、MeloX、Metrolist、Mornye、Kumone、Streamyfin、Cinetry、DouDuo、Opaline、ApexDrama |
 | AI | Kelivo、Off Grid AI、Conduit、Poki、Luker、OpenCode Mobile |
 | 社区 | FluxDO、v2Explore、Bangumi、知乎--、TiebaPure、虎扑X、Voyager、Hackers |
 | 工具 | Feather、Ksign、SayoSign、Reynard Browser、iTorrent、qBitControl、Gopeed、FluxDown、LiveContainer、StikDebug、Swipt、SideStore、AltStore、Clip、IPA Decrypt、Swipterm、LinuxRunner、LinPad、ServerBox、Code App、Tamio、Open Screen Sharing、Airhand、OpenParsec、Nyxian、MiniWatts、OldOS、Saber、文析助手、BeeCount、GestaltX、WQ Files、AirBeep、Gester、iPadn |

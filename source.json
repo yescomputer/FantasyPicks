@@ -105,7 +105,8 @@
     "cz.kolbi.wqfiles",
     "com.linkpass888.airbeep",
     "com.kamui.escape",
-    "app.local.iPadn"
+    "app.local.iPadn",
+    "com.apex.apexduanju"
   ],
   "apps": [
     {
@@ -5716,6 +5717,34 @@
         "privacy": {
           "NSFaceIDUsageDescription": "使用面容 ID 解锁 iPadn。",
           "NSLocalNetworkUsageDescription": "通过本机回环地址加载签名资源和提供安装包文件，查找本机的安装服务，并在你开启「Wi‑Fi 传输」时向同一网络的电脑提供安装包。"
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "com.apex.apexduanju",
+      "versions": [
+        {
+          "version": "1.10.1",
+          "buildVersion": "201",
+          "date": "2026-12-19",
+          "localizedDescription": "## 本次更新\n\n- **桌面侧边栏改液态玻璃**：侧栏换上毛玻璃质感，榜单与最近更新提升为一级入口\n- **详情页跟随全局明暗主题**：浅色模式下详情页不再整页深色，侧栏底部提示已移除\n- **Windows 播放更省电**：启用 D3D11 硬件渲染，硬解不可用时自动回落软解\n- **取址签名修复**：更新播放组件的签名修复版，起播更稳定\n- **覆盖安装**：收藏与观看记录不受影响\n\n## What's Changed\n* feat(desktop-nav): 桌面侧边栏改液态玻璃并提升榜单与最近更新为一级入口 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/130\n* chore(deps): 更新 openhongguo 至签名修复版并重编原生库 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/133\n* feat(player): Windows 启用 D3D11 硬件渲染（硬解不可用时回落软解） by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/134\n\n\n**Full Changelog**: https://github.com/Sxuan-Coder/open-apex-drama/compare/v1.10.0...v1.10.1\n\n\n## 多平台下载\n\n[![Android arm64](https://img.shields.io/badge/Android-arm64%20v8a-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.1/ApexDrama-v1.10.1-arm64-v8a.apk) [![Android armv7](https://img.shields.io/badge/Android-armeabi%20v7a-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.1/ApexDrama-v1.10.1-armeabi-v7a.apk) [![Windows 安装器](https://img.shields.io/badge/Windows-setup.exe-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.1/ApexDrama-1.10.1-windows-x64-setup.exe) [![Windows 便携版](https://img.shields.io/badge/Windows-zip-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.1/ApexDrama-1.10.1-windows-x64.zip) [![macOS](https://img.shields.io/badge/macOS-universal-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.1/ApexDrama-1.10.1-macos-universal.zip) [![iOS](https://img.shields.io/badge/iOS-unsigned%20IPA-555555?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.1/ApexDrama-1.10.1_ios_unsigned.ipa) [![Linux](https://img.shields.io/badge/Linux-x64-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.1/ApexDrama-1.10.1-linux-x64.tar.gz)\n\n\nUpstream release: https://github.com/Sxuan-Coder/open-apex-drama/releases/tag/v1.10.1",
+          "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.1/ApexDrama-1.10.1_ios_unsigned.ipa",
+          "size": 21908611,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "name": "ApexDrama",
+      "developerName": "Sxuan-Coder",
+      "subtitle": "第三方短剧客户端",
+      "localizedDescription": "ApexDrama 是一款第三方短剧客户端，支持剧集浏览、播放、收藏和离线下载。需要 iOS 15.0 或更高版本。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+      "iconURL": "https://raw.githubusercontent.com/Sxuan-Coder/open-apex-drama/v1.10.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "tintColor": "#4185A9",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "用于连接同一 Wi-Fi 下的电视并进行投屏"
         }
       }
     }
