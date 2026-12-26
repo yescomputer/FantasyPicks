@@ -1909,11 +1909,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "buildVersion": "115",
+          "buildVersion": "121",
           "date": "2026-12-25",
-          "localizedDescription": "* Fix iOS and macOS builds canceled for lack of GitHub runners\n* Fix iOS builds depending on runners with Xcode 27 preinstalled\n* Fix nightly being published after canceled builds\n* Fix app names not following the device language on iOS\n* Remove the pairing code from in-app pairing and fix Settings merging Swipt with other paired hosts\n* Add pairing with iPhone and iPad over the local network to the CLI\n* Add direct lockdown connections using the LDProbe technique\n* Fix taps on elements that replaced the target on iOS\n* Fix stale screen geometry after rotation and folding on iOS\n* Fix notification and resource usage watches stopping after reconnection on iOS\n* Expose Darwin notifications to swiplets and support jailbroken iOS 16.4 in the builder\n* Fix missed taps on switches on jailbroken iOS\n* Retry accessibility reads while apps start on jailbroken iOS\n* Fix stale foreground app tracking after process termination on iOS\n* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS JIT debugserver session\n* Add iOS JIT support to device, gRPC, JS API, and CLI\n* Discover wireless Android devices over mDNS\n* Fix secrets context in release_android job condition\n* Add Android release build and CI workflow\n* Support Android in sideload, setup, and dev commands\n* Add Android app and build tooling\n* Add Android core, device layer, graphics backend, and local app RPCs\n* Support multi-platform swiplet builds and availability checks in CLI\n* Split automation runtime and host by target OS with API level 4\n* Unify internal/graphics with event-driven Darwin cancellation\n* Extract api.Publish and api.Device\n* Extract tailscale.Controller and rename login Wait to Complete\n* Extract internal/fault, internal/screen, and internal/selector\n* Avoid redundant SpringBoard reads when dismissing setup alerts\n* Fix sideload setup stalling on permission alerts and reopening Settings\n* Discover vphone virtual machines without Launchpad\n* Request unicast mDNS responses in the CLI\n* Replace polling loops with even\n\n…",
+          "localizedDescription": "* Replace the power state API on iOS with a general IORegistry API with API level 9\n* Fix app icons being downloaded again by every incremental update\n* Fix inconsistent wording in the Simplified Chinese translation\n* Publish a TrollStore package and move the AltStore source to swipt-packages\n* Let swiplets choose which clipboard types to read on iOS\n* Fix system paste dialogs getting stuck when reading clipboard content synced from other devices\n* Reshape the clipboard API on iOS into pasteboard.text and pasteboard.items with API level 8\n* Support images, files and all other content types in the clipboard API on iOS\n* Fix formatted text and text synced from other devices missing from clipboard reads on iOS\n* Expose the power state and Markdown views to swiplets\n* Fix clipboard content synced from other devices being treated as concealed\n* Fix crashes when JavaScript garbage collection runs during image operations\n* Run builds manually to save macOS runner time\n* Fix builds not using the latest stable Xcode\n* Fix iOS and macOS builds canceled for lack of GitHub runners\n* Fix iOS builds depending on runners with Xcode 27 preinstalled\n* Fix nightly being published after canceled builds\n* Fix app names not following the device language on iOS\n* Remove the pairing code from in-app pairing and fix Settings merging Swipt with other paired hosts\n* Add pairing with iPhone and iPad over the local network to the CLI\n* Add direct lockdown connections using the LDProbe technique\n* Fix taps on elements that replaced the target on iOS\n* Fix stale screen geometry after rotation and folding on iOS\n* Fix notification and resource usage watches stopping after reconnection on iOS\n* Expose Darwin notifications to swiplets and support jailbroken iOS 16.4 in the builder\n* Fix missed taps on switches on jailbroken iOS\n* Retry accessibility reads while apps start on jailbroken iOS\n* Fix stale foreground app tracking after process termination on iOS\n* Recover Bonjour advertising on iOS and macOS after registration failures\n* Fix element coordinates of apps placed in compatibility mode on iOS\n* Pre-authorize notifications on jailbroken iOS\n* Fix background assertion crash on iOS\n* Update README and deb metadata for jailbroken iOS\n* Refactor jailbroken iOS backend\n* Support jailbroken iOS down to 16.4\n* Add jailbroken iOS backend and deb packaging\n* Fix Bonjour advertisement disconnects\n* Fix tapping table cells on iOS\n* Fix iOS build tags in computer package\n* Fix dynamic imports in Swiplet extension bundles\n* Fix CLI startup without Node.js and package resolution\n* Fix Android JavaScriptCore library linking on Linux\n* Fix vertical alignment of developer command blocks on iOS\n* Dynamically link iOS and Android dependencies and download APKs incrementally\n* Wait for npm package availability before publishing CLI\n* Fix mDNS discovery, driver lifecycle and CLI command handling\n* Split Swiplet builder into @swipt/builder\n* Fix CI runner assignment, caching and build parallelism\n* Rewrite the CLI in Go\n* Move Android core client and HTTP requests to libSwipt\n* Fix Android core disconnects in the background\n* Support multi-condition availability, version ranges and jailbreak requirements\n* Fix missing and inaccurate translations\n* Fix connecting to iOS 17.0 to 17.3 devices from a computer\n* Support iOS 17.0 to 17.3\n* Download only changed files of the IPA when sideloading\n* Lower the minimum iOS version to 17 in the README\n* Update the developer disk image with the personalized variant\n* Deliver signals on the stopped thread during iOS JIT attach\n* Compress native libraries in the Android APK\n* Keep protobuf-lite message fields in Android release builds\n* Raise iOS JIT page prepare batch size to 1024\n* Discover Swipt over host DNS in guests and lazy-load CLI commands\n* Bound debugserver exchanges and serialize iOS JIT attach\n* Remove 1-minute timeout from iOS \n\n…",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "size": 65582438,
+          "size": 71176231,
           "minOSVersion": "16.4"
         }
       ],
@@ -2136,6 +2136,15 @@
     {
       "bundleIdentifier": "com.imxieyi.andarium",
       "versions": [
+        {
+          "version": "1.4",
+          "buildVersion": "27",
+          "date": "2026-12-25",
+          "localizedDescription": "### What's new\r\n- **Face ID and Touch ID**: unlock Android and sign in to apps. Turn it on under Security on Home. After the next start, set a PIN and add a fingerprint in Android's settings.\r\n- **Clipboard**: Android and this device can share copied text in both directions. Turn it on under Capabilities on Home, where you can also see how to allow pasting without iOS asking each time.\r\n- **Device discovery**: Android apps can find printers, speakers and other devices on your local network. Turn it on under Capabilities on Home.\r\n- **Performance**: apps open up to 5% faster than in 1.3. With JIT, they open up to 23% faster than in 1.3 with JIT.\r\n- **Screen readers**: with VoiceOver on, the side keys move to the bottom of the screen (except on a folding iPhone), and you can turn on Android's screen reader from VoiceOver's Actions.\r\n- **New languages**: Arabic, French, German, Korean, Polish, Portuguese (Brazil), Russian, Turkish, Ukrainian and Vietnamese.\r\n- Fixes and improvements:\r\n  - Android's security patch level is now December 1, 2026\r\n  - New Android profiles use this device's language and text-to-speech voices by default\r\n  - On iPhone, notices, Stats and the icons on the side keys rotate with Android\r\n  - Settings is available from the side keys in Recovery\r\n  - ADB over network can start with Android\r\n  - Fixed crashes in some 32-bit apps that show web pages\r\n  - Fixed Android sometimes having no sound\r\n  - Fewer freezes while another app prepares its graphics\r\n\r\nThanks to @H644b for the first work on the Recovery controls, to @johanntan for the first work on reaching the side keys with VoiceOver, to @reece4277 for making ADB over network start with Android and for fixing a freeze with StikDebug, and to @Tux1996 for work on Android's network.\r\n\r\n### Sideloading\r\nSee [Andarium's official site](https://kernarium.com/andarium/#install) for the AltStore or SideStore source, install steps and requirements. If you install by hand, the IPA is attached below.\r\n\r\n### Prebuilt artifacts\r\n- **android-6.18-arm64-4k-20261223-kcrc3-android-arm64.tar.gz**: the accepted Android kernel bundle. Extract it into `.build/kernel/artifacts/`.\r\n- **lineage24-mainline6.18-4k-20261224-los24-r44.tar.gz**: the accepted Android system release.\r\n- **lineage24-mainline6.18-4k-20261224-los24-r44-aot.tar.gz**: the AOT artifact of that release. Extract both anywhere, then run `android/lineage-24/tools/install-release.py --source <dir>/lineage24-mainline6.18-4k-20261224-los24-r44 --aot-artifact <dir>/lineage24-mainline6.18-4k-20261224-los24-r44-aot`.\r\n\n\nUpstream release: https://github.com/imxieyi/Kernarium/releases/tag/andarium-1.4",
+          "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
+          "size": 1288224509,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "1.3",
           "buildVersion": "20",
@@ -2429,6 +2438,15 @@
     {
       "bundleIdentifier": "com.readaware.app",
       "versions": [
+        {
+          "version": "0.7.2",
+          "buildVersion": "0.7.2",
+          "date": "2026-12-25",
+          "localizedDescription": "**Merry Christmas!**\n\nThank you for reading with ReadAware this year. It began as a small reader, and it is what it is now because so many of you kept using it, and wrote to say what was wrong with it.\n\nThis release is mostly the answer to those messages: it is lighter, it is steadier, and on a phone it finally sits well in one hand. Here is what changed.\n\n> **On phones, the navigation is at the bottom.** Library, Agent and Notes moved from the top left to the bottom of the screen. To have them back at the top, open Settings → Customize → Primary navigation and set Position to Top.\n\n> **Scroll mode has no header or footer.** A scrolled book now fills the whole window with text. To bring them back, turn on Header and footer in scroll mode in the reader's appearance controls.\n\n## New\n\n- **Phone navigation.** Library, Agent and Notes sit at the bottom of the screen, and a swipe sideways turns to the page beside.\n- **Questions are notes.** A passage you ask about keeps a dashed line that opens your questions and their answers, and they are listed with the book's notes.\n- **Mark and answer a reply.** Select words in an answer to highlight or underline them, or to reply to exactly those words. Your last question can be edited and asked again.\n- **Choose where books are kept.** Settings → Data & Sync → Book location moves your book files to any folder, an external drive included, while you keep reading.\n- **Export notes as Markdown.** The Notes page saves the notes it lists as a Markdown file.\n- **Keep a book removed elsewhere.** If another device removes the book you are reading, it stays open and offers to keep it, with everything you wrote in it.\n- **Reminders are a plugin.** Reading reminders are now a built-in plugin. If you don't use them, turn it off in Settings → Plugins; your reminders are kept.\n\n## Improved\n\n- **Memory.** Reading a scanned PDF takes a fraction of the memory it did, and a book you left gives its memory back after a few minutes.\n- **Large libraries.** Shelves and note lists of thousands scroll smoothly, whole folders import without holding up the app, and very long chapters open much faster.\n- **Reading on a phone.** Headers turn with the page, scrolled text runs to the edges, the chat has a page of its own, and everything keeps clear of notches, system bars and the keyboard.\n- **Easier on eyes and hands.** Text has more contrast in light and dark, controls are easier to tap, and more of the app works with a keyboard or a screen reader.\n- **Clearer messages.** When something fails, ReadAware says why in plain words, and offers a retry only when one can help.\n\n## Fixed\n\n- **Sync.** Two devices changing the same book, collection or tags at once no longer lose changes or bring removed ones back, and a large WebDAV folder finishes syncing.\n- **Books from other apps.** On iPhone and Android, a book opened in or shared to ReadAware from another app opens.\n- **PDF zoom.** A pinch zooms around the point under your fingers.\n- **Conversations.** Each conversation keeps its own unsent message, and a reply that could not be saved stays on screen with a retry.\n- **Notes.** A note still being written when the book closes is saved.\n- **Backups.** A library with books from a plugin can be fully backed up again.\n\n## Thank you\n\n- @gt-sun reported that memory use was far too high. PDF pages were never let go once read; now they are. (#72)\n- @xiachen093-art found, with photos, that two-page mode on a large Android screen hid lines and would not turn the page with the AI panel pinned. Both are fixed, and so is the look of the app on older Android WebViews. (#70)\n- @Gookioge asked for a place other than the system drive for a large collection. Book location is the answer. (#71)\n- @balanqinnew asked for notes that can be exported on their own. Markdown is there now. (#69)\n\nIf something still gets in the way of your reading, write to \n\n…",
+          "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.7.2/ReadAware-ios-arm64.ipa",
+          "size": 18397705,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.7.1",
           "buildVersion": "0.7.1",
@@ -2807,6 +2825,15 @@
       "bundleIdentifier": "com.metrolist.MetrolistApp",
       "versions": [
         {
+          "version": "14.2.1",
+          "buildVersion": "14.2.1",
+          "date": "2026-12-26",
+          "localizedDescription": "# Winter SMP and Mix\nThe Metrolist Winter SMP launches on December 26 around 12:00 UTC. Join on [Discord](https://dsc.gg/metrolist).\n\nThis update also adds Mix (beta), which beat-matches and blends a playlist's songs. Turn it on from the playlist header.\n\n## Highlights\n- Mix, with a transition editor and live preview, on Android 8+ and Linux (@adrielGGmotion @maximillions-dev @nyxiereal)\n- Songs start faster for signed-out listeners and free accounts on Android and desktop (@nyxiereal)\n- Smoother app, and lower CPU, GPU and memory use on desktop (@nyxiereal @heladeradr)\n- Better remote control navigation on Android TV and Fire TV (@nyxiereal @franz-rosenzweig)\n- New desktop full screen player with the cover beside larger controls (@nyxiereal)\n\n## New features\n- Open Spotify and Apple Music links from search (@nyxiereal)\n- Pick your Home sections and reorder Speed Dial pins (@nyxiereal)\n- Save podcasts without an account (@nyxiereal)\n- AI lyrics translation without an account or key (@nyxiereal)\n- Song info while swiping the player artwork (@Oops6650)\n- Keep the screen on during desktop playback (@nyxiereal @4LPH7)\n- Christmas and Palestine app icons (@mostafaalagamy)\n\n## Fixes\n- Playback recovers after network and stream failures (@nyxiereal)\n- Playlist imports finish and match the right song versions (@nyxiereal @angrycat67)\n- YouTube Music playlist and library changes sync reliably (@nyxiereal @CrackedOnTiti @Klavaro66)\n- More reliable Sonos, DLNA and Windows media keys (@nyxiereal)\n\nNew contributors: @Nanboom233 (#6317), @Gab4545 (#6371), @MLZ94 (#6399), @heladeradr (#6482), @Agroqirax (#6621), @alexma233 (#6647), @angrycat67 (#6692), @gaurav-066 (#6701), @franz-rosenzweig (#6704), @Klavaro66 (#6710), @ken-muritu (#6715), @fjramirez1 (#6723), @Vedrillan (#6733), @Oops6650 (#6746), @Affan0786isOP (#6756) and @James-Crockett (#6765)\n\nFull changelog: https://github.com/MetrolistGroup/Metrolist/compare/v14.2.0...v14.2.1\n\n\nUpstream release: https://github.com/MetrolistGroup/Metrolist/releases/tag/v14.2.1",
+          "downloadURL": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.2.1/Metrolist.ipa",
+          "size": 44597400,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "14.2.0",
           "buildVersion": "14.2.0",
           "date": "2026-12-18",
@@ -2980,6 +3007,15 @@
       "bundleIdentifier": "com.gstory.cinetry",
       "versions": [
         {
+          "version": "1.0.0",
+          "buildVersion": "55",
+          "date": "2026-12-25",
+          "localizedDescription": "- 全新三端（手机、桌面、TV）界面视觉重构，升级移动端分体式悬浮底栏、沉浸式状态栏与 TV 模式免重启即时切换\r\n- 新增订阅会员中心，支持无线视频投屏、CarPlay 与 Android 车载音频播放等权益\r\n- 新增影视详情页点击来源跨资源库匹配同名片源快捷切换\r\n- 新增数据互传局域网设备自动发现一键直连，统一互传与资源库相关弹窗样式\r\n- 新增资源库搜索筛选与批量测速进度展示，导入导出改用明文 JSON（兼容旧版加密文件）\r\n- 新增繁体中文、日语、韩语多语言支持与首次启动/更新用户协议弹窗\r\n- 新增播放记录支持音乐与有声书，收藏支持多选批量删除\r\n- 新增播放器独立设置页，支持视频与音频后台播放开关，播放失败弹窗支持手动切换内核\r\n- 新增播放器设置显示系统时间开关，开启后在点播与直播画面右上角显示时间，倍速提示移至其下方\r\n- 优化音乐与有声书后台连续播放，起播时预加载下一音轨，逐曲获取播放地址并在切歌期间保持前台通知\r\n- 新增有声书倍速播放，优化音乐与有声书播放按钮加载态及有声书详情页信息折叠排版\r\n- 新增会员原码恢复与租约激活记录查询，设备 ID 支持脱敏展示并增加防泄露提示\r\n- 新增 PC 端关闭窗口隐藏到系统托盘，支持通过托盘图标或菜单恢复窗口，并通过托盘菜单完整退出\r\n- 新增接收测试版更新开关，更新弹窗显示测试版标识\r\n- 新增 PC 端媒体详情页横向列表滚动条，滚动条两端与标题对齐\r\n- 优化视频起播缓冲与加载速度、手机竖屏播放控制栏、播放器居中弹窗及右上角倍速提示\r\n- 优化点播与直播音轨解码容错，音轨无法解码时自动切换其他音轨，无可用音轨时可无声续播\r\n- 优化播放器控制栏与拖动进度预览，放大点播、直播播放器顶/底栏按钮并适配窄屏布局\r\n- 优化手机端播放器亮度、音量调节，改为左右两侧可拖动竖向滑块\r\n- 优化播放失败弹窗，切换内核选项固定显示在错误详情区域外\r\n- 升级依赖插件，适配媒体控制、日志、数据库与文件选择组件的新版本\r\n- 优化电影详情页窄屏布局，收藏按钮显示在播放按钮后方\r\n- 优化 Emby 与 Jellyfin 可用性检测，改用无需登录的公共信息接口\r\n- 优化 PC 与 TV 筛选列表为自动换行布局，选项过多时支持纵向滚动\r\n- 优化用户使用指南，补充最新功能与操作说明\r\n- 移除苹果CMS官采解析、播放器文件拖放功能与 GD 音乐台资源库及其导入导出支持\r\n- 修复 Windows 端 MDK 闪退、播放中手动切换内核报错及音乐调整倍速卡死等已知问题\r\n\r\n> 软件内加群领免费会员激活码\n\nUpstream release: https://github.com/gstory0404/Cinetry/releases/tag/1.0.0",
+          "downloadURL": "https://github.com/gstory0404/Cinetry/releases/download/1.0.0/Cinetry_1.0.0%2B55_ios.ipa",
+          "size": 32690681,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.8.6",
           "buildVersion": "50",
           "date": "2026-12-02",
@@ -3126,6 +3162,15 @@
     {
       "bundleIdentifier": "me.rrmm.douduo",
       "versions": [
+        {
+          "version": "3.3.0",
+          "buildVersion": "163",
+          "date": "2026-12-25",
+          "localizedDescription": "# DouDuo 3.3.0\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 「我的」里长按或多选，可以把自己的作品发到壁纸广场，不受下载开关限制\n- 壁纸广场横屏、竖屏都收，可以按横竖筛选\n- 不连电视也能逛壁纸广场、分享作品\n- 抖音作品显示原作者和原链接，可以复制，也能直接看原视频\n\n## 优化\n- 壁纸广场换新界面：首张放大，分类浮在底部，排序和横竖收进「更多」\n- 分享别人的作品前会先确认作者开放了下载，没开放的不能分享\n\n## 修复\n- 双击点赞的爱心出现在手指位置（感谢 @huami1314）\n- 电视壁纸支持连接多台电视，选哪台传哪台\n\n## 使用前要知道\n- 旧版不能再往壁纸广场分享抖音作品，更新到这一版就可以\n- 未公开的作品不能发到壁纸广场\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n\nUpstream release: https://github.com/81199000/DouDuo/releases/tag/v3.3.0",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.3.0/DouDuo-3.3.0-unsigned.ipa",
+          "size": 25364557,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "3.2.0",
           "buildVersion": "162",
@@ -3984,6 +4029,15 @@
       "bundleIdentifier": "io.nekohasekai.screensharing",
       "versions": [
         {
+          "version": "1.1.1",
+          "buildVersion": "109",
+          "date": "2026-12-26",
+          "localizedDescription": "* Make laptop mode optional\n* Fixes and improvements\n\n\nUpstream release: https://github.com/nekohasekai/open-screen-sharing/releases/tag/v1.1.1",
+          "downloadURL": "https://github.com/nekohasekai/open-screen-sharing/releases/download/v1.1.1/OpenScreenSharing.ipa",
+          "size": 12191235,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.1.0",
           "buildVersion": "105",
           "date": "2026-12-13",
@@ -4748,6 +4802,15 @@
       "bundleIdentifier": "io.s2arm.games",
       "versions": [
         {
+          "version": "0.8.6",
+          "buildVersion": "1",
+          "date": "2026-12-25",
+          "localizedDescription": "# S2Arm v0.8.6\n\n热修：修好三个问题，并调整了 Apple ID 登录——iPhone / iPad 上部分游戏运行中途闪退；电脑端出安卓包时，着色器库一个都编不出来的游戏整单失败、包出不来；Windows 电脑端出包失败后，后台残留进程继续占用内存和磁盘；另外调整了电脑端用 Apple ID 登录（安装到 iPhone）的行为。电脑端更新 S2Arm 即可。iPhone / iPad：更新后请重新安装游戏到手机。\n*Hotfix for three problems, plus an adjustment to Apple ID sign-in: on iPhone / iPad some games crashed partway through play; when packing an Android package on the computer, a game whose shader library could not be built at all failed the whole pack and no package came out; on Windows, after a failed pack, leftover background processes kept using memory and disk; and Apple ID sign-in on the computer (to install to iPhone) was adjusted. On the computer just update S2Arm. On iPhone / iPad: after updating, reinstall the game to your phone.*\n\n## 修复\n\n- **iOS：修复部分游戏运行中途闪退的问题**：0.8.5 修过同类闪退，但还有一处没覆盖到，同样的闪退在 0.8.4 / 0.8.5 上都还会出现。更新后请重新安装游戏到手机（用电脑端出包的玩家：更新电脑端后重新安装；用手机上 S2Arm App 的玩家：更新 App）。\n  *iOS: fixed some games crashing partway through play. 0.8.5 fixed crashes of this kind but missed one place, so the same crash still happened on 0.8.4 / 0.8.5. After updating, reinstall the game to your phone (if you pack on a computer: update the desktop app and reinstall; if you use the S2Arm app on the phone: update the app).*\n  实测：在 iPhone 17 Pro Max 上，用这一版在手机上出包，一款大型 3D 游戏连续玩了约 3 分半钟，没有闪退，画面正常。\n  *Tested: on an iPhone 17 Pro Max, with a package made on the phone with this version, a large 3D game ran for about three and a half minutes without crashing and drew correctly.*\n\n- **电脑端：调整了 Apple ID 登录（安装到 iPhone）**：默认登录服务器拒绝这个账号时，会改试一次备用服务器；现在只有在备用服务器上登录成功，才会记住它。备用服务器也登不上时，下次登录仍从默认服务器开始，账号不会再一直卡在登不上的备用服务器上。在 Mac 上用全新账号实测，登录都能正常走到核对账号这一步，账号或密码有问题时会直接报出来。登录报 -29004 的问题已确认是间歇出现，修复在做。\n  *Computer: adjusted Apple ID sign-in (to install to iPhone). When the default sign-in server rejects the account, sign-in tries the backup server once; the backup server is now remembered only if sign-in on it succeeds. If the backup server cannot sign in either, the next sign-in starts from the default server again, so the account no longer gets stuck on a backup server that cannot sign in. Tested on a Mac with brand-new accounts: sign-in reaches the account check every time, and a wrong account or password is reported directly. Sign-in failing with -29004 has been confirmed to be intermittent; a fix is in progress.*\n\n- **电脑端：出安卓包时，着色器库一个都编不出来的游戏整单失败（自 0.8.0 起）**：现在照常出包，完成页用黄字说明这款游戏的着色器没能编出来、装上后画面可能是黑屏，并记进日志，诊断时请附上。\n  *Computer: when packing an Android package, a game whose shader library could not be built at all failed the whole pack (since 0.8.0). The package is now built as usual, and the completion page says in yellow that this game's shaders could not be built and the picture may be black after installing; this is also written to the log, please attach it when sending a diagnostic.*\n\n- **电脑端（Windows）出包失败后，后台残留进程不再继续占用内存和磁盘**\n  *Computer (Windows): after a failed pack, leftover background processes no longer keep using memory and disk.*\n\n\nUpstream release: https://github.com/jhaizhou-ops/S2Arm/releases/tag/v0.8.6",
+          "downloadURL": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.6/S2Arm.ipa",
+          "size": 76236666,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.8.5",
           "buildVersion": "1",
           "date": "2026-12-22",
@@ -5087,6 +5150,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iCube",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1687",
+          "date": "2026-12-26",
+          "localizedDescription": "iCube nightly #1687 · unsigned iOS build\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1687.ipa",
+          "size": 145881298,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1667",
@@ -5491,6 +5563,15 @@
     {
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "versions": [
+        {
+          "version": "0.9.93",
+          "buildVersion": "162",
+          "date": "2026-12-25",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.93\n\nhotd0g no longer depends on finding a suitable folder on your device, so you shouldn't have to choose one in Local Setup any more. On iOS 26, WQ Files recognizes almost all app extensions. Full-screen pictures no longer have a ✕ over them. The text editor has line numbers, and you can create new files.\n\n## New\n\n- **Line numbers (#148):** the text editor shows the number of each line on the left, also for plists opened as text. A long line that wraps has one number. The numbers aren't part of the text, so they are never copied or saved.\n- **New File (#148):** a folder's ••• menu now has **New File** next to **New Folder**. It creates an empty file with the name you type; tap the file to write in it. An existing file is never replaced.\n\n## Improved\n\n- **hotd0g without choosing a folder:** on iOS 18 and later, hotd0g needs a so-called carrier. On iOS 15, 16 and 17 it works without one, and on iOS 26 and iOS 27 up to 27.3 beta 1 worse_query usually does the work, so hotd0g is rarely needed there. WQ Files already looked for one in its own Documents folder and in iCloud Drive. If neither works, it now makes a placeholder itself.\n  - Tested on iOS 15.8.8, 16.4, 17.3.1, 18.5, 26.7.1, 27.2.1 and 27.3.1.\n  - The placeholder is used only if it really opens the app folders. Otherwise you can still choose a folder in **Settings → Troubleshooting → hotd0g Local Setup**.\n  - If hotd0g already worked for you, nothing changes.\n- **Nothing covers a picture (#144):** the ✕ on full-screen pictures is gone. Close a picture by swiping from the left edge, or tap once and use the back arrow. If it isn't zoomed, you can also pull it down. With VoiceOver on, the ✕ stays.\n- **Rename is on the left swipe (#145):** swiping a file or folder left now shows **Delete** and **Rename**. Swiping right no longer shows Rename, so on iOS 26 and later it goes back to the previous folder, wherever you swipe.\n- **Protected photo and music folders:** `DCIM`, `PhotoData` and `iTunes_Control` in `/private/var/mobile/Media` hold your photos, videos, synced music and ringtones. WQ Files no longer deletes, moves or renames these folders. You can still delete what's inside, but WQ Files warns you first.\n\n## Fixed\n\n- **Leaving a zoomed picture:** swiping from the left edge now goes back there too. Before, it only moved the picture.\n- **App extensions on iOS 26:** WQ Files now reads a second kind of entry in the iOS app database, so it knows which extension a folder belongs to in more cases. On an iPhone with iOS 26.7.1, it matched 1,471 of 1,472 app and extension folders, up from 1,162 of 1,470.\n\n## Credit\n\nThe placeholder follows the way [Facet](https://github.com/huami1314/Facet) and GestaltX by huami1314 (GPL-3.0) use hotd0g. DoingDog's pull request ([#142](https://github.com/kolbicz/WQFiles/pull/142)) prompted this change. Bionicblood suggested removing the ✕ from pictures ([#144](https://github.com/kolbicz/WQFiles/issues/144)), and JackyVV moving Rename ([#145](https://github.com/kolbicz/WQFiles/issues/145)). Seven17-s suggested line numbers and New File ([#148](https://github.com/kolbicz/WQFiles/issues/148)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https:/\n\n…",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
+          "size": 4409193,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.9.92",
           "buildVersion": "161",
