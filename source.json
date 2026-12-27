@@ -281,6 +281,15 @@
       "bundleIdentifier": "com.example.piliplus",
       "versions": [
         {
+          "version": "2.2.2",
+          "buildVersion": "5717",
+          "date": "2026-12-26",
+          "localizedDescription": "支持离线听音频\r\n支持只缓存视频音频\r\n支持自动刷新账号 Token\r\n合集列表支持缓存所有分 P\r\n媒体通知添加切换上/下一个按钮\r\n支持极验v4登录验证 #3766 by @a2722 \r\n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\r\n其他\r\n\r\n修复 bug\r\n修复 #3611 #3675\r\n修复视频 CDN 链接\r\n修复 #3608 by @milk2715093695\r\n修复 HTTP/2 #3712 by @wulian-blink\r\nLinux 去掉最小窗口限制 #3579 by @AoiAihana\r\n修复 macOS 窗口问题 #3672 by @milk2715093695\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre/PiliPlus_ios_2.2.2%2B5717.ipa",
+          "size": 25152372,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.2.1",
           "buildVersion": "5655",
           "date": "2026-11-14",
@@ -2104,6 +2113,15 @@
       "bundleIdentifier": "io.nekohasekai.swipterm",
       "versions": [
         {
+          "version": "0.2.1",
+          "buildVersion": "73",
+          "date": "2026-12-27",
+          "localizedDescription": "* Fixes and improvements\n\nUpstream release: https://github.com/swipt-automation/Swipterm/releases/tag/v0.2.1",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.1/Swipterm.ipa",
+          "size": 51605680,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.1.1",
           "buildVersion": "40",
           "date": "2026-12-04",
@@ -3811,6 +3829,15 @@
       "bundleIdentifier": "com.weiranzhang.Hackers",
       "versions": [
         {
+          "version": "5.7.0",
+          "buildVersion": "181",
+          "date": "2026-12-26",
+          "localizedDescription": "- **Public profiles:** tap a name in a discussion or choose View Profile on a story to see posts and comments.\n- **Replies:** sign in and open My Profile to read replies. A badge shows how many you haven’t read.\n- **Home Screen widgets:** add Stories for your favourite feed or Bookmarks for stories you’ve saved.\n- **Pool and author search:** choose Pool in the feed menu, or filter search results by username.\n- **Tap to Open:** choose Article in Settings to open stories directly. Tap the count for comments.\n- **Browser gestures:** in Embedded Browser, swipe from the left edge to go back or the right to go forward.\n- **Reading discussions:** threads stay collapsed when you return. See story ages and follow links in text posts.\n- **Adaptive Dark Mode:** Safari’s Adaptive Dark Mode works in the In-App Browser on iPhone, with iOS 27.3 or later.\n\n\nUpstream release: https://github.com/weiran/Hackers/releases/tag/v5.7.0%2B181",
+          "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.7.0%2B181/Hackers.ipa",
+          "size": 12372931,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "5.6.4",
           "buildVersion": "175",
           "date": "2026-12-02",
@@ -4206,6 +4233,15 @@
       "bundleIdentifier": "com.aigch.OpenParsec",
       "versions": [
         {
+          "version": "2.1.0",
+          "buildVersion": "347",
+          "date": "2026-12-26",
+          "localizedDescription": "knock knock\r\nwho's there?\r\n1k stars\r\n1k stars who?\r\n1k stars who's counting, **WE'RE ALMOST THERE**!!!\r\n\r\n## Welcome to OpenParsec v2.1.0!\r\n\r\nThis is everything that's been on the nightly since 2.0.0 in november.\r\n\r\nWe now have background audio, clipboard sync, controller sticks on Windows hosts, partial iPhone Duo support, and a lot of cursor, keyboard and connection fixes.\r\n\r\n---\r\n\r\nBefore you update:\r\n- iOS 15 or later is now required as our build environment runs on Xcode 27.3 to support iPhone Duo. if you're on iOS 14, stay on [2.0.0](https://github.com/NearFrame/OpenParsec/releases/tag/2.0.0)\r\n- controllers send their input a new way. if yours stops working, try settings > controller > Legacy Gamepad Input and tell us in #136\r\n- known issue same as 2.0.0, if the app freezes on Reconnecting, force quit and open it again\r\n\r\nstreaming\r\n- background audio setting, off by default, only the video pauses (#173)\r\n- picture setting: fit, fill or stretch (#174)\r\n- frame rate setting goes to the host too, 60 unless you change it (#158)\r\n- falls back to OpenGL when Metal can't draw the stream (#175)\r\n- Metal renderer rework (#155, #157)\r\n- picture refits when the window is resized while zoomed in, thanks @alessandrococciolo (#153)\r\n\r\ninput\r\n- controller sticks work on Windows hosts, thanks @k4lii (#171)\r\n- sync clipboard text with the host, off by default, thanks @alantangok (#135)\r\n- taps no longer get lost on Windows hosts (#154)\r\n- cursor catches up when a mouse on the host moves it, thanks @thtltntdmrhttn (#142)\r\n- cursor snaps to the screen edge for hot corners and window snapping, and clicks at the very edge go through (#174, #179)\r\n- tap to drag setting, and cursor momentum can be turned off, thanks @koboshchan (#152)\r\n- hardware keyboard settings: Windows Korean, and caps lock as esc / fn, thanks @zeberity123 (#102, #162)\r\n- keyboard closes when the stream drops or reconnects (#178)\r\n- ctrl, alt and shift on the key bar let go when the keyboard closes (#164)\r\n\r\napp\r\n- fills the open screen on iPhone Duo, host list scrolls from anywhere, thanks @nVitius (#184)\r\n- connecting no longer waits forever, and a failed connect says what to check on your network, thanks @bradmb (#124)\r\n- share the connection log from settings > developer (#165)\r\n- host list stays up after a stream instead of loading again from empty (#165)\r\n\r\nThanks to everyone who tested nightlies and sent logs, Merry Christmas!\r\n\r\n---\r\n\r\n# Generated by GitHub\r\n\r\n## What's Changed\r\n* Sync clipboard text with the host by @alantangok in https://github.com/NearFrame/OpenParsec/pull/135\r\n* Follow the host cursor on cursor events by @thtltntdmrhttn in https://github.com/NearFrame/OpenParsec/pull/142\r\n* Improve Local Network diagnostics, bounded retries, and log privacy by @bradmb in https://github.com/NearFrame/OpenParsec/pull/124\r\n* Cursor momentum and tap to drag config by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/152\r\n* stream viewport resize by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/153\r\n* fix #148 clicks drop from windows by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/154\r\n* metal present only new frames by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/155\r\n* metal render stats by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/156\r\n* Metal render thread by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/157\r\n* Host fps by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/158\r\n* esc key text by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/159\r\n* opq stream menu by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/160\r\n* Alert tint by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/161\r\n* log and settings prep by @SandiyosDev in https://github.com/NearFrame/OpenParsec/pull/163\r\n* kb and mouse fix by @SandiyosDev in https:/\n\n…",
+          "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/2.1.0/OpenParsec.ipa",
+          "size": 2015703,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.0.0",
           "buildVersion": "262",
           "date": "2026-11-13",
@@ -4413,6 +4449,15 @@
     {
       "bundleIdentifier": "sb.moe.tamio",
       "versions": [
+        {
+          "version": "0.11.0",
+          "buildVersion": "0.11.0",
+          "date": "2026-12-27",
+          "localizedDescription": "### Changed\n- **Updated `Packages/AssistantKit` to v0.4.0 (`MarkdownView` 4.9.4 / `Litext` 3.8.3) with stop-reason hints, branch trees, origin-bound API keys, crash-recovery checkpoints, and reasoning search.** Adds inline length-limit truncation banners (`LLMStopReason`), memoized 70% Prompt Caching trim anchors and cache-reset notices (backed by deterministic `AssistantEndpointSecurity.stableHash` for Tamio's host-scope fingerprint), endpoint-origin Keychain binding with **Trust Endpoint** confirmation UI and recursive credential redaction, throttled streaming crash-recovery checkpoints, tool-generated file cards with sandboxed HTML previews, non-destructive downstream branch trees with `< n/m >` switchers and `.assistantconv` archives, optional reasoning full-text search toggles on macOS (`MacAssistantSidebar`) and iOS (`AssistantIOSHistoryView`), universal drag-and-drop in the composer, non-conflicting macOS shortcuts (`⌘D`, `⌘E`, `⇧⌘R`, `⇧⌘S`, `⌘R`, `⌘L`, keeping `⌘T` for new SSH terminal tabs), and iOS keep-awake (`assistantKeepAwake`) while AI replies stream in `AssistantView` and `TerminalAICopilotSheet`, while preserving Tamio's bounded multi-line command scroll containers (`AssistantBoundedScrollView`).\n\n### Fixed\n- **Password logins now fall back to `keyboard-interactive` and report real failure details.** `NSRemoteShell` now falls back to `libssh2_userauth_keyboard_interactive_ex` when a server rejects direct `password` authentication on a healthy connection and advertises `keyboard-interactive` (for example OpenSSH with PAM / `ChallengeResponseAuthentication`), preserves the real `libssh2` error and accepted auth methods when sign-in still fails, and surfaces `shell.getLastError()` in the macOS/iOS server editors, terminal, and SFTP failure messages instead of showing a generic wrong-password error.\n- **Fixed a crash when the last reference to a terminal session was released on an SSH worker thread.** The session now hands its main-actor presentation back to the main actor before releasing it, so Ghostty's surface teardown never runs off the main thread.\n\n---\n### Downloads\n- **iOS / iPadOS**: `TamioMobile-v0.11.0.ipa` (unsigned sideloadable IPA for AltStore, SideStore, Sideloadly, Feather, or TrollStore)\n- **macOS**: `Tamio-v0.11.0-macOS.dmg` (ad-hoc signed DMG; right-click → Open on first launch if Gatekeeper prompts)\n\n\nUpstream release: https://github.com/zxfccmm4/tamio/releases/tag/v0.11.0",
+          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v0.11.0/TamioMobile-v0.11.0.ipa",
+          "size": 37185513,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.10.0",
           "buildVersion": "0.10.0",
@@ -4889,6 +4934,15 @@
       "bundleIdentifier": "com.husk.app",
       "versions": [
         {
+          "version": "3.5",
+          "buildVersion": "150",
+          "date": "2026-12-27",
+          "localizedDescription": "## What's new?\n\n3.5 gets built-in JIT working on iOS 27, starts Ren'Py games, and adds an experimental Android 17 you can download inside Husk. The Library also gets folders and hidden apps, and a lot of crashes and memory problems are fixed.\n\n### Built-in JIT on iOS 27\n- Husk's built-in JIT works on iOS 27, without a second app\n- Husk keeps the JIT provider you picked when it starts Java apps\n\n### Android 17 (experimental)\n- A full Android 17, running on the Kernarium runtime. Download its disk image in Settings -> Android 17\n- The older emulated Android is still there\n- Husk is a bigger download because the Android 17 runtime comes with it. The disk image is separate, so you only download that if you want it\n\n### More Android apps\n- Ren'Py games start\n- Unity 6 games get past a crash at launch\n- Large APKs are no longer mapped into memory as one file\n- Apps can see the other APKs you've installed in Husk\n- Ports such as GTA V get shorter Android data paths, for games that reject long ones\n- Web apps load from the address Android gives them, and web pages inside apps show and scroll properly\n- The Enter key reaches SDL games\n\n### Library and home\n- Put apps in folders, hide apps and folders, and lock hidden apps behind Face ID\n- Husk opens on its original tabs. A SpringBoard-style home screen is optional, in Settings -> Appearance\n\n### Less \"out of memory\"\n- The older emulated Android is sized to the memory your device can actually give it\n- Large Java apps use less memory while loading\n\n### Also\n- New per-app switch that waits for each frame to be shown before the next is drawn\n- Clearer messages when an app can't start without JIT\n- More stability fixes\n\n## Known Issues\n- Android 17 can't share a session with JIT. If JIT is on or still turning on, Husk asks you to close it. Open it again and Android 17 starts by itself, without JIT\n- Android 17 can hit a GPU fault after it boots, which can close Husk. We've seen this on an iPad (10th generation)\n- Without JIT, Minecraft, some Flutter apps and some LÖVE games can fail\n- Browsers (Firefox, Brave, Opera) don't run yet because they need separate helper processes\n- Husk's Java runtime still has no garbage collector, so big apps can run out of memory in long sessions (#191)\n- Touch doesn't work yet in Godot 3 games (#200)\n- Apps with anti-tamper still won't run, and neither will apps that need Google Play services or a Google account\n- Winlator containers don't run\n- The older emulated Android is still slow. Use the translation layer for games\n\n## Thanks\nThanks to @RedsonBr140, @rakleed, @nanomolydev, @Na-Bian, @M1p0, @xiaoxin902, @younggglcy, @RageMC, @maojhx and @ruditimmermans for their work on this release, and to everyone who sent logs and crash reports ❤️\n\n## Links\n- Website: https://itslevii.dev\n\n\nUpstream release: https://github.com/Leviidev/Husk/releases/tag/3.5",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5/Husk.ipa",
+          "size": 316417852,
+          "minOSVersion": "15.5"
+        },
+        {
           "version": "3.4",
           "buildVersion": "149",
           "date": "2026-11-05",
@@ -5150,6 +5204,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iCube",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1693",
+          "date": "2026-12-26",
+          "localizedDescription": "iCube nightly #1693 · unsigned iOS build\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1693.ipa",
+          "size": 145911994,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1687",
