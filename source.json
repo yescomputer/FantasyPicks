@@ -105,7 +105,15 @@
     "cz.kolbi.wqfiles",
     "com.linkpass888.airbeep",
     "com.kamui.escape",
-    "app.local.iPadn"
+    "app.local.iPadn",
+    "com.willfaust.madeora",
+    "com.armsx2.ios",
+    "com.nuvio.media",
+    "com.aether.ps4ios",
+    "com.leviidev.podium",
+    "com.utsuro.app",
+    "app.fathom.emulator",
+    "com.chachirie.FlycastiOS"
   ],
   "apps": [
     {
@@ -5779,6 +5787,243 @@
         "privacy": {
           "NSFaceIDUsageDescription": "使用面容 ID 解锁 iPadn。",
           "NSLocalNetworkUsageDescription": "通过本机回环地址加载签名资源和提供安装包文件，查找本机的安装服务，并在你开启「Wi‑Fi 传输」时向同一网络的电脑提供安装包。"
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "com.willfaust.madeora",
+      "versions": [
+        {
+          "version": "0.3.23",
+          "buildVersion": "323",
+          "date": "2026-12-27",
+          "localizedDescription": "**New since 0.3.19** (0.3.20 to 0.3.22 were test builds: everything in them is here)\n\n<!-- news: Runtime downloads that carry on after a stall, message boxes that take taps, and fixes for Halo MCC and Fallout 76. -->\n\n**The app**\n- Downloads in Settings > Runtimes try again and go on where they stopped, instead of ending with \"The request timed out\"\n- A Steam download now says why it doesn't come from a PC on your network, and Madeira finds some PCs it used to miss\n- When Steam refuses to start a game, the start screen says so and tells you what to do, instead of \"Steam is installing content\"\n- Madeira goes back to the Library after you leave a game that was started by a launcher, instead of staying on its last picture\n- The app icon is lit from behind, and it should show your wallpaper through it with the iPhone's Clear icon look\n\n**Games**\n- OK and X on a game's own message box should take taps, also when the box is drawn over the game\n- Resident Evil Requiem and other DirectX 12 games should no longer stop when Apple's shader converter crashes once: Madeira tries again\n- Halo: The Master Chief Collection should get past its loading screen to the Microsoft sign-in on the first start\n- Fallout 76 should no longer close right at the start\n- Minecraft Dungeons II (Xbox copy) is told that you are signed in and online\n- Overwatch gets two more fixes. It still doesn't get into the game\n- Aokana has new recommended settings (thanks to wenze-allen)\n\n**Before you install**\n- It installs over the version you have and uses the same app ID. The build number is 323.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n\n**What might not work yet**\n- This version has passed its tests on a computer and has run once on an iPad. It has not been run on an iPhone yet, and the new fixes are not confirmed on a device. If something is worse than before, 0.3.19 is still here to download, and a report with Get Help in the app helps.\n- Madeira's own VPN for JIT needs a paid certificate and a signer that allows it. If it stays off, LocalDevVPN works as before.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.23-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible without him. Support him on Cash App: [&#36;willfaustcubergang](https://cash.app/$willfaustcubergang)\n\nIf Madeira got your game running, a coffee helps keep the fixes coming. It pays for the Get Help server and Claude. https://buymeacoffee.com/camhawk\n\n\nUpstream release: https://github.com/willfaust/Madeira/releases/tag/v0.3.23",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
+          "size": 446446934,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "name": "Madeira",
+      "developerName": "willfaust",
+      "subtitle": "在非越狱 iPhone 上运行 Windows PC 游戏",
+      "localizedDescription": "Madeira 是一款开源的 iOS Windows PC 游戏运行环境，通过 FEX-Emu、Wine 11 与 DXMT 将 x86-64 游戏转译至 Metal 渲染，支持 Steam 登录与云存档、手柄及键鼠。安装包体积约 426 MB，IPA 标注最低系统版本为 iOS 18.0（其中内置 JIT Helper 扩展及官方指南要求 iOS 26.0+），需配合 JIT 运行；内置 Tunnel 扩展声明了 NetworkExtension 权限，免费 Apple ID 侧载可配合 WireGuard 回环 VPN 使用。本条目仅索引原作者 GitHub Releases 中发布的稳定版 IPA。",
+      "iconURL": "https://raw.githubusercontent.com/willfaust/Madeira/v0.3.23/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#4185A9",
+      "category": "games",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "com.apple.developer.networking.networkextension",
+          "com.apple.security.cs.allow-jit",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "Madeira uses Bluetooth to read the side buttons of a Logitech mouse, so games see them held down.",
+          "NSLocalNetworkUsageDescription": "Madeira uses the local network to pair with this device for JIT, without a computer, and to download Steam games from a PC on this network.",
+          "NSPhotoLibraryAddUsageDescription": "Madeira saves the screenshots you take in a game to your photo library. It never reads your photos."
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "com.armsx2.ios",
+      "versions": [
+        {
+          "version": "2.5.2",
+          "buildVersion": "252",
+          "date": "2026-08-06",
+          "localizedDescription": "https://github.com/ARMSX2/ARMSX2/releases/tag/iOSv2.5.2\n\nFrame rate cap\n\n@Henyckma added an FPS cap that limits presentation only. The game and the audio keep running at full speed, so it costs nothing in emulation and gives back battery and heat instead. Targets are 15, 23.976, 29.94, 30, 45, 59.97, 60, 90 and 120, set globally or per game. The gain is biggest at 2x and 3x internal resolution, where the passes it skips cover the most pixels. Selecting 30 FPS used to halve emulation and audio speed, which is fixed, and FPS profiles from earlier builds carry over without losing the cadence you picked.\n\nCrashes and freezes\n\nFixed a crash in games like Namco Museum 50th Anniversary, which turned out to be an out of bounds write in the virtual memory page protection table. Fixed a freeze in readback heavy scenes with Hardware Download Mode set to Unsynchronized. Rogue Galaxy no longer stalls the graphics thread around 7.5 ms every frame on a depth probe readback, about a fifth of the frame on an M2. The last two are bmdhacks. Saving per game settings could also leave the game frozen a second or two later, which is covered below.\n\nSprite hacks\n\nAlign Sprite and Merge Sprite apply when you switch them off. This was the third report of that bug and the fifth attempt at it, and the earlier ones all fixed the global screen while leaving everything around it alone. Per game, those rows greyed out whenever GameDB Graphics Fixes was on, kept showing their old value, and got written back on every save. Align Sprite, Merge Sprite and Wild Arms Offset are one Use Global / Off / On picker each now, and they no longer need manual hacks mode. Setting one claims that fix, so the game database stops overriding it while keeping every other fix for the game. Texture Inside RT, Native Scaling, Bilinear Upscale, Unscaled Palette Draw, Preload Frame Data and Disable Partial Invalidation had the same bug and were fixed with it. None of these do anything at 1x internal resolution, which is by design.\n\nPer-game settings\n\nTurning on Use Per-Game Overrides used to soften text and edges: enabling it copied six graphics keys into the per game file, and one of those forced a blend deinterlace that also suppressed the game's own database fix. Only the settings you change are written now. Saving in that panel could also leave the game frozen a second or two later while the emulator carried on at full speed, because metadata scans share one disc image with the running game and a scan during play left it holding a closed disc.\n\nThe Renderer picker never saved a change made while a game was running, so it never applied either. It saves now, and it moved from Fixes & Compatibility to the Graphics tab where people kept looking for it. It still applies at the next boot of that game. Saving the panel is quicker too: it used to fire one full settings reload per field written, 71 of them for a single Save.\n\nSettings\n\nEvery slider, stepper and typed number is one control now, and each setting is described once instead of once per screen. The FPS target had three different sets of bounds across three screens. Sliders stop on values people actually pick, every stop list holds the default so reset lands on one, and typing still reaches anything in between. Per game numbers can inherit the global value instead of choosing from a short list. The dynamic background sliders stay continuous, since every value there is a legitimate one, but they snap to the precision they print: a row could read 50% while storing 0.4973, which also left the reset arrow comparing against the hidden value.\n\nApplying the Default preset asks first and then resets every setting, with the Default row showing as active afterwards, and Reset Graphics and Reset Emulator no longer reach into settings they do not show or drag Frame Pacing to Custom on the way. Buffer Size and Output Latency are sliders on Fra\n\n…",
+          "downloadURL": "https://ios.armsx2.net/ipas/ARMSX2-iOS-2.5.2.ipa",
+          "size": 26425138,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "name": "ARMSX2 iOS",
+      "developerName": "ARMSX2",
+      "subtitle": "原生 ARM64 的开源 PS2 模拟器",
+      "localizedDescription": "ARMSX2 iOS 是基于 PCSX2 移植的原生 ARM64 PlayStation 2 模拟器，支持 iOS 17.0 或更高版本，提供自定义按键皮肤、RetroAchievements、即时存档与虚拟记忆卡等功能。需要用户自行准备 PS2 BIOS 与游戏镜像，完整帧率运行需配合 JIT（无 JIT 时将回退至解释器模式）。本条目仅索引官方软件源（ios.armsx2.net）中发布的稳定版 IPA。",
+      "iconURL": "https://ios.armsx2.net/assets/icon.png?v=d83ffc2a",
+      "tintColor": "#4185A9",
+      "category": "games",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "ARMSX2 uses local network access for PS2 online play through DEV9 sockets.",
+          "NSMotionUsageDescription": "ARMSX2 uses device motion to control the emulated right analog stick when Gyroscope Camera is enabled."
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "com.nuvio.media",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "160",
+          "date": "2026-11-21",
+          "localizedDescription": "- c31c30e1 fix(player): ignore gesture insets for bottom controls on android @skoruppa  \r\n- 4baf886e fix(ios): keep downloads out of iCloud and computer backups @claude  \r\n- f81edc65 fix(debrid): match TorBox alternative-hash cache answers @WhiteGiso  \r\n- 103c5e07 fix(trakt): prevent unbounded library refresh queue @enricopro  \r\n\n\nUpstream release: https://github.com/NuvioMedia/NuvioMobile/releases/tag/1.0.1",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.0.1/nuvio-1.0.1-full-release.ipa",
+          "size": 69936384,
+          "minOSVersion": "16.1"
+        }
+      ],
+      "name": "Nuvio",
+      "developerName": "NuvioMedia",
+      "subtitle": "开源插件化跨平台影视流媒体播放器",
+      "localizedDescription": "Nuvio 是一款开源影视流媒体播放与媒体库管理应用，支持接入自定义插件与媒体源，提供海报墙、评分、字幕和跨设备播放进度同步。不包含任何内置片源，媒体来源需由用户自行配置。本条目仅索引原作者 GitHub Releases 中发布的稳定版 iOS IPA。",
+      "iconURL": "https://raw.githubusercontent.com/NuvioMedia/NuvioMobile/1.0.1/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+      "tintColor": "#4185A9",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "com.aether.ps4ios",
+      "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "12",
+          "date": "2026-09-12",
+          "localizedDescription": "## What's Changed\r\n* Prevent iOS crash on first launch in a fresh sandbox by @hernan0078 in https://github.com/Leviidev/AetherPS4/pull/5\r\n* Add 'Continue Anyway' button to SetupCheckView by @itsjaylmao in https://github.com/Leviidev/AetherPS4/pull/7\r\n* Improve iOS runtime compatibility and startup feedback by @hernan0078 in https://github.com/Leviidev/AetherPS4/pull/6\r\n* Replace Minecraft with Rocket League in README by @itsjaylmao in https://github.com/Leviidev/AetherPS4/pull/9\r\n\r\n## New Contributors\r\n* @hernan0078 made their first contribution in https://github.com/Leviidev/AetherPS4/pull/5\r\n* @itsjaylmao made their first contribution in https://github.com/Leviidev/AetherPS4/pull/7\r\n\r\n**Full Changelog**: https://github.com/Leviidev/AetherPS4/compare/v1.0.1...v1.2\n\nUpstream release: https://github.com/Leviidev/AetherPS4/releases/tag/v1.2",
+          "downloadURL": "https://github.com/Leviidev/AetherPS4/releases/download/v1.2/AetherPS4-iOS.ipa",
+          "size": 34208394,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "name": "AetherPS4",
+      "developerName": "Leviidev",
+      "subtitle": "实验性 iOS PlayStation 4 模拟器",
+      "localizedDescription": "AetherPS4 是一款基于 shadPS4 与 ARM64 移植版 FEXCore JIT 构建的实验性 PlayStation 4 模拟器，采用原生 SwiftUI 界面，需要 iOS 17.4 或更高版本并配合 JIT 运行，游戏文件需由用户自行准备。本条目仅索引原作者 GitHub Releases 中发布的稳定版 IPA。",
+      "iconURL": "https://raw.githubusercontent.com/Leviidev/AetherPS4/v1.2/AetherPS4-iOS/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#4185A9",
+      "category": "games",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "bundleIdentifier": "com.leviidev.podium",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "10",
+          "date": "2026-10-01",
+          "localizedDescription": "Welcome to Podium 0.1.0!\r\n\r\nPodium is a iPod Touch emulator for iOS and currently **only** emulates iOS 6.1.6 with the iPod Touch (4th gen.). You can try other software versions and devices, but are probably going to fail as they aren't compatible. I hope you enjoy this release, and remember for JIT, you **must** use **universal.js** in StikDebug. TrollStore / Dopamine support soon.\n\nUpstream release: https://github.com/Leviidev/Podium/releases/tag/0.1.0",
+          "downloadURL": "https://github.com/Leviidev/Podium/releases/download/0.1.0/Podium_v0.1.0.ipa",
+          "size": 5193178,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "name": "Podium",
+      "developerName": "Leviidev",
+      "subtitle": "经典 iPod Touch 怀旧模拟器",
+      "localizedDescription": "Podium 是一款适用于 iPhone 和 iPad 的经典 iPod Touch 模拟器，当前主要面向第 4 代 iPod Touch（iOS 6.1.6），需 iOS 17.0 或更高版本（在 iOS 17.4+ 可配合 StikDebug 启用 JIT），固件文件需由用户自行准备。本条目仅索引原作者 GitHub Releases 中发布的稳定版 IPA。",
+      "iconURL": "https://raw.githubusercontent.com/Leviidev/Podium/0.1.0/Podium/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#4185A9",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "bundleIdentifier": "com.utsuro.app",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "buildVersion": "1",
+          "date": "2026-11-01",
+          "localizedDescription": "## Running Games:\nMinecraft: Xbox One Edition - 60 FPS\nRocket League - 60 FPS\nSonic Mania - 60 FPS\n\nThese are all confirmed to be running games, everything else is unconfirmed\n\n## Installation\nSideload Utsuro.ipa and open the app. Import your Xbox One Dump, enable JIT and get to playing!\n\n## Issues\nIf any bugs / issues occur, report it to the GitHub or in my Discord Server.\n\nLinks:\nDiscord Server: https://itslevii.dev/discord\nEmail: hello@itslevii.dev\n\n\nUpstream release: https://github.com/Leviidev/Utsuro/releases/tag/0.1.0",
+          "downloadURL": "https://github.com/Leviidev/Utsuro/releases/download/0.1.0/Utsuro.ipa",
+          "size": 5423119,
+          "minOSVersion": "17.4"
+        }
+      ],
+      "name": "Utsuro",
+      "developerName": "Leviidev",
+      "subtitle": "早期实验性 Xbox One 转译层",
+      "localizedDescription": "Utsuro 是基于 FEXCore 构建的早期实验性 Xbox One（Durango）用户态转译层，需要 iOS 17.4 或更高版本（内置 JIT Helper 扩展标注最低 iOS 26.0）并配合 JIT 运行。项目处于早期 Alpha 阶段，作者目前主要在 macOS 验证，iOS 构建尚未完成全面真机测试。本条目仅索引原作者 GitHub Releases 中发布的 Utsuro.ipa。",
+      "iconURL": "https://raw.githubusercontent.com/Leviidev/Utsuro/0.1.0/ios/Utsuro/Assets.xcassets/AppIcon.appiconset/icon.png",
+      "tintColor": "#4185A9",
+      "category": "games",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.extended-virtual-addressing",
+          "com.apple.developer.kernel.increased-memory-limit",
+          "dynamic-codesigning",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Utsuro uses the local network to pair with this iPhone for JIT, without a computer."
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "app.fathom.emulator",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-09-14",
+          "localizedDescription": "An x86-64 PC emulator for iOS, running guest code on FEXCore.\n\n2048 and tic tac toe both run. Add them from the Library tab and play with the on-screen arrow keys.\n\n**Downloads**\n- `Fathom.ipa` - the app, unsigned, for sideloading. Needs StikDebug attached for JIT.\n- `tictactoe` - arrows move, Enter places, against a minimax bot that cannot be beaten.\n- `play2048` - arrows slide the board.\n\nCopy the two game binaries into Fathom's Programs folder, or import them from the Library tab.\n\n\nUpstream release: https://github.com/Leviidev/Fathom/releases/tag/v1.0.0",
+          "downloadURL": "https://github.com/Leviidev/Fathom/releases/download/v1.0.0/Fathom.ipa",
+          "size": 1175175,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "name": "Fathom",
+      "developerName": "Leviidev",
+      "subtitle": "基于 FEXCore 的 iOS x86-64 PC 模拟器",
+      "localizedDescription": "Fathom 是一款基于 FEXCore 动态重编译与 Linux 系统调用层的 iOS x86-64 PC 模拟器，采用原生 SwiftUI 界面，可在 iPhone 与 iPad（iOS 18.0+）上导入并运行 x86-64 Linux 可执行程序，需配合 StikDebug 等工具启用 JIT。本条目仅索引原作者 GitHub Releases 中发布的 Fathom.ipa。",
+      "iconURL": "https://raw.githubusercontent.com/Leviidev/Fathom/v1.0.0/Fathom/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "tintColor": "#4185A9",
+      "category": "utilities",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    },
+    {
+      "bundleIdentifier": "com.chachirie.FlycastiOS",
+      "versions": [
+        {
+          "version": "v2.6",
+          "buildVersion": "0bf07958a",
+          "date": "2026-01-22",
+          "localizedDescription": "TXM and Non-TXM devices tested and working with iOS26. \r\n- **[StikDebug 2.3.7](https://github.com/StephenDev0/StikDebug/releases/tag/2.3.7)** (required for debugging)\r\n-   - Flycast-iOS automatically routes to the correct .js\n\nUpstream release: https://github.com/chachillie/Flycast-iOS/releases/tag/v1.0",
+          "downloadURL": "https://github.com/chachillie/Flycast-iOS/releases/download/v1.0/Flycast-iOS.ipa",
+          "size": 8292812,
+          "minOSVersion": "12.0"
+        }
+      ],
+      "name": "Flycast",
+      "developerName": "chachillie",
+      "subtitle": "支持 StikDebug JIT 的 Dreamcast 模拟器",
+      "localizedDescription": "Flycast（chachillie/Flycast-iOS）是面向 iOS 26 与 StikDebug JIT 适配的 Sega Dreamcast、Naomi、Naomi 2 与 Atomiswave 开源模拟器分支。游戏镜像与 BIOS 文件需由用户自行准备。本条目仅索引原作者 GitHub Releases 中发布的稳定版 Flycast-iOS.ipa。",
+      "iconURL": "https://raw.githubusercontent.com/chachillie/Flycast-iOS/v1.0/shell/linux/flycast.png",
+      "tintColor": "#4185A9",
+      "category": "games",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.kernel.increased-memory-limit",
+          "get-task-allow"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Flycast uses the local network to find and communicate with AltServer.",
+          "NSMicrophoneUsageDescription": "Flycast requires microphone access to emulate the Dreamcast microphone",
+          "NSPhotoLibraryAddUsageDescription": "Flycast can save screenshots to your Photo library."
         }
       }
     }

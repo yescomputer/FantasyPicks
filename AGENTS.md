@@ -99,6 +99,14 @@
 | AirBeep | `LinkPass888/AirBeep` | `^airbeep-v[0-9.]+-unsigned\.ipa$` |
 | Gester | `sasobhabha/Gester` | `^Gester-[0-9.]+\.ipa$` |
 | iPadn | `mengangs/ipadn` | `^iPadn-[0-9.]+-unsigned\.ipa$` |
+| Madeira | `willfaust/Madeira` | `^Madeira-.*\.ipa$` |
+| ARMSX2 iOS | `https://ios.armsx2.net/apps.json` | `com.armsx2.ios` |
+| Nuvio | `NuvioMedia/NuvioMobile` | `^nuvio-.*-full-release\.ipa$` |
+| AetherPS4 | `Leviidev/AetherPS4` | `^AetherPS4-iOS\.ipa$` |
+| Podium | `Leviidev/Podium` | `^Podium_v.*\.ipa$` |
+| Utsuro | `Leviidev/Utsuro` | `^Utsuro\.ipa$` |
+| Fathom | `Leviidev/Fathom` | `^Fathom\.ipa$` |
+| Flycast | `chachillie/Flycast-iOS` | `^Flycast-iOS\.ipa$` |
 
 ## 文件说明
 

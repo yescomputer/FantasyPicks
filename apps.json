@@ -2222,5 +2222,168 @@
         "NSLocalNetworkUsageDescription": "通过本机回环地址加载签名资源和提供安装包文件，查找本机的安装服务，并在你开启「Wi‑Fi 传输」时向同一网络的电脑提供安装包。"
       }
     }
+  },
+  {
+    "name": "Madeira",
+    "github": "willfaust/Madeira",
+    "assetRegex": "^Madeira-.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "willfaust",
+    "subtitle": "在非越狱 iPhone 上运行 Windows PC 游戏",
+    "description": "Madeira 是一款开源的 iOS Windows PC 游戏运行环境，通过 FEX-Emu、Wine 11 与 DXMT 将 x86-64 游戏转译至 Metal 渲染，支持 Steam 登录与云存档、手柄及键鼠。安装包体积约 426 MB，IPA 标注最低系统版本为 iOS 18.0（其中内置 JIT Helper 扩展及官方指南要求 iOS 26.0+），需配合 JIT 运行；内置 Tunnel 扩展声明了 NetworkExtension 权限，免费 Apple ID 侧载可配合 WireGuard 回环 VPN 使用。本条目仅索引原作者 GitHub Releases 中发布的稳定版 IPA。",
+    "iconURL": "https://raw.githubusercontent.com/willfaust/Madeira/v0.3.23/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "category": "games",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.developer.kernel.extended-virtual-addressing",
+        "com.apple.developer.kernel.increased-memory-limit",
+        "com.apple.developer.networking.networkextension",
+        "com.apple.security.cs.allow-jit",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSBluetoothAlwaysUsageDescription": "Madeira uses Bluetooth to read the side buttons of a Logitech mouse, so games see them held down.",
+        "NSLocalNetworkUsageDescription": "Madeira uses the local network to pair with this device for JIT, without a computer, and to download Steam games from a PC on this network.",
+        "NSPhotoLibraryAddUsageDescription": "Madeira saves the screenshots you take in a game to your photo library. It never reads your photos."
+      }
+    }
+  },
+  {
+    "name": "ARMSX2 iOS",
+    "sourceURL": "https://ios.armsx2.net/apps.json",
+    "bundleIdentifier": "com.armsx2.ios",
+    "developerName": "ARMSX2",
+    "subtitle": "原生 ARM64 的开源 PS2 模拟器",
+    "description": "ARMSX2 iOS 是基于 PCSX2 移植的原生 ARM64 PlayStation 2 模拟器，支持 iOS 17.0 或更高版本，提供自定义按键皮肤、RetroAchievements、即时存档与虚拟记忆卡等功能。需要用户自行准备 PS2 BIOS 与游戏镜像，完整帧率运行需配合 JIT（无 JIT 时将回退至解释器模式）。本条目仅索引官方软件源（ios.armsx2.net）中发布的稳定版 IPA。",
+    "iconURL": "https://ios.armsx2.net/assets/icon.png?v=d83ffc2a",
+    "category": "games",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "ARMSX2 uses local network access for PS2 online play through DEV9 sockets.",
+        "NSMotionUsageDescription": "ARMSX2 uses device motion to control the emulated right analog stick when Gyroscope Camera is enabled."
+      }
+    }
+  },
+  {
+    "name": "Nuvio",
+    "github": "NuvioMedia/NuvioMobile",
+    "assetRegex": "^nuvio-.*-full-release\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 100,
+    "developerName": "NuvioMedia",
+    "subtitle": "开源插件化跨平台影视流媒体播放器",
+    "description": "Nuvio 是一款开源影视流媒体播放与媒体库管理应用，支持接入自定义插件与媒体源，提供海报墙、评分、字幕和跨设备播放进度同步。不包含任何内置片源，媒体来源需由用户自行配置。本条目仅索引原作者 GitHub Releases 中发布的稳定版 iOS IPA。",
+    "iconURL": "https://raw.githubusercontent.com/NuvioMedia/NuvioMobile/1.0.1/iosApp/iosApp/Assets.xcassets/AppIcon.appiconset/app-icon-1024.png",
+    "category": "entertainment",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "Nuvio connects to media servers on your local network."
+      }
+    }
+  },
+  {
+    "name": "AetherPS4",
+    "github": "Leviidev/AetherPS4",
+    "assetRegex": "^AetherPS4-iOS\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "Leviidev",
+    "subtitle": "实验性 iOS PlayStation 4 模拟器",
+    "description": "AetherPS4 是一款基于 shadPS4 与 ARM64 移植版 FEXCore JIT 构建的实验性 PlayStation 4 模拟器，采用原生 SwiftUI 界面，需要 iOS 17.4 或更高版本并配合 JIT 运行，游戏文件需由用户自行准备。本条目仅索引原作者 GitHub Releases 中发布的稳定版 IPA。",
+    "iconURL": "https://raw.githubusercontent.com/Leviidev/AetherPS4/v1.2/AetherPS4-iOS/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "category": "games",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {}
+    }
+  },
+  {
+    "name": "Podium",
+    "github": "Leviidev/Podium",
+    "assetRegex": "^Podium_v.*\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "Leviidev",
+    "subtitle": "经典 iPod Touch 怀旧模拟器",
+    "description": "Podium 是一款适用于 iPhone 和 iPad 的经典 iPod Touch 模拟器，当前主要面向第 4 代 iPod Touch（iOS 6.1.6），需 iOS 17.0 或更高版本（在 iOS 17.4+ 可配合 StikDebug 启用 JIT），固件文件需由用户自行准备。本条目仅索引原作者 GitHub Releases 中发布的稳定版 IPA。",
+    "iconURL": "https://raw.githubusercontent.com/Leviidev/Podium/0.1.0/Podium/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+    "category": "entertainment",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {}
+    }
+  },
+  {
+    "name": "Utsuro",
+    "github": "Leviidev/Utsuro",
+    "assetRegex": "^Utsuro\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "Leviidev",
+    "subtitle": "早期实验性 Xbox One 转译层",
+    "description": "Utsuro 是基于 FEXCore 构建的早期实验性 Xbox One（Durango）用户态转译层，需要 iOS 17.4 或更高版本（内置 JIT Helper 扩展标注最低 iOS 26.0）并配合 JIT 运行。项目处于早期 Alpha 阶段，作者目前主要在 macOS 验证，iOS 构建尚未完成全面真机测试。本条目仅索引原作者 GitHub Releases 中发布的 Utsuro.ipa。",
+    "iconURL": "https://raw.githubusercontent.com/Leviidev/Utsuro/0.1.0/ios/Utsuro/Assets.xcassets/AppIcon.appiconset/icon.png",
+    "category": "games",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.developer.kernel.extended-virtual-addressing",
+        "com.apple.developer.kernel.increased-memory-limit",
+        "dynamic-codesigning",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "Utsuro uses the local network to pair with this iPhone for JIT, without a computer."
+      }
+    }
+  },
+  {
+    "name": "Fathom",
+    "github": "Leviidev/Fathom",
+    "assetRegex": "^Fathom\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "Leviidev",
+    "subtitle": "基于 FEXCore 的 iOS x86-64 PC 模拟器",
+    "description": "Fathom 是一款基于 FEXCore 动态重编译与 Linux 系统调用层的 iOS x86-64 PC 模拟器，采用原生 SwiftUI 界面，可在 iPhone 与 iPad（iOS 18.0+）上导入并运行 x86-64 Linux 可执行程序，需配合 StikDebug 等工具启用 JIT。本条目仅索引原作者 GitHub Releases 中发布的 Fathom.ipa。",
+    "iconURL": "https://raw.githubusercontent.com/Leviidev/Fathom/v1.0.0/Fathom/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "category": "utilities",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {}
+    }
+  },
+  {
+    "name": "Flycast",
+    "github": "chachillie/Flycast-iOS",
+    "assetRegex": "^Flycast-iOS\\.ipa$",
+    "includePrereleases": false,
+    "releaseLimit": 30,
+    "developerName": "chachillie",
+    "subtitle": "支持 StikDebug JIT 的 Dreamcast 模拟器",
+    "description": "Flycast（chachillie/Flycast-iOS）是面向 iOS 26 与 StikDebug JIT 适配的 Sega Dreamcast、Naomi、Naomi 2 与 Atomiswave 开源模拟器分支。游戏镜像与 BIOS 文件需由用户自行准备。本条目仅索引原作者 GitHub Releases 中发布的稳定版 Flycast-iOS.ipa。",
+    "iconURL": "https://raw.githubusercontent.com/chachillie/Flycast-iOS/v1.0/shell/linux/flycast.png",
+    "category": "games",
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [
+        "com.apple.developer.kernel.increased-memory-limit",
+        "get-task-allow"
+      ],
+      "privacy": {
+        "NSLocalNetworkUsageDescription": "Flycast uses the local network to find and communicate with AltServer.",
+        "NSMicrophoneUsageDescription": "Flycast requires microphone access to emulate the Dreamcast microphone",
+        "NSPhotoLibraryAddUsageDescription": "Flycast can save screenshots to your Photo library."
+      }
+    }
   }
 ]
