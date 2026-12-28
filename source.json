@@ -290,6 +290,15 @@
       "versions": [
         {
           "version": "2.2.2",
+          "buildVersion": "5726",
+          "date": "2026-12-27",
+          "localizedDescription": "修复 #3796 #3824\r\n修复 #3801 by @prolet1966\r\n修复 #3792 by @ShionjiArt\r\n修复 #3773 by @xiaquwan1001\r\n\r\n直播支持长按点赞点亮灯牌 #3776 co-by @Rim-World\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre2",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre2/PiliPlus_ios_2.2.2%2B5726.ipa",
+          "size": 25155285,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "2.2.2",
           "buildVersion": "5717",
           "date": "2026-12-26",
           "localizedDescription": "支持离线听音频\r\n支持只缓存视频音频\r\n支持自动刷新账号 Token\r\n合集列表支持缓存所有分 P\r\n媒体通知添加切换上/下一个按钮\r\n支持极验v4登录验证 #3766 by @a2722 \r\n支持复制直播弹幕/SC 文本 #3729 by @SummerRay160\r\n其他\r\n\r\n修复 bug\r\n修复 #3611 #3675\r\n修复视频 CDN 链接\r\n修复 #3608 by @milk2715093695\r\n修复 HTTP/2 #3712 by @wulian-blink\r\nLinux 去掉最小窗口限制 #3579 by @AoiAihana\r\n修复 macOS 窗口问题 #3672 by @milk2715093695\n\nUpstream release: https://github.com/bggRGjQaUbCoE/PiliPlus/releases/tag/2.2.2-pre",
@@ -2057,6 +2066,15 @@
       "bundleIdentifier": "local.ipalab.app",
       "versions": [
         {
+          "version": "1.1.7",
+          "buildVersion": "17",
+          "date": "2026-12-27",
+          "localizedDescription": "# IPA Decrypt · macOS 1.2.8 / iOS 1.1.7\n\nThis maintenance release improves App Store request diagnostics on both platforms and adds dark and tinted app icons on iOS.\n\n## macOS 1.2.8 (build 20)\n\n- Failed store requests now show redacted Apple failure codes and HTTP status values in error messages and failed processing records. This covers free-license acquisition, version lookup and download requests.\n- Preserve the numeric Apple failure code when a `2059` temporarily-unavailable response triggers a fallback purchase attempt that also fails.\n\n## iOS 1.1.7 (build 17)\n\n- Include the same App Store request diagnostics and retry-code preservation as macOS.\n- Add dark and tinted app icon variants for iOS 18 and later appearance modes. The icons were originally designed and contributed by [@zclg7766-beep](https://github.com/zclg7766-beep) ([#14](https://github.com/Re13orn/IPA-Decrypt/issues/14)).\n\n## Validation\n\n- macOS and iOS Release builds pass.\n- Go tests cover numeric failure-code classification, fallback retry metadata preservation and redaction of raw error text; the offline Swift suite passes.\n- iOS `Assets.car` contains light, `UIAppearanceDark` and `ISAppearanceTintable` 1024×1024 AppIcon renditions.\n- The packaged macOS app passes ad-hoc signature verification and offline startup/helper checks; the DMG is mounted and verified.\n- The unsigned iOS device IPA passes installation-resource and platform checks.\n- Release source, dependency-lock and installation checks pass.\n- The failure-diagnostic path was verified with synthetic metadata and bridge tests. The account-specific authorization failure reported in #13 was not reproduced with a real account during this release validation.\n\n## 中文\n\n本次维护更新改进了两端的 App Store 请求诊断，并为 iOS 增加深色与着色应用图标。\n\n- 商店请求失败时，错误提示与失败任务记录会显示脱敏的 Apple 错误码或 HTTP 状态，覆盖免费授权获取、版本查询与下载请求。\n- Apple 返回 `2059` 临时不可用并触发备用购买参数重试时，如果重试仍失败，会保留首次返回的数字错误码。\n- iOS 1.1.7 同步上述诊断修复，并新增适用于 iOS 18 及以上外观模式的深色与着色图标。图标由 [@zclg7766-beep](https://github.com/zclg7766-beep) 原创设计并贡献（[#14](https://github.com/Re13orn/IPA-Decrypt/issues/14)）。\n\n## Downloads / 下载\n\n- `IPA-Decrypt-macOS-1.2.8-arm64.dmg` · Apple Silicon · macOS 15+. Ad-hoc signed and not notarized.\n- `IPA-Decrypt-iOS-1.1.7-unsigned.ipa` · iOS 16+. Sign with a method supported by your device before installation.\n- `IPA-Decrypt-source.zip` · Source preparation archive. Generated runtime resources must be prepared as described in the build guide.\n- `SHA256SUMS` · SHA-256 checksums for all release assets.\n\nThe iOS package is unsigned. macOS uses an ad-hoc signature and requires the standard Gatekeeper confirmation documented in the installation guide.\n\n\nUpstream release: https://github.com/Re13orn/IPA-Decrypt/releases/tag/v1.2.9",
+          "downloadURL": "https://github.com/Re13orn/IPA-Decrypt/releases/download/v1.2.9/IPA-Decrypt-iOS-1.1.7-unsigned.ipa",
+          "size": 100704056,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.6",
           "buildVersion": "16",
           "date": "2026-12-24",
@@ -2120,6 +2138,15 @@
     {
       "bundleIdentifier": "io.nekohasekai.swipterm",
       "versions": [
+        {
+          "version": "0.2.3",
+          "buildVersion": "79",
+          "date": "2026-12-28",
+          "localizedDescription": "* Fixes and improvements\n\nUpstream release: https://github.com/swipt-automation/Swipterm/releases/tag/v0.2.3",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.3/Swipterm.ipa",
+          "size": 46064880,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.2.1",
           "buildVersion": "73",
@@ -2329,6 +2356,15 @@
     {
       "bundleIdentifier": "com.epiboly.legado",
       "versions": [
+        {
+          "version": "0.1.30",
+          "buildVersion": "45",
+          "date": "2026-12-28",
+          "localizedDescription": "小浣熊阅读 0.1.30（构建 45），支持 iOS 和 iPadOS 15.0 及以上。\n\n- 修复部分书源在搜索时触发的闪退。书源较多时限制并发，降低内存占用。（#58）\n- 修复部分文件提供器中无法选择 `.legadobackup` 备份的问题。选中后先校验并显示预览，确认后再合并书库。（#59）\n- 测试书源时可以离开页面，重启后可继续未完成的任务。支持按结果分组，同章比对可标记疑似错章、缺节和重复内容。\n- 「文件管理」支持将本地书或已缓存的网络书导出为 TXT 或 EPUB。可选择章节，导出前可预览缺章、缺图和疑似推广段落。\n- 长按书架上的网络文字书可打开离线副本。可在「其他设置」中开启追更后自动缓存新章，默认仅在 Wi-Fi 下下载。\n- 多人朗读会结合对白前后的动作判断说话者。离线朗读新增多种可选语音包。切换 EPUB 原排版和文字朗读时，结合上下文定位阅读进度。\n\n请下载未签名 IPA，使用自己的签名工具签名后安装。可用同页的 `SHA256SUMS` 校验文件。本版尚未验证真机安装。\n\n应用不提供书源或在线书库，在线阅读和收听有声书请自行导入相应书源。\n\n\nUpstream release: https://github.com/Aminark/legado-ios/releases/tag/v0.1.30",
+          "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.30/legado-ios-v0.1.30-build45-unsigned.ipa",
+          "size": 33691930,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.1.29",
           "buildVersion": "44",
@@ -2662,6 +2698,15 @@
       "bundleIdentifier": "com.github.raoxwup.hakacomic",
       "versions": [
         {
+          "version": "1.2.10",
+          "buildVersion": "2",
+          "date": "2026-12-27",
+          "localizedDescription": "- 新增一键注册，懒得填写或者注册总失败的可以试试，注册成功后记得保存账号密码 #195 #196\r\n- 新增官方的另外5个分流节点，支持线路测速，原「API切换」更名为「线路切换」，建议非必要不要使用分流1，经过测试分流1很多漫画的图片无法正常加载 #199\r\n- 「我的下载」新增按标题搜索，已下载的漫画追加下载新章节时会更新排序 #178\r\n- 阅读页底部工具栏增加当前章节跟页码显示 #177 \r\n- 修复连续分页模式下因屏蔽的漫画过多导致无法加载下一页的问题 #187\r\n- 修复部分用户「我的」页面始终显示加载失败的问题 #194\r\n- 修复排行榜点赞数显示为0或不准确的问题 #197，感谢 @alei37\r\n- 修复连续点击下载全部或发送评论时可能导致页面异常返回的问题 #178 \r\n\r\n另外新建了一个 [Telegram 群](https://t.me/+lPKntXmOl1g5MGE1)，有兴趣的可以进来交流一下，反馈问题或者提建议也可以。\n\nUpstream release: https://github.com/raoxwup/haka_comic/releases/tag/1.2.10",
+          "downloadURL": "https://github.com/raoxwup/haka_comic/releases/download/1.2.10/no-codesign-ios-v1.2.10.ipa",
+          "size": 12867424,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.2.9",
           "buildVersion": "1",
           "date": "2026-12-07",
@@ -2803,6 +2848,15 @@
       "bundleIdentifier": "com.ligg.animeflow",
       "versions": [
         {
+          "version": "2.8.2",
+          "buildVersion": "2.8.2",
+          "date": "2026-12-27",
+          "localizedDescription": "## 更新内容\r\n\r\n# 2.8.2 更新\r\n\r\n## 优化\r\n\r\n- 使用WebSocket管理在线状态，播放器相关事件和心跳不在发送大量请求\r\n- 社区在线数据在登录状态变化时重建数据订阅\r\n\r\n## 修复\r\n\r\n- 修复观看下载的缓存视频资源时剧集观看状态更新异常问题 #135\r\n\r\n## 优化\r\n\r\n- 优化部分ui细节\r\n\r\n## 通知\r\n\r\n- 无法获取弹幕是因为本月(12.25)起弹幕api额度耗尽，下个月恢复。后端已新增缓存服务减缓额度消耗避免再次出现无法获取弹幕的情况。\r\n- 现在不在允许同一平台同时登录一个账号，例如一台android设备登陆了账号a另一台android设备再登录账号a原来设备的账号就会下线但ios设备登录的账号a不受影响\r\n\r\n---\r\n\r\n## 下载\r\n- 每个设备的安装包后缀: ``苹果手机(.ipa)、 安卓手机(.apk)、windows电脑(.zip或.exe)、mac电脑(.dmg)、linux电脑(.tar.gz或.deb)``\r\n- android分多个包: ``v7a(32位架构旧手机或TV)、arm64(新手机,推荐用这个)、x86(模拟器) ``\r\n- windows分多个包: ``.zip(解压直接使用)、.exe(安装后使用，推荐用这个) ``\r\n\n\nUpstream release: https://github.com/openAnimeFlow/AnimeFlow/releases/tag/v2.8.2",
+          "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.8.2/AnimeFlow-ios-2.8.2.ipa",
+          "size": 40144782,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.8.1",
           "buildVersion": "2.8.1",
           "date": "2026-12-18",
@@ -2897,6 +2951,15 @@
     {
       "bundleIdentifier": "com.zarz.mornye",
       "versions": [
+        {
+          "version": "5.6.1",
+          "buildVersion": "185",
+          "date": "2026-12-28",
+          "localizedDescription": "## What's New\n\nMost of the new pages are in the Material style.\n\n### Added\n\n- **Rewind 2026**: Your year in music as a story of moving pages, in the Library until December 31.\n- **New Home, Settings and profile**: Larger pictures, shorter pages and your own covers.\n- **New album, playlist, artist, podcast and audiobook pages**: On phones, tablets and computers.\n- **Lock screen player**: Your music over the Android lock screen in three looks. Turn it on in *Settings > Player > Lock screen*.\n- **AutoEq**: Sound correction for more than 6,000 headphones and earbuds, in a new equalizer.\n- **Audio output**: Choose *Automatic*, *USB DAC*, *USB DAC, direct* or *Hi-res player* on Android, and *Automatic* or *Exclusive* on computers.\n- **Tempo and gain**: See and set a song's BPM, and play up to 12 dB louder or quieter.\n- **Sleep timer**: The music fades out in the last minute.\n- **New Identify Song, Listening statistics, Devices and Extensions pages**.\n- **Settings tab**: Put Settings in the navigation bar in place of Radio.\n- **Computers**: Small windows, a player in the menu bar or tray, more shortcuts, AirPlay on Mac and BluOS players. Thanks @Amonoman.\n\n### Improved\n\n- **Performance**: Smoother scrolling and animations, and a *Performance mode* on Android 13 and later.\n- **Lyrics**: Lines move with the song, and long notes rise letter by letter. Thanks @mattgit-stuff.\n- **Romanization**: On the lock screen, in the notification, the widget and Android Auto, or as the main line in the player.\n- **Mornye Link**: Works over a hotspot or USB tethering, and is translated into every language of the app.\n- **Auto Scan**: Also clears deleted downloads from your history.\n- **Lyrics sources**: Paxsenix now only offers Apple Music.\n\n### Fixed\n\n- Extensions that stopped starting on some phones.\n- Editing a song could empty its other tags.\n- Freezes on some vivo, TECNO, POCO and Pixel phones.\n- *Play* over Bluetooth did nothing after a pause.\n- *USB DAC, direct* stopped when the screen was off.\n- Black window on Zorin OS.\n- Choosing another app icon had no effect.\n- An empty Now Playing page in CarPlay, and the player widget on iPhone.\n- Album covers missing on Discord.\n- Artists listed more than once in the Library.\n\nEvery change is described in the [changelog](https://github.com/mornyeapp/Mornye/blob/v5.6.1/CHANGELOG.md).\n\n---\n\n<details>\n<summary>All changes</summary>\n\n### New Features\n\n- **player**: Put the player over the lock screen in three looks\n- **library**: Let Auto Scan clear deleted downloads from the history\n- **prompts**: Show several messages with their own buttons\n- **link**: Give Devices on computers a page of its own\n- **desktop**: Bring the sleep timer's flower to computers\n- **desktop**: Give Identify Song a page made for computers\n- **statistics**: Give computers a listening page of their own\n- **desktop**: Open an empty Home with nine places\n- **onboarding**: Give computers a first run of their own\n- **player**: Set a song's tempo in beats a minute\n- **player**: Add a gain for songs that are too quiet or too loud\n- **android**: Add a performance mode that asks for processor speed\n- **settings**: Choose the audio output and set it by hand\n- **library**: Turn pages from a list whose songs swipe to the queue\n- **sheets**: Show updates, folders, news and long work with a picture\n- **sheets**: Lift a short question out of its sheet as a card\n- **lyrics**: Keep only the Apple Music source of Paxsenix\n- **notifications**: Redraw everything the app shows outside itself\n- **desktop**: Keep the tray visible and add keyboard controls\n- **link**: Change a computer's songs in one sheet\n- **lyrics**: Keep the options, the editors and their question in one sheet\n- **player**: List receivers and paired devices in the output sheet\n- **player**: Keep the More menu for what its rows open\n- **downloads**: Ask where from in the sheet the downloa\n\n…",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.1/Mornye-v5.6.1-ios-unsigned.ipa",
+          "size": 44161778,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "5.6.0",
           "buildVersion": "184",
@@ -3032,6 +3095,15 @@
     {
       "bundleIdentifier": "com.gstory.cinetry",
       "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "56",
+          "date": "2026-12-28",
+          "localizedDescription": "- 新增弹幕自动匹配，切集时沿用已选来源并加载对应弹幕\r\n- 新增桌面端关闭窗口时最小化到托盘的开关\r\n- 新增自定义主题，支持自选主题色与背景图、调节卡片不透明度\r\n- 新增有声书按章节跳过片头、片尾设置\r\n- 优化桌面端启动逻辑，重复启动时唤起已有窗口\r\n- 优化视频解码兼容性\r\n- 优化音乐与有声书设置面板，整合倍速与睡眠定时，适配手机底部弹出和桌面、TV 居中显示\r\n- 优化推荐页榜单，减少不同栏目间的重复内容，提升分页与影片信息准确性\r\n- 优化点播首页推荐货架为随机或常规内容，不再固定展示最新入库\r\n- 优化 TV 端焦点操作与主题界面适配\r\n- 优化桌面端系统托盘菜单多语言显示，切换语言后即时更新\r\n- 修复切换内核失败后播放状态恢复异常的问题\r\n- 修复 TV 首页焦点无法返回顶部导航的问题\r\n- 修复资源库删除、列表分页与筛选异常\r\n- 修复点播起播异常导致的误跳集、假播放与内核偏好误保存问题\r\n- 修复点播首页切换资源库或点击刷新时无加载提示、数据不更新的问题\n\nUpstream release: https://github.com/gstory0404/Cinetry/releases/tag/1.0.1",
+          "downloadURL": "https://github.com/gstory0404/Cinetry/releases/download/1.0.1/Cinetry_1.0.1%2B56_ios.ipa",
+          "size": 32770816,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "55",
@@ -3419,6 +3491,15 @@
       "bundleIdentifier": "app.cogwheel.conduit",
       "versions": [
         {
+          "version": "4.4.0",
+          "buildVersion": "161",
+          "date": "2026-12-28",
+          "localizedDescription": "## Highlights\n\n- **Answers read aloud by themselves.** Auto-Playback Response in Settings › Voice reads each answer as soon as it is finished. **Auto-Send** sends a dictated message when you pause or tap Stop. (#2948, #2381)\n- **What you write stays.** Files, web pages, notes and knowledge you add stay with their chat when you open another one. A message sent while your session ends, your server is away or a sign-in proxy is in front of it is kept, and goes out afterwards. (#2839, #2869, #2829, #2369, #1987)\n- **A temporary chat asks** before what was said in it goes to a server or provider that hasn't had it. (#2663, #2928, #2963)\n- **Pages, notes and canvases a model makes in Open WebUI 0.14** open from the answer. (#2539, #2614, #2849)\n- **Arabic, Hebrew, Persian and Urdu read from the right**, formulas and diagrams are drawn whole, and a quiet line between messages says when they were written. (#2924, #2940, #2887, #2925)\n- **A failed answer says why**, in the app's language, and what you can do about it. (#2260, #2302, #2348, #2746)\n\n## What behaves differently after the update\n\n- **Answers may be read aloud, and dictated messages sent, without you changing anything,** if Auto-Playback or Auto-Send is on in your Open WebUI account. Both are in Settings › Voice. For Open WebUI chats they are your account's own switches, so turning one off here turns it off on the web too. (#2948, #2381)\n- **Conduit updates its push function or plugin by itself** on servers you administer, where push is on. To stop that, turn off Update Server Plugins Automatically in push settings. (#1944)\n- **A new chat with Temporary Chat on can't be sent to Hermes,** because Hermes saves every chat. (#2963)\n- **Buttons your administrator has switched off are gone.** Until now some of them were shown and failed. (#2287, #2617, #2664)\n- **A server set to always use Tailscale is refused** when Tailscale has no route to it. Set it to Automatic or Direct only to reach it over the ordinary network. (#2056)\n- **The text of documents for Direct and Apple models stays on your device.** After you sign out, reinstall the app or clear its data, attach a document again to go on asking about it. (#2417)\n- **A message waiting in a LibreChat account you left** stays there until you send it. (#2953)\n\n## Chats and answers\n\n- A line with the time stands above a chat's first message, the first of each day, and after a pause of more than an hour. (#2925)\n- Paragraphs, lists, quotes and tables in Arabic, Hebrew, Persian and Urdu begin on the right, and Open WebUI's Text Direction setting is followed. (#2924, #2947)\n- **Formulas:** colours, `\\boldsymbol` and `\\cancel`, letters such as ℝ and ℓ, tall brackets, numbered formulas and tables with lines are drawn. One that can't be drawn shows its source. (#2911, #2919, #2940)\n- **Diagrams:** long labels wrap and stay inside their boxes, and a tall drawing scrolls so that all of it can be seen. (#2885, #2887, #2978)\n- **Failed answers** say what happened and what to do, in the app's language, with the server's own words on a line below. (#2260, #2302, #2746, #2976)\n- **Pages a model makes in Open WebUI 0.14** (artifacts) open from a chip under the answer. If you change something in one, Conduit asks first whether the page may save changes, as everyone who can open it sees them. (#2539, #2566, #2614)\n- Notes and canvases a model made or changed have a chip under the answer. A canvas opens in the browser. (#2849)\n- Files a model shows from a terminal appear in the answer and open on a tap. An HTML file opens as a page, with Source beside it. (#2194, #2435)\n- HTML pages in an answer can be read in dark mode, stand in a box of their own height, and their links work. (#2450, #2451, #2609, #2655, #2815)\n- **Links** to one of your chats, to a shared chat, to a channel or its threads, and to a file on your own server open in the app instead \n\n…",
+          "downloadURL": "https://github.com/cogwheel0/conduit/releases/download/v4.4.0/conduit.ipa",
+          "size": 62341999,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "4.3.5",
           "buildVersion": "160",
           "date": "2026-12-21",
@@ -3462,6 +3543,15 @@
     {
       "bundleIdentifier": "nz.zheha.poki",
       "versions": [
+        {
+          "version": "0.5.7",
+          "buildVersion": "3214",
+          "date": "2026-12-27",
+          "localizedDescription": "Build 3214. Poki Setup 0.2.13.\n\n### Added\n- Added a read-only release preflight command (`npm run release:preflight`) and automated syncing of verified Poki Setup installers across prerelease channels (#1100, #1101).\n\n### Changed\n- Enforced mandatory tail approvals, isolated approval classifier prompts, and expanded multilingual sensitivity rules covering payment, deletion, send, and call actions (#1187).\n- Aligned ChatGPT voice with Codex V3 with a single retry on missing calls (#1104), and stabilized replayed model request prefixes (#1116).\n- Validated the iOS signing cache across account switches and made `lib_TestingInterop` optional (#1186).\n- Pinned Xcode 27.2 for the in-process Gym scorecard, cached simulator builds, and tightened Gym CI handling for mixed simulator identifiers and privacy replies (#1096, #1098, #1102, #1103, #1109).\n\n### Fixed\n- Identified Poki and Poki Setup with their own app names and bundle identifiers in Apple GrandSlam password exchange requests, clarified `-20970` and `-29004` sign-in errors without discarding saved credentials, and bundled Poki Setup 0.2.13 (#1208).\n- Preserved background voice follow-up windows, buffered opening dictation across background switches, and recovered Standard and Fast Voice audio capture after transient system audio interruptions (#1215).\n- Prevented implicit app and connector mention popups while typing email addresses, URLs, domains, or paths (#1191).\n- Allowed escape actions to bypass read-only held state so recovery gestures can proceed (#1188).\n- Guarded `scroll_to` against unintended app switches and wired deferred connector sign-in, including handling missing server info and aborted presentation (#1189, #1133, #1143).\n- Preserved UTF-8 boundaries in streamed Claude replies (#1147) and recognized empty text fields showing placeholder text (#1097).\n- Preserved opening dictation after ChatGPT voice startup fails (#1099), renewed shared ChatGPT grants before interactive sign-in (#1067), kept carried voice history on tool-call boundaries (#948), and omitted cancelled model requests from error diagnostics (#1079).\n- Preserved interrupted task state when restoring backups (#808), reported memory import persistence failures before publishing (#929), and rejected invalid continuation picker numbers (#932).\n- Redacted API keys in failed OpenAI response errors (#1142), retried failed pairing backup writes (#1139), preserved embedded zero bytes and closed SQLite handles in Screen History (#1036, #1037), and used configured model overrides for history summaries (#1035).\n- Hardened memory, notes, and skills persistence and undo handling, including app-scoped fact separation, metadata restoration on imports, newer-edit preservation, and retention caps (#956, #980, #986, #988, #994, #997).\n- Improved reliability across Gemini tool call deduplication and stream parsing (#972, #1126, #1127, #1129, #1130), app name/icon handling (#1052, #1118), and release artifact/extension verification (#1051, #1110, #1111, #1112).\n- Handled missing installed app team metadata and required reliable developer image mount evidence in Poki Setup (#1107, #1125).\n\n### Acknowledgments\n- Thanks to @ZhehanZhang (#1067, #1097, #1098, #1099, #1103, #1104, #1107, #1116, #1125, #1147, #1208), @ScottH1122 (92 memory, history, voice, release, and CI fixes including #948, #956, #972, #980, #986, #988, #994, #997, #1035, #1036, #1037, #1051, #1052, #1079, #1110, #1111, #1112, #1118, #1126, #1127, #1129, #1130, #1133, #1139, #1142, #1143), and @Dreaminmaster (#808, #929, #932).\n\n## Install\n\nPoki 0.5.7. It is `app-0.5.7-beta.1`, unchanged, after its time on the Beta channel.\n\nInstall Poki-external with Poki Setup, or sign it with your own tool (entitlements in Poki-signing.zip). See native/ios-app/README.md.\n\n<details><summary>Full changelog</summary>\n\n### Changes since app-0.5.7-beta.1\n\n</details>\n\n\nUpstream release: https://github.com/JosssphZhou/poki/releases/tag/app-0.5.7",
+          "downloadURL": "https://github.com/JosssphZhou/poki/releases/download/app-0.5.7/Poki-external-0.5.7-3214.ipa",
+          "size": 156170360,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.5.5",
           "buildVersion": "3047",
@@ -3555,6 +3645,15 @@
     {
       "bundleIdentifier": "app.getopencode.mobile",
       "versions": [
+        {
+          "version": "1.0.211",
+          "buildVersion": "211",
+          "date": "2026-12-28",
+          "localizedDescription": "## What's Changed\n* chore(deps): upgrade Expo SDK 58 dependencies and security baseline by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/182\n\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.210...v1.0.211\n\nUpstream release: https://github.com/alvarolorentedev/opencode-mobile/releases/tag/v1.0.211",
+          "downloadURL": "https://github.com/alvarolorentedev/opencode-mobile/releases/download/v1.0.211/opencode-mobile.ipa",
+          "size": 66478843,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.0.209",
           "buildVersion": "209",
@@ -4644,6 +4743,15 @@
       "bundleIdentifier": "com.tntlikely.beecount",
       "versions": [
         {
+          "version": "4.3.1",
+          "buildVersion": "342",
+          "date": "2026-12-27",
+          "localizedDescription": "# BeeCount App 4.3.1\n\n## 用户可见变化\n\n- **正式包启用本地 AI**：Android 和 iOS 正式包默认包含本地文本、图片理解和语音桥接，进入 AI 设置即可下载模型并选择本机能力。\n- **按需下载与校验**：模型权重由用户主动下载，支持 Hugging Face 与魔搭源切换，下载后校验完整性。\n- **保留 4.3.0 年度回顾**：离线 3D 年度回顾、跨年邀请、播放器配乐和加载白屏修复继续包含在本版。\n\n自建云用户请先升级 BeeCount Cloud 1.13.0，再升级 App 4.3.1。\n\n---\n\n\n## 变更记录\n- fix(ios): 保留 SenseVoice framework 标识 (#806) ([a789704f](https://github.com/TNT-Likely/BeeCount/commit/a789704f606be8d0e7a918629fb7647cfe720ea5)) [@TNT-Likely](https://github.com/TNT-Likely)\n- fix(ios): 补齐本地 AI framework 元数据 (#805) ([cf0f717a](https://github.com/TNT-Likely/BeeCount/commit/cf0f717a9dda772d6288aeda3d1baa84b35ca513)) [@TNT-Likely](https://github.com/TNT-Likely)\n- fix(release): 正式包默认启用本地 AI (#804) ([974b6e0c](https://github.com/TNT-Likely/BeeCount/commit/974b6e0c4c6b47acbdbc388b733e5869e1c667ea)) [@TNT-Likely](https://github.com/TNT-Likely)\n\n\n\nUpstream release: https://github.com/TNT-Likely/BeeCount/releases/tag/4.3.1",
+          "downloadURL": "https://github.com/TNT-Likely/BeeCount/releases/download/4.3.1/beecount-4.3.1-unsigned.ipa",
+          "size": 41212749,
+          "minOSVersion": "15.5"
+        },
+        {
           "version": "4.2.0",
           "buildVersion": "338",
           "date": "2026-12-20",
@@ -4942,6 +5050,15 @@
       "bundleIdentifier": "com.husk.app",
       "versions": [
         {
+          "version": "3.5.1",
+          "buildVersion": "151",
+          "date": "2026-12-27",
+          "localizedDescription": "## What's new?\n\n3.5.1 fixes the in-app file importer on iOS 27. Picking files never called back when the sheet listed files and folders together, so APKs and other files chosen that way never arrived.\n\n### File importer on iOS 27\n- The in-app picker finishes when you pick files from a sheet that also lists folders\n- Importing APKs and other files through that picker works again on iOS 27\n\n## Known Issues\n- Android 17 can't share a session with JIT. If JIT is on or still turning on, Husk asks you to close it. Open it again and Android 17 starts by itself, without JIT\n- Android 17 can hit a GPU fault after it boots, which can close Husk. We've seen this on an iPad (10th generation)\n- Without JIT, Minecraft, some Flutter apps and some LÖVE games can fail\n- Browsers (Firefox, Brave, Opera) don't run yet because they need separate helper processes\n- Husk's Java runtime still has no garbage collector, so big apps can run out of memory in long sessions (#191)\n- Touch doesn't work yet in Godot 3 games (#200)\n- Apps with anti-tamper still won't run, and neither will apps that need Google Play services or a Google account\n- Winlator containers don't run\n- The older emulated Android is still slow. Use the translation layer for games\n\n## Thanks\nThanks to @RedsonBr140, @rakleed, @nanomolydev, @Na-Bian, @M1p0, @xiaoxin902, @younggglcy, @RageMC, @maojhx and @ruditimmermans for their work on this release, and to everyone who sent logs and crash reports ❤️\n\n## Links\n- Website: https://itslevii.dev\n\n\nUpstream release: https://github.com/Leviidev/Husk/releases/tag/3.5.1",
+          "downloadURL": "https://github.com/Leviidev/Husk/releases/download/3.5.1/Husk.ipa",
+          "size": 316418382,
+          "minOSVersion": "15.5"
+        },
+        {
           "version": "3.5",
           "buildVersion": "150",
           "date": "2026-12-27",
@@ -5212,6 +5329,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iCube",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1714",
+          "date": "2026-12-28",
+          "localizedDescription": "iCube nightly #1714 · unsigned iOS build\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1714.ipa",
+          "size": 145901269,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1693",
@@ -5635,6 +5761,15 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "versions": [
         {
+          "version": "0.9.94",
+          "buildVersion": "163",
+          "date": "2026-12-27",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.94\n\nYour photo, music and ringtone folders are better protected. You can delete photos and videos through the Photos library, so no thumbnail stays behind. Videos open without controls over them, and hotd0g Local Setup is now a simple check.\n\n## New\n\n- **Delete from Photos (#149):** when you delete photos or videos in `DCIM`, you can now choose **Delete from Photos**. It deletes them through the Photos library, so no thumbnail stays behind.\n  - iOS asks for access to your photos the first time and confirms each delete.\n  - The item moves to Recently Deleted in the Photos app, and iOS removes its file about 30 days later.\n  - With iCloud Photos, it is deleted on all your devices.\n\n## Improved\n\n- **Photo and music folders (#147):** WQ Files no longer deletes any folder inside `DCIM`, `PhotoData` or `iTunes_Control` in `/private/var/mobile/Media`, such as `100APPLE` or `Ringtones`. Before, only these three folders themselves were protected. `Purchases`, `Recordings` and `Books` can't be deleted as a whole either. This also applies to shortcuts. You can still delete single files.\n- **Opening Media (#147):** with **Automatic**, WQ Files now tries hotd0g first for `/private/var/mobile/Media`. Unlike worse_query, it doesn't need a temporary link to the folder.\n- **Cleaning in the Log (#147):** the Log now names each app or folder the Cache Cleaner cleaned, and how much was freed. **Clean All App Caches** in Shortcuts logs each app it freed space from.\n- **Videos open without controls (#144):** tap once to show them. Swipe down to close the video.\n- **Check hotd0g (#151):** this replaces **hotd0g Local Setup** in **Settings → Troubleshooting**. It tests whether hotd0g can open the app folders, and asks you for a folder only if WQ Files couldn't set it up by itself.\n\n## Fixed\n\n- **\"No access\" on files you can unlock (#152):** some apps take away the read permission of their own files. WQ Files said that no app without root could open them. It now tells you which permissions to set.\n\n## Credit\n\nBionicblood reported the video controls ([#144](https://github.com/kolbicz/WQFiles/issues/144)) and the leftover thumbnails ([#149](https://github.com/kolbicz/WQFiles/issues/149)). free-as-bird reported the problems with Local Setup ([#151](https://github.com/kolbicz/WQFiles/issues/151)) and the wrong message ([#152](https://github.com/kolbicz/WQFiles/issues/152)). zouyelin's report ([#147](https://github.com/kolbicz/WQFiles/issues/147)) led to the stronger protection of photos and ringtones.\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.\n\n\nUpstream release: https://github.com/kolbicz/WQFiles/releases/tag/v0.9.94",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.94/WQFiles.ipa",
+          "size": 4429123,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.9.93",
           "buildVersion": "162",
           "date": "2026-12-25",
@@ -5793,6 +5928,15 @@
     {
       "bundleIdentifier": "com.willfaust.madeora",
       "versions": [
+        {
+          "version": "0.3.30",
+          "buildVersion": "330",
+          "date": "2026-12-28",
+          "localizedDescription": "<!-- news: Madeira 0.3.30 is out, with a new Report button, rumble on the iPhone, an up-to-date JIT helper and fixes for many games. -->\n## What's new\n- **Report button:** Get Help is now Report. Say what happened in a sentence or two and send it with your log. If a setting is known to help, one tap adds it and Madeira tries it on your next start.\n- **Rumble:** when your controller can't rumble, the iPhone does it. The first time a controller connects, Madeira gives one short buzz and asks if you felt it. You'll find it under Settings > Pointer and touch.\n- **Settings that worked:** auto run again uses settings that worked for other players on the same game and phone, and keeps that list up to date.\n- **Store covers:** Battle.net and the other stores' apps get a cover instead of a black card, and the Stores list shows the real logos, including Amazon Games.\n- **Mods page:** the install sheet stays open, so one pick is enough.\n- **Credits:** the support link now goes to Ko-fi.\n- **Lords of the Fallen:** Game details > Steam has a new choice, \"Play offline without Easy Anti-Cheat\". It starts the game itself, offline only, and stays off unless you turn it on.\n\n## Fixes\n- Built-in JIT: the JIT helper inside Madeira was an old copy since 0.3.0. This build carries the one built from the current code, which also finds the right port when the usual one doesn't answer.\n- Controllers on iPad: lists show one selection again, so pressing A opens only the item you picked. The highlight and button hints no longer get cut off or cover a game above the keyboard.\n- \"Steam Can't Be Reached\" no longer shows up after you come back to Madeira: Madeira asks Steam once more first.\n- Games behind Paradox's launcher, such as Prison Architect, Hearts of Iron IV, Stellaris and Cities: Skylines, start the game itself.\n- Unity games that closed at the start on iPhones with less address room should start.\n- Fallout 76 from the Xbox app gets the memory room it needs, and gets past its first C++ error.\n- Minecraft Dungeons II: the Steam copy's in-game browser stops dying at every start, and the Xbox copy should get past errors 0060 and 0063.\n- Diablo II: Resurrected can make its Direct3D 12 device. A later stop while it loads is still open.\n- Rocket League on devices with less than 10 GB of memory can move smaller blocks out of memory.\n- New or updated settings for Yakuza: Like a Dragon, Yakuza Kiwami, Enshrouded and SpaceEngine. Lines that an older list wrote wrong are put right in your config.\n- Adding a drive works on copies signed without a profile.\n- Hogwarts Legacy from Epic: its window gets the right size.\n- Programs that need a DLL Madeira kept hidden, such as newer Qt programs, can start.\n- Direct3D 10 and 11: a pass that draws into several slices of one 3D texture is no longer dropped.\n- Madeira's own VPN tries a failed first start once more, and Settings > JIT > Test shows the result with its time.\n- A 64-bit program's registry tool reads the 64-bit registry.\n\n## Still open\n- Overwatch 2 still closes after about 30 seconds. This build adds more logging to find which check stops it.\n\n## Before you install\n- This build replaces Madeira 0.3.23. Newer builds between 0.3.24 and 0.3.29 were internal only, so everything above is new to you. If something breaks, send a report with the Report button.\n- Madeira's own VPN for JIT needs a paid certificate and a signer that allows it. If it stays off, LocalDevVPN works as before.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.30-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible\n\n…",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.30/Madeira-0.3.30.ipa",
+          "size": 447767867,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.3.23",
           "buildVersion": "323",
