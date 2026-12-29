@@ -1146,6 +1146,15 @@
       "bundleIdentifier": "com.example.kazumi",
       "versions": [
         {
+          "version": "2.5.2",
+          "buildVersion": "20502",
+          "date": "2026-12-28",
+          "localizedDescription": "- 重新设计搜索、下载、规则管理、同步设置与配色方案页面\r\n- 我的页面新增近 7 天观看统计\r\n- 修复部分视频源下载后无法播放或没有声音的问题 (#2981)\r\n- 修复部分 Linux 设备上视频解析超时的问题 (#2977)\r\n- 修复收起软键盘后再次点击搜索框无法唤起键盘的问题\r\n- 修复时间表切换季度后未回到顶部的问题\n\nUpstream release: https://github.com/Predidit/Kazumi/releases/tag/2.5.2",
+          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_ios_2.5.2_no_sign.ipa",
+          "size": 31508308,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.5.1",
           "buildVersion": "20501",
           "date": "2026-12-21",
@@ -1311,6 +1320,15 @@
     {
       "bundleIdentifier": "psyche.kelivo",
       "versions": [
+        {
+          "version": "1.3.11",
+          "buildVersion": "96",
+          "date": "2026-12-28",
+          "localizedDescription": "## What's Changed\n\n- feat: Add conversation archiving with restore and optional auto-deletion.\n- feat: Add provider quota and balance tracking, shown in the model picker with in-chat alerts when quota runs out.\n- feat: Allow setting an API protocol per model and grouping API keys with different prices or available models.\n- feat: Add time-of-use pricing to apply different rate multipliers based on request time.\n- feat: Add on-demand translation for individual thinking steps.\n- feat: Open code blocks and tables in a full-screen reader on mobile.\n- feat: Support fractional chat scale and separate code font size and terminal font settings.\n- feat: Show optional conversation token totals in usage details.\n- feat: Allow regenerating speech for a single reply.\n- feat: Edit and delete calendar events on mobile.\n- feat: Let chats and tool runs continue in the background on iOS.\n- feat: Support reference videos in Creation and add Kling and MiniMax H3 video relay protocols.\n- feat: Configure per-assistant defaults for in-chat image generation and support Nano Banana 3 layer splitting.\n- feat: Let assistants choose which subagents are available, and let subtasks report progress and continue after hitting the round limit.\n- feat: Add multiple world book keywords at once using commas.\n- feat: Support Gemini Helium thinking levels and mixed tools.\n- feat: Add opt-in Astra audio input for third-party Responses endpoints.\n- feat: Allow custom JSON in custom reasoning settings when thinking is off.\n- feat: Let App Control scheduled tasks target specific conversations and delivery options.\n- feat: Enable sentence capitalization in natural language input fields.\n- perf: Delete selected files and images in Storage without waiting for usage details to load.\n- fix: Improve Responses, Grok, Claude subscription and Command Code requests for better prompt cache hits and reliability.\n- fix: Prevent mixed-up arguments in parallel tool calls and block incomplete or repeated tool calls.\n- fix: Fix a possible crash on normal launch on iOS.\n- fix: Fix WebView areas blocking clicks, pen input triggering zoom, exits when notifications are blocked, and share failures on Windows.\n- fix: Improve notification permission requests on iOS and macOS so permission can be granted later.\n- fix: Fix the Linux desktop icon not matching the app window.\n- fix: Retry text-to-speech on temporary errors and resume from where it stopped, and fix Doubao 2.0 cloned voices.\n- fix: Fix text styling on the provider detail page and API key selection on mobile, and add one-tap key copy.\n- fix: Show full model names in provider details, connection tests and context compression settings.\n- fix: Show each subagent reply's own token usage and timing.\n- fix: Keep Kimi web search placeholders out of replies and history.\n- fix: Fix inaccurate Gemini image counts, duplicate submissions on HTTP 524 and clock format not following the system in Creation.\n- fix: Fix scrolling up not pausing auto-scroll during streaming.\n- fix: Fix font rendering for upright LaTeX text.\n- fix: Fix workspace image viewing, text file saving on iOS and leftover session cleanup.\n- fix: Fix HTTP response pages becoming unresponsive in the built-in browser.\n- fix: Fix the Volcengine Ark Agent Plan base URL being overwritten.\n- fix: Fix ordinary retries being counted as tool rounds in usage statistics.\n- fix: Fix tab bar tooltips lingering after hiding the side panel on desktop.\n\nFull Changelog: https://github.com/Chevey339/kelivo/compare/v1.3.10...v1.3.11\n\n\nUpstream release: https://github.com/Chevey339/kelivo/releases/tag/v1.3.11",
+          "downloadURL": "https://github.com/Chevey339/kelivo/releases/download/v1.3.11/Kelivo_ios_1.3.11%2B96.ipa",
+          "size": 56257328,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.3.10",
           "buildVersion": "95",
@@ -2138,6 +2156,15 @@
     {
       "bundleIdentifier": "io.nekohasekai.swipterm",
       "versions": [
+        {
+          "version": "0.2.5",
+          "buildVersion": "82",
+          "date": "2026-12-29",
+          "localizedDescription": "* Fixes and improvements\n\nUpstream release: https://github.com/swipt-automation/Swipterm/releases/tag/v0.2.5",
+          "downloadURL": "https://github.com/swipt-automation/Swipterm/releases/download/v0.2.5/Swipterm.ipa",
+          "size": 46131914,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "0.2.3",
           "buildVersion": "79",
@@ -3056,6 +3083,15 @@
       "bundleIdentifier": "com.fredrikburmester.streamyfin",
       "versions": [
         {
+          "version": "0.56.0",
+          "buildVersion": "323",
+          "date": "2026-12-29",
+          "localizedDescription": "## What's Changed\n\n0.56.0 is our biggest release so far: casting is rebuilt, music, audiobooks and casting share a new player, downloads run on a new queue that resumes, and the settings are redesigned. It also brings **SyncPlay**, to watch together with others on the same server, and **support for Jellyfin 12**.\n\nThank you to everyone who built, tested, translated and reported problems for this one. A special thanks to @Gauvino, who built the new casting, downloads and settings!\n\n### ⚠️ Before you update\n- **Quality is now Auto by default.** It measures your connection and picks a quality that fits. If you were on Max, you are moved to Auto once. Pick Max again in Settings and it stays (#2388) by @Gauvino\n- **iPhone, iPad and Apple TV now check your server's https certificate when playing in the native player.** A self-signed certificate that the device doesn't trust stops videos from playing. Trust it on the device, or use a valid certificate (#2645) by @Gauvino\n- **Upgrading your server to Jellyfin 12?** It no longer answers under `/emby` or `/mediabrowser`. If your saved address ends in one of those, the app moves it to the server's root address for you (#2192) by @fredrikburmester\n- **Server admins:** setting a Streamystats address in the plugin no longer switches search to Streamystats. Set the search engine in the plugin if you want that (#2004) by @Gauvino\n\n### ✨ Highlights\n- **SyncPlay: watch together.** Start or join a group, then play, pause, seek and queue in sync, on phones, tablets and TVs (#2201) by @fredrikburmester\n- **Casting, rebuilt.** Casts go through Jellyfin's own receiver, so your progress is saved, and your phone becomes a full remote (#2075, #2572, #2646) by @Jycreyn, @Gauvino\n- **One new player for music, audiobooks and casting**, with queue, shuffle, repeat and a sleep timer (#2751) by @Gauvino\n- **Audiobooks** on phones and tablets, with chapters, bookmarks, speed and synced progress (#2532) by @fredrikburmester\n- **Downloads that keep going.** They survive the app being closed, and originals resume where they stopped (#2773, #2774, #2802) by @Gauvino\n- **Redesigned settings** with search and reset, on phones and TVs (#2600, #2768, #2769, #2807) by @Gauvino\n- **A new look for music**, with colored album, artist and playlist pages, and new Songs and Folders tabs (#2909, #2910, #2936, #2908, #2265) by @fredrikburmester, @eliasthecactus\n- **Your own tab.** Put one library, like Music or Audiobooks, in the phone's tab bar (#2890) by @fredrikburmester\n- **Jellyfin 12 support** (#2192) by @fredrikburmester\n- **Sign in through your server's web page**, with SSO or a passkey (#2565) by @Holymeth\n\n### 👥 SyncPlay\n- On a phone or tablet, open SyncPlay from the header on Home, an item or a series page. On TV, it is a button on the item page (#2201) by @fredrikburmester\n- While you are in a group, Play on any video plays it for everyone. The group shares one queue, with repeat and shuffle (#2201) by @fredrikburmester\n- Closing the player keeps you in the group, and coming back within 30 minutes rejoins it. Only Leave group is final (#2201) by @fredrikburmester\n- \"Don't wait for this device\" lets the group go on without waiting for you (#2201) by @fredrikburmester\n- SyncPlay always plays in the native player, which needs tvOS 26 on Apple TV. Your server administrator decides who can use it (#2201) by @fredrikburmester\n- Not there yet: adding to the queue from a TV, and downloaded videos, Live TV and casting in a group (#2201) by @fredrikburmester\n\n### 📡 Casting\n- One Cast button opens a sheet with this phone, your TVs and, on iOS, AirPlay (#2572) by @Gauvino\n- Hand a playing video to the TV at the same second, and take it back with \"Continue here\" (#2572) by @Gauvino\n- The remote has audio, subtitles and an episode list, and works in landscape (#2641, #2639) by @Gauvino\n- Set a casting quality for each device (#25\n\n…",
+          "downloadURL": "https://github.com/streamyfin/streamyfin/releases/download/v0.56.0/streamyfin-ios.ipa",
+          "size": 80306963,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.55.2",
           "buildVersion": "304",
           "date": "2026-10-16",
@@ -3845,6 +3881,15 @@
       "bundleIdentifier": "dev.infinityf4p.tiebapure",
       "versions": [
         {
+          "version": "1.5.0",
+          "buildVersion": "60",
+          "date": "2026-12-28",
+          "localizedDescription": "## 这次更新\n\n- 修复去广告误删正常回复和楼中楼的问题。楼中楼缺少子楼号时仍可翻页，图片可以点开看大图。\n- 首页增加热点、分区和话题。左右滑动切换，点击工具栏或再点一次当前首页即可刷新。\n- 「登录百度账号」支持百度网页提供的多种方式。也可以用另一台设备上的百度 App 扫码确认。\n- 阅读设置可选「看图时自动加载原图」。修复横屏、单侧安全区、大字号下的错位，关图后保留首页阅读位置。\n- 视频使用系统全屏播放器，加载或失败时也能直接退出。下载期间切到后台，回来后不会自行播放。\n- 在帖子主楼或「更多」菜单可找到「开启回帖」。回帖仍默认关闭，发帖和点赞开关默认开启。修复部分吧页加载失败、草稿恢复、离线保存和账号切换问题。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.0-unsigned.ipa** 后需自行签名。构建号 60。\n\nSHA-256 为 `0cf40982be990d218a5104f2adc1aba0379787f6eeb5b6d0e3633d60142143ba`。\n\n[版本说明和测试边界](https://github.com/infinityf4p/TiebaPure-iOS/blob/v1.5.0/docs/release-1.5.0.md) · [全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.4.15...v1.5.0)\n\n\nUpstream release: https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.0",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
+          "size": 9640960,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.4.15",
           "buildVersion": "59",
           "date": "2026-10-10",
@@ -3935,6 +3980,15 @@
     {
       "bundleIdentifier": "com.weiranzhang.Hackers",
       "versions": [
+        {
+          "version": "5.7.0",
+          "buildVersion": "183",
+          "date": "2026-12-28",
+          "localizedDescription": "- **Public profiles:** tap a name in a discussion or choose View Profile on a story to see posts and comments.\n- **Replies:** sign in and open My Profile to read replies. A badge shows how many you haven’t read.\n- **Home Screen widgets:** add Stories for your favourite feed or Bookmarks for stories you’ve saved.\n- **Pool and author search:** choose Pool in the feed menu, or filter search results by username.\n- **Tap to Open:** choose Article in Settings to open stories directly. Tap the count for comments.\n- **Browser gestures:** in Embedded Browser, swipe from the left edge to go back or the right to go forward.\n- **Reading discussions:** threads stay collapsed when you return. See story ages and follow links in text posts.\n- **Adaptive Dark Mode:** Safari’s Adaptive Dark Mode works in the In-App Browser on iPhone, with iOS 27.3 or later.\n\n\nUpstream release: https://github.com/weiran/Hackers/releases/tag/v5.7.0%2B183",
+          "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.7.0%2B183/Hackers.ipa",
+          "size": 12372784,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "5.7.0",
           "buildVersion": "181",
@@ -4061,6 +4115,15 @@
     {
       "bundleIdentifier": "com.lollipopkit.toolbox",
       "versions": [
+        {
+          "version": "1.0.2304",
+          "buildVersion": "2304",
+          "date": "2026-12-28",
+          "localizedDescription": "### Added\n\n- **Paste clipboard images into remote terminals:** pasting an image from the clipboard uploads it to the remote server and inserts its path into the terminal, with upload progress feedback when the connection is slow.\n- **Route setup guidance:** the server editor now includes guided flows for setting up HTTP/SOCKS proxies, SSH jump hosts, Tailscale, and multi-route connections.\n- **Add this iOS device as a Monitor push channel:** add the current iOS device directly as an APNs push target in Monitor alert settings.\n- **Double-tap modifier lock and scrollback setting:** double-tap Ctrl, Alt, or Shift on the terminal key bar to lock them; configure terminal scrollback length in settings.\n- **Custom headers for custom AI providers:** configure extra HTTP headers for custom Agent providers, stored encrypted alongside provider credentials.\n- **Plugin rollback, lifecycle hooks, and circuit breaker:** roll back plugin updates, verify publisher keys and signed withdrawals, deliver app, session, command, transfer, and container lifecycle events to plugins, and automatically disable plugins that fail repeatedly.\n- **Linux `--no-impeller` startup option:** disable Impeller via command-line flag on Linux systems with driver compatibility issues, alongside offline shader pre-warming.\n\n### Changed\n\n- **Redesigned remote desktop editor:** grouped connection, authentication, and behavior fields into cleaner sections, removed the redundant save-password toggle, and fixed the back-navigation transition.\n- **Unified app icon sizing and contrast:** aligned app icon proportions across iOS, macOS, watchOS, and Android, and improved contrast on the light Pride icon at small sizes.\n- **Faster status sampling and lighter idle load:** reduced subprocess overhead during status polling, preferred native AES-GCM for SSH when available, throttled VNC frame requests to the display rate, and kept large folders responsive while scrolling.\n\n### Fixed\n\n- **Remote desktop keyboard and IME input:** fixed Enter, Backspace, IME composition, uppercase letters, non-Latin Ctrl shortcuts, and Unicode key input in VNC and RDP sessions.\n- **Swap chart device selection and single-swap details:** selecting or unselecting individual swap areas now updates the chart series, and hosts with a single swap area can expand its path, type, usage, and priority.\n- **Terminal, workspace, and focus reliability:** stopped sending Escape twice, released stale modifier keys after focus loss across terminals and lists, isolated password input and snippets during workspace input sync, kept large terminal outputs intact, and improved tmux window and scroll handling.\n- **Built-in plugins and status parsing:** fixed UFW rule deletion and SSH lockout risks, preserved cron environment variables, restored hidden processes and disks, supported legacy `lsblk` (< 2.33), and fixed container, memory, and spaced mount parsing across Podman, Windows, and FreeBSD hosts.\n- **SSH config, Monitor, and connection reliability:** supported `ssh://` `ProxyJump`, `Match` blocks, and `Key=Value` lines in `~/.ssh/config`, prevented long Monitor scripts from timing out, fixed Cloudflare Access on IPv4-only networks, and improved SSH disconnect error classification.\n- **File operations, local Linux, sync, and widgets:** fixed batch file actions, folder copies, SCP browsing under the fish shell, unsaved editor prompts, local Linux update preservation, Linux startup without a keyring service, sync and restore edge cases, stale-reading indicators on Apple widgets and Watch, and session notifications on Android.\n- **Tailscale, virtualization, and security hardening:** clamped TCP MSS for nested Tailscale tunnels, fixed VM disk/NIC/restore operations, kept command rules aligned with the remote shell parser, and isolated child process environments.\n\n中文更新日志：https://serverbox.lollipopkit.com/docs/zh/changelog/\n\n**\n\n…",
+          "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2304/ServerBox_v1.0.2304_NoSign.ipa",
+          "size": 76177467,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0.2209",
           "buildVersion": "2209",
@@ -5331,6 +5394,15 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "1752",
+          "date": "2026-12-29",
+          "localizedDescription": "iCube nightly #1752 · unsigned iOS build\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1752.ipa",
+          "size": 145950349,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "1714",
           "date": "2026-12-28",
           "localizedDescription": "iCube nightly #1714 · unsigned iOS build\n\nUpstream source: https://provenance-emu.com/apps.json",
@@ -5761,6 +5833,15 @@
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "versions": [
         {
+          "version": "0.9.95",
+          "buildVersion": "164",
+          "date": "2026-12-28",
+          "localizedDescription": "> **Requires:** iOS 15.0 or later (Shortcuts actions: iOS 16). iOS 26 and iOS 27 up to 27.3 beta 1 use worse_query when the signature has an App Group, and hotd0g otherwise; iOS 15 to 18 and iOS 27.3 beta 2+ use hotd0g.\n> **hotd0g needs:** no special entitlement, but the signature must have an application-identifier (needed at least on iOS 16 and 17): with TrollStore or TrollStore Lite, install **WQFiles-trollstore.tipa**, not WQFiles.ipa. On iOS 18 and later it needs a FileProvider carrier, which WQ Files now sets up by itself. See [Signing: hotd0g](https://github.com/kolbicz/WQFiles#signing-hotd0g-ios-161718).\n\n\n# Worse Query Files 0.9.95\n\nFavorites keep working when an app gets a new folder, the Cache Cleaner can leave out small apps, and WQ Files can open items that their own permissions lock.\n\n## New\n\n- **Minimum Size in the Cache Cleaner (#155):** **Select → Minimum Size** hides apps with less than 1, 10, 50, 100 or 500 MB to clean. Hidden apps are never cleaned from this screen. Crash Logs and folders you added yourself stay in the list. It is off by default, and shortcuts don't use it.\n\n## Improved\n\n- **Favorites follow their app (#154):** iOS gives an app a new folder when you install it again, and sometimes when it is updated. A Favorite in an app's data stopped opening then. It now remembers its app, finds the new folder when you tap it, and keeps its name and place.\n  - Open WQ Files once after updating, so that your existing Favorites can learn which app they belong to.\n  - A Favorite that is already broken is repaired only if iOS still knows whose folder it was. Otherwise, remove it and add the folder again.\n- **Change and Open (#152):** some apps take away the read permission of their own files or folders. The \"No access\" message now has a button that adds just the permission needed and opens the item. Items that belong to root still can't be opened. The app may have locked the item on purpose, and WQ Files doesn't change the permissions back afterwards.\n\n## Credit\n\n001-001haha reported the broken Favorites ([#154](https://github.com/kolbicz/WQFiles/issues/154)), eyyybroo suggested the minimum size ([#155](https://github.com/kolbicz/WQFiles/issues/155)), and free-as-bird reported the locked files ([#152](https://github.com/kolbicz/WQFiles/issues/152)).\n\nSandbox escapes: worse_query by forcequit ([@forcequitOS](https://x.com/forcequitOS)) and hotd0g by lost ([@lost_fnm](https://x.com/lost_fnm)), both GPL-3.0-or-later.\n\n\nUpstream release: https://github.com/kolbicz/WQFiles/releases/tag/v0.9.95",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.95/WQFiles.ipa",
+          "size": 4448155,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "0.9.94",
           "buildVersion": "163",
           "date": "2026-12-27",
@@ -5928,6 +6009,15 @@
     {
       "bundleIdentifier": "com.willfaust.madeora",
       "versions": [
+        {
+          "version": "0.3.31",
+          "buildVersion": "331",
+          "date": "2026-12-29",
+          "localizedDescription": "<!-- news: Madeira 0.3.31 is out, with fixes for sound crashes in Resident Evil 4 (2005) and Saints Row 2, LEGO City Undercover's start, and more. -->\n## Fixes\n- **Resident Evil 4 (2005) and Saints Row 2:** the crash after a few minutes, when the game asked about a sound that had already ended, should be gone.\n- **LEGO City Undercover:** the start crash should be gone. The repair added earlier never got to run; now it does.\n- **Forza Horizon 4 from Steam:** it gets the Windows file it stopped without at the start.\n- **Wizard101 and Half-Life 2: Update:** a 32-bit program with an old built-in browser should no longer close when that browser uses its own memory.\n- **Sabbat of the Witch:** skipping a movie should no longer freeze the game. This helps any game that plays WMV or WMA movies the same way.\n- **Buckshot Roulette, Melvor Idle 2 and other Godot 4 games:** Madeira now also recognizes them when they sit one folder down or are in a signed program, and starts them with OpenGL when Vulkan is off.\n- **Spelunky:** with \"d3d9 = native\" set, the \"Error getting monitor info\" box should be gone.\n- The \"Does it run?\" ratings include players' runs up to December 28.\n\n## Better logs\n- When a game's DLL refuses to start, the log now names it and says how it refused.\n- Peeping Dorm Manager: the log shows which taps and clicks reach the game, to find out why its menu ignores them.\n\n## Still open\n- Overwatch 2 closing after about 30 seconds is not fixed in this build.\n\n## Before you install\n- This build replaces Madeira 0.3.30. If one of these games still stops, send a report with the Report button, so we can see why.\n- Madeira's own VPN for JIT needs a paid certificate and a signer that allows it. If it stays off, LocalDevVPN works as before.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links leave out Wine, FEX, DXMT and Madeira Dock.\n\nSource of the MIDI sound bank (TimGM6mb, GPL-2.0) with its notices: Madeira-0.3.31-soundfont-source.zip\n\nMadeira is by Will Faust and its contributors. All credits and licences are in the app and in the source zip.\n\n---\n\nWill Faust created Madeira, and none of this would be possible without him. Support him on Cash App: [&#36;willfaustcubergang](https://cash.app/$willfaustcubergang)\n\nIf Madeira got your game running, a coffee helps keep the fixes coming. It pays for the Get Help server and Claude. https://ko-fi.com/camhoc\n\n\nUpstream release: https://github.com/willfaust/Madeira/releases/tag/v0.3.31",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
+          "size": 447796869,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.3.30",
           "buildVersion": "330",
