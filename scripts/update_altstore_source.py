@@ -45,7 +45,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SOURCE_PATH = ROOT / "source.json"
 MYSELF_PATH = ROOT / "myself.json"
 APPS_PATH = ROOT / "apps.json"
-MYSELF_APP_NAMES = ("PiliPlus", "Simple Live", "Venera", "Swipt", "Aidoku", "Feather", "MeloX")
+MYSELF_APP_NAMES = ("PiliPlus", "Simple Live", "VeneraNext", "Swipt", "Aidoku", "Feather", "MeloX")
 
 
 def request_json(url: str, *, github_api: bool = True) -> Any:
