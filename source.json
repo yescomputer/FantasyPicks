@@ -113,7 +113,8 @@
     "com.leviidev.podium",
     "com.utsuro.app",
     "app.fathom.emulator",
-    "com.chachirie.FlycastiOS"
+    "com.chachirie.FlycastiOS",
+    "com.apex.apexduanju"
   ],
   "apps": [
     {
@@ -6312,6 +6313,43 @@
           "NSLocalNetworkUsageDescription": "Flycast uses the local network to find and communicate with AltServer.",
           "NSMicrophoneUsageDescription": "Flycast requires microphone access to emulate the Dreamcast microphone",
           "NSPhotoLibraryAddUsageDescription": "Flycast can save screenshots to your Photo library."
+        }
+      }
+    },
+    {
+      "bundleIdentifier": "com.apex.apexduanju",
+      "versions": [
+        {
+          "version": "1.11.0",
+          "buildVersion": "210",
+          "date": "2026-12-26",
+          "localizedDescription": "## 本次更新\n\n- **小窗播放更贴合视频画面** @jsjllymxbl：小窗会按视频比例钳制尺寸并同步宽高比，不再被拉变形；Windows 小窗去掉了窗口边框，macOS 首次进小窗的尺寸和位置也修正了\n- **安卓点全屏不再卡住**：全屏改走「伪横屏」避开系统旋转时的画面停顿，安全区也跟着修正；物理横屏设备同样有进入路径\n- **新增老板键**：默认 Ctrl+Alt+B 一键隐藏窗口（小窗模式藏小窗），再按一次恢复并续播；组合键可在设置里自定义；这次还修复了热键注册失败、隐藏后拉不回的问题\n- **竖屏控制栏有三档可选**：新增竖屏锁屏，遮罩只压上下两段不挡画面；常显档右侧操作栏改贴右下角并缩小了图标\n- **安卓连播切集黑屏更少**：预加载改走硬解并加了运行时探针，黑帧判定改到呈现层，回退时沿用提升前的输出模式\n- **电视上填输入框更顺**：WebDAV 同步、手动添加电视、编辑昵称时系统键盘会强制调起；电视遥控模式下首页轮播自动隐藏\n- **折叠屏（iPhone Duo）适配跟进**：接入折痕桥接，半折时弹层避开折痕；展开/合上跨宽窄断点时七个页面状态不丢失；全屏与锁定改按窗口形状判据\n- **出问题时反馈更方便**：首页回退到演示数据时，可一键附上诊断日志与网络探针反馈；更新通道引导弹窗在矮窗口下不再溢出被裁\n- **覆盖安装**：收藏与观看记录不受影响\n\n## What's Changed\n* feat(player): 小窗按视频比例钳制尺寸并消除 Windows 边框 by @jsjllymxbl in https://github.com/Sxuan-Coder/open-apex-drama/pull/157\n* fix(player): 安卓全屏改伪横屏避开系统旋转冻帧 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/162\n* feat(player): 新增老板键 Ctrl+Alt+B 一键隐藏与恢复续播 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/163\n* feat(player): 新增竖屏控制栏三档并开放竖屏锁屏，遮罩只压上下两段 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/165\n* fix(tv): 电视遥控下输入框强制调起系统键盘 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/167\n* fix(update): 通道引导弹窗矮窗口下底部按钮溢出被裁 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/168\n* fix(tv): 电视遥控模式隐藏首页轮播 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/169\n* fix(player): 安卓预加载改硬解，根治切集黑屏闪烁 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/170\n* feat(ios): 移植 iPhone Duo 适配（折痕桥接/窗口形状判据/折叠保状态） by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/171\n\n\n**Full Changelog**: https://github.com/Sxuan-Coder/open-apex-drama/compare/v1.10.3...v1.11.0\n\n\n## 多平台下载\n\n[![Android arm64](https://img.shields.io/badge/Android-arm64%20v8a-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-v1.11.0-arm64-v8a.apk) [![Android armv7](https://img.shields.io/badge/Android-armeabi%20v7a-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-v1.11.0-armeabi-v7a.apk) [![Windows 安装器](https://img.shields.io/badge/Windows-setup.exe-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0-windows-x64-setup.exe) [![Windows 便携版](https://img.shields.io/badge/Windows-zip-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0-windows-x64.zip) [![macOS](https://img.shields.io/badge/macOS-universal-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0-macos-universal.zip) [![iOS](https://img.shields.io/badge/iOS-unsigned%20IPA-555555?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0_ios_unsigned.ipa) [![Linux](https://img.shields.io/badge/Linux-x64-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0-linux-x64.tar.gz)\n\n\nUpstream release: https://github.com/Sxuan-Coder/open-apex-drama/releases/tag/v1.11.0",
+          "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.11.0/ApexDrama-1.11.0_ios_unsigned.ipa",
+          "size": 21967878,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.10.1",
+          "buildVersion": "201",
+          "date": "2026-12-19",
+          "localizedDescription": "## 本次更新\n\n- **桌面侧边栏改液态玻璃**：侧栏换上毛玻璃质感，榜单与最近更新提升为一级入口\n- **详情页跟随全局明暗主题**：浅色模式下详情页不再整页深色，侧栏底部提示已移除\n- **Windows 播放更省电**：启用 D3D11 硬件渲染，硬解不可用时自动回落软解\n- **取址签名修复**：更新播放组件的签名修复版，起播更稳定\n- **覆盖安装**：收藏与观看记录不受影响\n\n## What's Changed\n* feat(desktop-nav): 桌面侧边栏改液态玻璃并提升榜单与最近更新为一级入口 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/130\n* chore(deps): 更新 openhongguo 至签名修复版并重编原生库 by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/133\n* feat(player): Windows 启用 D3D11 硬件渲染（硬解不可用时回落软解） by @Sxuan-Coder in https://github.com/Sxuan-Coder/open-apex-drama/pull/134\n\n\n**Full Changelog**: https://github.com/Sxuan-Coder/open-apex-drama/compare/v1.10.0...v1.10.1\n\n\n## 多平台下载\n\n[![Android arm64](https://img.shields.io/badge/Android-arm64%20v8a-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.1/ApexDrama-v1.10.1-arm64-v8a.apk) [![Android armv7](https://img.shields.io/badge/Android-armeabi%20v7a-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.1/ApexDrama-v1.10.1-armeabi-v7a.apk) [![Windows 安装器](https://img.shields.io/badge/Windows-setup.exe-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.1/ApexDrama-1.10.1-windows-x64-setup.exe) [![Windows 便携版](https://img.shields.io/badge/Windows-zip-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.1/ApexDrama-1.10.1-windows-x64.zip) [![macOS](https://img.shields.io/badge/macOS-universal-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.1/ApexDrama-1.10.1-macos-universal.zip) [![iOS](https://img.shields.io/badge/iOS-unsigned%20IPA-555555?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.1/ApexDrama-1.10.1_ios_unsigned.ipa) [![Linux](https://img.shields.io/badge/Linux-x64-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.1/ApexDrama-1.10.1-linux-x64.tar.gz)\n\n\nUpstream release: https://github.com/Sxuan-Coder/open-apex-drama/releases/tag/v1.10.1",
+          "downloadURL": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.1/ApexDrama-1.10.1_ios_unsigned.ipa",
+          "size": 21908611,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "name": "ApexDrama",
+      "developerName": "Sxuan-Coder",
+      "subtitle": "第三方短剧客户端",
+      "localizedDescription": "ApexDrama 是一款第三方短剧客户端，支持剧集浏览、播放、收藏和离线下载。需要 iOS 15.0 或更高版本。本条目仅索引原作者 GitHub Releases 中发布的未签名 iOS IPA。",
+      "iconURL": "https://raw.githubusercontent.com/Sxuan-Coder/open-apex-drama/v1.10.1/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "tintColor": "#4185A9",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "用于连接同一 Wi-Fi 下的电视并进行投屏"
         }
       }
     }
