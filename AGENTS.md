@@ -7,7 +7,7 @@
 | PiliPlus | `bggRGjQaUbCoE/PiliPlus` | `^PiliPlus_ios_.*\.ipa$` |
 | Feather | `claration/Feather` | `^Feather\.ipa$` |
 | FluxDO | `Lingyan000/fluxdo` | `(?:.*ios.*\|fluxdo.*)\.ipa$` |
-| Simple Live | `June6699/dart_simple_live` | `^ios_no_sign\.ipa$` |
+| Simple Live | `June6699/dart_simple_live` | `^(?:ios_no_sign\|SimpleLive-iOS-v[0-9]+\.[0-9]+\.[0-9]+-unsigned)\.ipa$` |
 | Reynard Browser | `minh-ton/reynard-browser` | `^Reynard\.ipa$` |
 | Anx Reader | `Anxcye/anx-reader` | `^Anx-Reader-ios-.*-unsigned\.ipa$` |
 | NipaPlay-Reload | `AimesSoft/NipaPlay-Reload` | `^NipaPlay_.*_iOS_arm64\.ipa$` |

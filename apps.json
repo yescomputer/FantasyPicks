@@ -67,7 +67,7 @@
   {
     "name": "Simple Live",
     "github": "June6699/dart_simple_live",
-    "assetRegex": "^ios_no_sign\\.ipa$",
+    "assetRegex": "^(?:ios_no_sign|SimpleLive-iOS-v[0-9]+\\.[0-9]+\\.[0-9]+-unsigned)\\.ipa$",
     "includePrereleases": false,
     "releaseLimit": 30,
     "developerName": "June6699",
@@ -75,7 +75,16 @@
     "description": "Simple Live 是一款开源直播聚合客户端。本条目仅索引上游 GitHub Releases 中发布的未签名 iOS IPA。",
     "iconURL": "https://raw.githubusercontent.com/June6699/dart_simple_live/master/simple_live_app/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
     "category": "entertainment",
-    "tintColor": "#4185A9"
+    "tintColor": "#4185A9",
+    "appPermissions": {
+      "entitlements": [],
+      "privacy": {
+        "NSCameraUsageDescription": "用于扫描二维码",
+        "NSLocalNetworkUsageDescription": "用于在同一局域网内发现并连接其他 Simple Live 设备进行数据同步",
+        "NSPhotoLibraryAddUsageDescription": "保存直播截图至相册",
+        "NSPhotoLibraryUsageDescription": "保存图片至相册"
+      }
+    }
   },
   {
     "name": "Reynard Browser",
