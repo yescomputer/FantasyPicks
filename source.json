@@ -1087,6 +1087,15 @@
       "bundleIdentifier": "com.aimessoft.nipaplay",
       "versions": [
         {
+          "version": "1.11.14",
+          "buildVersion": "1.11.14",
+          "date": "2026-12-30",
+          "localizedDescription": "## 新功能与体验改进\n\n- **Erika 播放内核升级到 0.4.0** ([#1242](https://github.com/AimesSoft/NipaPlay-Reload/pull/1242))\n  - 可以播放 HTTP(S) HLS 视频流。\n  - 画面渲染卡顿时声音不再中断，切换倍速不再出现爆音。\n  - Windows 上会跟随系统默认音频设备切换。\n  - 打开视频时按语言和用途选择初始音轨与字幕，NipaPlay 原有的中文字幕优先规则不变。\n  - 宽银幕视频上的图形字幕不再被裁切。\n\n- **平板截屏菜单可以滚动，GIF 时间输入更方便** ([#1234](https://github.com/AimesSoft/NipaPlay-Reload/pull/1234))\n  修复平板上截图设置区无法滚动、点不到操作按钮的问题。GIF 的开始和结束时间拆成分、秒和小数三段，可以用上下按钮微调；同时修复 iPadOS 26 上数字键盘不弹出的问题。\n\n## Bug 修复\n\n- **播放失败时不再无限重试** ([#1224](https://github.com/AimesSoft/NipaPlay-Reload/pull/1224))\n  视频打开失败时最多自动重试一次。退出播放或切换到其他视频后，不会再重新打开之前的视频。关联：[#1223](https://github.com/AimesSoft/NipaPlay-Reload/issues/1223)\n\n- **修复部分 Linux 系统无法打开数据库** ([#1237](https://github.com/AimesSoft/NipaPlay-Reload/pull/1237))\n  只安装了 SQLite 运行库（如 `libsqlite3-0`）的系统，例如全新安装的 Debian 13，现在可以正常打开视频并保存观看记录。如果之前手动创建过 `libsqlite3.so` 链接，可以删除。关联：[#1223](https://github.com/AimesSoft/NipaPlay-Reload/issues/1223)\n\n- **修复弹弹play 远程剧集无法播放** ([#1226](https://github.com/AimesSoft/NipaPlay-Reload/pull/1226))\n  旧的观看记录或剧集编号不一致时，不再误报“找不到此剧集的视频文件”。没有归属到具体剧集的文件会单独列出，可以直接播放。\n\n- **已删除的视频不再显示为可播放** ([#1238](https://github.com/AimesSoft/NipaPlay-Reload/pull/1238))\n  番剧详情页会检查本地文件是否还在，文件不存在的剧集会标为不可用，观看进度仍会保留。同一集还有其他版本时可以继续播放。关联：[#1232](https://github.com/AimesSoft/NipaPlay-Reload/issues/1232)\n\n- **修复 Apple TV 版在 tvOS 27 上无法启动** ([#1245](https://github.com/AimesSoft/NipaPlay-Reload/pull/1245))\n  1.11.13 的 Apple TV 侧载包在 tvOS 27 上启动后会立即退出，请更新到此版本。\n\n## 已知问题\n\n- **Windows**：开启“弹幕控制台使用独立窗口”后，用外部播放器播放会使界面卡死；独立播放器和画中画存在同样的风险。请先关闭该设置，并在主窗口中播放。关联：[#1236](https://github.com/AimesSoft/NipaPlay-Reload/issues/1236)\n\n## Contributors\n\n@Shinokawa, @TsangAsuna, @makabaka11\n\n\nUpstream release: https://github.com/AimesSoft/NipaPlay-Reload/releases/tag/v1.11.14",
+          "downloadURL": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.14/NipaPlay_1.11.14_iOS_arm64.ipa",
+          "size": 86937383,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.11.13",
           "buildVersion": "1.11.13",
           "date": "2026-12-10",
@@ -2051,6 +2060,15 @@
       "bundleIdentifier": "com.rileytestut.AltStore",
       "versions": [
         {
+          "version": "2.3.5",
+          "buildVersion": "80",
+          "date": "2026-12-30",
+          "localizedDescription": "• Fixed “account information was entered incorrectly” (-20970) error\n• Fixed “possible environment mismatch” (-29004) error\n\n⚠️ You may need to manually install this update by re-installing AltStore with AltServer. You do NOT need to delete AltStore first.\n\nUpstream source: https://cdn.altstore.io/file/altstore/apps.json",
+          "downloadURL": "https://cdn.altstore.io/file/altstore/apps/altstore/2_3_5.ipa",
+          "size": 40617650,
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.3.4",
           "buildVersion": "76",
           "date": "2026-12-10",
@@ -2536,6 +2554,15 @@
     {
       "bundleIdentifier": "com.readaware.app",
       "versions": [
+        {
+          "version": "0.8.0",
+          "buildVersion": "0.8.0",
+          "date": "2026-12-30",
+          "localizedDescription": "**Happy New Year!**\n\nThank you for reading this year to its last page with ReadAware. What this release set out to do is simple: make the page better to look at, make asking easier, and leave fewer things you cannot understand.\n\n> **Pages are white by default.** A book you never chose a color for now follows the app, light or dark. If you prefer a warm page, choose Cream or Sepia in the reader’s appearance controls.\n\n> **The local API is gone.** Other AI apps now read your library with the command-line tool ra. Install it in Settings → General → Command-line tool.\n\n## New\n\n- **Translate a sentence or a passage.** Select a sentence or more and its translation stands beside it, sentence by sentence. Press a word you don’t know in the original to look it up.\n- **Talk a passage over in its note.** What you ask about a passage, and the answers, stay in its own note card.\n- **Saved questions.** Keep the questions you ask often and ask them with one press.\n- **Stats like a diary.** The covers of your books show what you read each month.\n- **The end of a book.** A finished book closes with one more page, about the time you spent with it.\n- **Four new languages.** ReadAware now speaks Korean, Brazilian Portuguese, Italian and Turkish.\n\n## Improved\n\n- **Typography.** Line length, headings, punctuation and the space between Chinese and Latin text are all set anew, and highlights have calmer colors.\n- **Settings.** Every page is shorter and easier to understand.\n- **On a phone.** Translations, lookups and plugins rise from the bottom of the screen, within reach of one hand.\n- **WebDAV sync.** One press sends everything, and waits by itself while the server is busy.\n\n## Fixed\n\n- **Large files.** Sending a large book no longer freezes the app.\n- **Conversations.** Nothing said in a book is lost any more, and a question that got no answer can be asked again where it stands.\n\n## Thank you\n\n- @yusuferdemyamali asked for a translation right where the text is selected, without leaving the page or a chat behind. It is there now, and the app speaks Turkish too. (#73)\n\nIf something gets in the way of your reading, keep telling us. In the new year, may there always be a book you want to get back to.\n\nThis version is dedicated to M., in Beijing.\n\nahpxex\n\n**Full Changelog**: https://github.com/ahpxex/read-aware/compare/v0.7.2...v0.8.0\n\n\nUpstream release: https://github.com/ahpxex/read-aware/releases/tag/v0.8.0",
+          "downloadURL": "https://github.com/ahpxex/read-aware/releases/download/v0.8.0/ReadAware-ios-arm64.ipa",
+          "size": 18445541,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "0.7.2",
           "buildVersion": "0.7.2",
@@ -3159,6 +3186,15 @@
       "bundleIdentifier": "com.gstory.cinetry",
       "versions": [
         {
+          "version": "1.0.2",
+          "buildVersion": "57",
+          "date": "2026-12-30",
+          "localizedDescription": "- 优化资源库编辑、批量设置、排序和导入后的刷新范围，仅更新受影响页面；单独修改开关无需重新登录\r\n- 优化手机端点播与推荐页顶栏，滑动时保持透明，与音乐首页一致\r\n- 优化 CarPlay 与 Android Auto 音频目录，使其独立读取当前可见资源库；资源库变更后更新目录，删除或可见性变化时同步清理播放队列\r\n- 修复资源库列表和车载目录加载期间的数据竞态，避免旧请求覆盖新结果或重新带回已删除资源\r\n- 修复删除资源库后音乐队列和有声书续播记录残留的问题，并避免清理时误停其他正常播放\r\n- 优化青少年模式下的播放清理，仅移除不可见内容，保留本地播放断点与单书倍速设置\r\n- 修复音乐队列恢复后播放进度错配曲目，以及切歌后首次进度上报被节流跳过的问题\r\n- 修复空播放地址或旧音轨的错误回调误停当前音频播放的问题\r\n- 优化视频缓冲策略：关闭 MDK 直播历史数据包缓存，将 MPV 视频预读限制为直播 1 秒、点播 30 秒，减少缓冲占用\r\n- 修复数据互传接收页重开时旧请求串入新会话，以及资源库导入保存失败仍提示成功的问题\r\n- 修复保存资源库时去除地址末尾斜杠导致部分 CMS 资源库路径解析异常的问题\r\n- 优化TV焦点交互\r\n- 优化软件内存占用提升软件性能\r\n- 调整播放页退出直接退出播放\n\nUpstream release: https://github.com/gstory0404/Cinetry/releases/tag/1.0.2",
+          "downloadURL": "https://github.com/gstory0404/Cinetry/releases/download/1.0.2/Cinetry_1.0.2%2B57_ios.ipa",
+          "size": 32918220,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "1.0.1",
           "buildVersion": "56",
           "date": "2026-12-28",
@@ -3709,6 +3745,15 @@
       "bundleIdentifier": "app.getopencode.mobile",
       "versions": [
         {
+          "version": "1.0.215",
+          "buildVersion": "215",
+          "date": "2026-12-30",
+          "localizedDescription": "## What's Changed\n* fix(chat): restore new chat approvals and suggestions by @alvarolorentedev in https://github.com/alvarolorentedev/opencode-mobile/pull/189\n\n\n**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.214...v1.0.215\n\nUpstream release: https://github.com/alvarolorentedev/opencode-mobile/releases/tag/v1.0.215",
+          "downloadURL": "https://github.com/alvarolorentedev/opencode-mobile/releases/download/v1.0.215/opencode-mobile.ipa",
+          "size": 70382137,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.0.211",
           "buildVersion": "211",
           "date": "2026-12-28",
@@ -3907,6 +3952,15 @@
     {
       "bundleIdentifier": "dev.infinityf4p.tiebapure",
       "versions": [
+        {
+          "version": "1.5.1",
+          "buildVersion": "65",
+          "date": "2026-12-30",
+          "localizedDescription": "## 这次更新\n\n- 修复 iOS 27 再点「首页」不刷新的问题。在推荐或热点列表点当前标签，回到顶部并刷新。正在看首页打开的帖子或搜索结果时，第一次点击先返回列表。\n- 切到后台再回来，保留原来的内容、热点分区和滚动位置。下拉刷新、工具栏刷新和已开启的每日签到仍然可用。\n- 适配 iPhone Duo。横向展开后可同时看列表和帖子，折回外屏、转屏或放大字号时能继续阅读。搜索、作者资料、楼中楼、回复草稿和附件可随窗口切换保留。\n- 修复从楼中楼的头像或昵称开始上滑时，手指松开后偶尔误进用户主页的问题。轻点头像仍能打开主页，滚动和下拉关闭保持原来的操作。\n- 修复偶尔点完楼中楼的「完成」后，灰色遮罩还挡着帖子、无法继续操作的问题。\n- 修复从链接进入指定回复时偶尔停在主楼的问题。开始滑动后，应用会停止自动定位。\n- 回复选图后，给缩略图和移除按钮留出空间，减少键盘弹出时的遮挡。添加、移除和重新打开草稿时会保留正文。\n- 修复点击标题框边缘后文字仍然输入正文的问题。改善小屏横向编辑、进吧页大字号操作和全屏图片居中。修复连续开合后工具栏按钮消失、返回网页后无法再次打开链接，以及恢复阅读位置的提示过早消失等问题。扩大「回到顶部」按钮，把提示放在回复栏上方，避免盖住楼层作者。\n- 把语音播放和视频切换声音时可能耗时的操作移出主线程，减少卡顿。关闭播放器、切到后台或断开耳机后，未完成的加载不会重新启动播放。修复发帖提示关闭时重复更新界面的问题。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.1-unsigned.ipa** 后需自行签名。构建号 65，使用 Xcode 27.3 构建。Duo 相关验证使用苹果模拟器。\n\nSHA-256 为 `ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4`。\n\n[版本说明和测试范围](https://github.com/infinityf4p/TiebaPure-iOS/blob/v1.5.1/docs/release-1.5.1.md) · [全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.5.0...v1.5.1)\n\n\nUpstream release: https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.1",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
+          "size": 9595357,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.5.0",
           "buildVersion": "60",
@@ -4300,6 +4354,15 @@
       "bundleIdentifier": "app.airhand.ios",
       "versions": [
         {
+          "version": "0.6.0",
+          "buildVersion": "1",
+          "date": "2026-12-30",
+          "localizedDescription": "## Airhand 0.6\n\n新版采用原生桌面客户端，支持局域网直连、同时在多台中转服务器上共享设备，以及在多个标签页中使用远程终端。\n\n**从 0.5 或更早版本升级**：请将客户端、中转服务器和网页控制台一起升级到 **0.6.0**。旧版配置不会自动迁移，建议先[备份数据](https://github.com/sqlpxc/airhand/blob/v0.6.0/docs/storage.zh-CN.md)，再[卸载旧版](https://github.com/sqlpxc/airhand/blob/v0.6.0/docs/usage.zh-CN.md#卸载)并安装新版。Android 和 iOS 卸载应用会清除本机设置、已保存的设备和控制码。Android 覆盖安装要求新旧 APK 使用相同的签名密钥。\n\nAirhand 0.6 introduces a native desktop client, direct LAN connections, sharing a device through multiple relays, and tabbed remote terminals.\n\n**Upgrading from 0.5 or earlier?** Update the clients, relay and web console together to **0.6.0**. Older settings do not migrate automatically. We recommend [backing up your data](https://github.com/sqlpxc/airhand/blob/v0.6.0/docs/storage.md) and [uninstalling the previous version](https://github.com/sqlpxc/airhand/blob/v0.6.0/docs/usage.md#uninstalling) before installing this release. On Android and iOS, uninstalling removes local settings, saved devices and control codes. In-place Android upgrades require the same APK signing key.\n\n## Downloads\n\n| Platform | File |\n|---|---|\n| Windows 10 / 11 (x64) | [Airhand_0.6.0_windows-x64-setup.exe](https://github.com/sqlpxc/airhand/releases/download/v0.6.0/Airhand_0.6.0_windows-x64-setup.exe) |\n| macOS 13+ (Apple silicon) | [Airhand_0.6.0_macos-arm64.dmg](https://github.com/sqlpxc/airhand/releases/download/v0.6.0/Airhand_0.6.0_macos-arm64.dmg) |\n| macOS 13+ (Intel) | [Airhand_0.6.0_macos-x64.dmg](https://github.com/sqlpxc/airhand/releases/download/v0.6.0/Airhand_0.6.0_macos-x64.dmg) |\n| Linux x64 (Debian 12+ / Ubuntu 24.04+) | [Airhand_0.6.0_linux-x64.deb](https://github.com/sqlpxc/airhand/releases/download/v0.6.0/Airhand_0.6.0_linux-x64.deb) |\n| Linux arm64 (Debian 12+ / Ubuntu 24.04+) | [Airhand_0.6.0_linux-arm64.deb](https://github.com/sqlpxc/airhand/releases/download/v0.6.0/Airhand_0.6.0_linux-arm64.deb) |\n| Android 7+ (phones, tablets, Android TV / Google TV) | [Airhand_0.6.0_android.apk](https://github.com/sqlpxc/airhand/releases/download/v0.6.0/Airhand_0.6.0_android.apk) |\n| iOS / iPadOS 17+ (unsigned) | [Airhand_0.6.0_ios-unsigned.ipa](https://github.com/sqlpxc/airhand/releases/download/v0.6.0/Airhand_0.6.0_ios-unsigned.ipa) |\n| Relay server, Linux x64 | [airhand-server_0.6.0_linux-x64.tar.gz](https://github.com/sqlpxc/airhand/releases/download/v0.6.0/airhand-server_0.6.0_linux-x64.tar.gz) |\n| Relay server, Linux arm64 | [airhand-server_0.6.0_linux-arm64.tar.gz](https://github.com/sqlpxc/airhand/releases/download/v0.6.0/airhand-server_0.6.0_linux-arm64.tar.gz) |\n| Relay server, Windows x64 | [airhand-server_0.6.0_windows-x64.zip](https://github.com/sqlpxc/airhand/releases/download/v0.6.0/airhand-server_0.6.0_windows-x64.zip) |\n\n- **macOS**: quit Airhand and drag Airhand.app into Applications, replacing the app if prompted. The app is ad-hoc signed, not notarized. If macOS refuses to open it (\"damaged\" / \"can't be verified\"), run this once in Terminal: `xattr -dr com.apple.quarantine /Applications/Airhand.app`\n- **Android TV / Google TV**: the same APK; sideload it (e.g. `adb install`) and it shows up in the TV's launcher. View only, operated entirely with the remote\n- **Linux**: `sudo apt install ./Airhand_0.6.0_linux-x64.deb` (pulls in graphics, audio and GStreamer dependencies)\n- **iOS**: the IPA has no real signature; re-sign it (Sideloadly, AltStore or your own certificate) before installing\n- **Relay server**: data defaults to the adjacent `data/` directory. Linux builds need glibc 2.31+.\n- Checksums: [SHA256SUMS.txt](https://github.com/sqlpxc/airhand/releases/download/v0.6.0/SHA256SUMS.txt)\n\n## Docker images\n\nlinux/amd64 and linux/arm64. Stable releases also update the `latest` tag.\n\n| | Image |\n|---|---|\n| Relay server | `ghcr.io/sqlpxc/airhand-server:0.6.0` |\n| Web console | `ghcr.io/sqlpxc/airhand-web:0.6.0` |\n\nCompose uses `./data:/data` beside each service's Compose fil\n\n…",
+          "downloadURL": "https://github.com/sqlpxc/airhand/releases/download/v0.6.0/Airhand_0.6.0_ios-unsigned.ipa",
+          "size": 8756290,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.5.8",
           "buildVersion": "1",
           "date": "2026-12-23",
@@ -4656,6 +4719,15 @@
       "bundleIdentifier": "sb.moe.tamio",
       "versions": [
         {
+          "version": "1.1.3",
+          "buildVersion": "1.1.3",
+          "date": "2026-12-31",
+          "localizedDescription": "## [1.1.3] - 2026-12-31\n\n### Added\n- **Ported the remaining Magpie client catalog and multi-method Ops agent installs.** Expanded the **Agents** catalog from 115 to **128** entries by porting all 13 remaining agents/clients from `yetone/magpie` (`amp`, `hindsight`, `proval`, `magpie`, `bob`, `catpaw`, `delta`, `dimcode`, `flowdown`, `kettu`, `kimi-code-desktop`, `lobehub`, `raft`, skipping system `curl` and internal `memory`) using existing bundled icons, and populated binaries for `fx` (with `0.x` filtering to avoid JSON viewer collisions), `morph`, `nanobot`, and `prime-agent`. Added `ServerAgentInstallOption` install method menus (native iOS action sheet / macOS `NSMenu`) across all 6 Ops agents—offering Docker, Podman, APT, Homebrew, official/legacy scripts, and Docker Swarm—plus Docker/Podman detection for `proval` and 5-language localizations.\n- **macOS `.app` bundle, Linux desktop, and IDE extension detection.** Added `ServerAgentMacApp` scanning (`/Applications`, `~/Applications`, and one-level subdirectories via `PlistBuddy` with `CFBundleIdentifier` verification), `ServerAgentLinuxApp` directory checks (with marker rules separating `dsh` and DataElement `dsh-desktop`), and IDE extension globs (`zoo-code`, `copilot-jetbrains`, `air-ide`). Added `ServerAgentInstallMethod.appBundle` with `BIN > DOCKER > APP` precedence and disabled `updateCommand` / `uninstallCommand` for app bundles and extensions so desktop apps are never overwritten or deleted by CLI commands.\n- **Dynamic file-mode right-click context menus in SFTP (#23).** Added dynamic context-menu actions matching file mode and selection in the SFTP file browser.\n\n### Changed\n- **Clearer “Up to date” and checking states on macOS and iOS Agents pages.** Added `ServerAgentStatus.isUpToDate` (requiring comparable semantic versions on both sides so non-semver Docker tags like `portainer/agent:lts` are not mislabeled). Installed rows now highlight updates in accent blue (`Latest vX.Y.Z` + active **Update** button), display green **Up to date** with a muted disabled capsule when current, and show **Checking updates…** in the summary header while fetching latest versions (widening iOS action/ring slots to `76pt` to prevent wrapping or truncation).\n\n### Fixed\n- **Fixed Ops agent detection and `zsh` glob aborts during SSH probing.** Added `[ -n \"${ZSH_VERSION:-}\" ] && setopt nonomatch 2>/dev/null || true` so unmatched globs never abort the probe on macOS/Linux `zsh` login shells. Expanded Ops agent detection with `/usr/sbin:/sbin` in `PATH`, common `/opt/...`, Debian `prometheus-node-exporter`, Homebrew, and `$HOME` paths, read-only `systemd` `ExecStart=` inspection (skipping wrapper binaries like `docker`/`sh`/`env`), independent `docker ps -a` and `podman ps -a` scans, underscore/hyphen/repo Docker pattern variants, and actual matched binary names for `--version`.\n- **Fixed Dark Mode dynamic `CALayer` colors (#20), SFTP/no-metrics connection status (#21), and terminal syntax highlighting (#22).** Resolved dynamic layer colors under `effectiveAppearance`, distinguished connected SFTP/no-metrics hosts from connecting, and fixed SGR/CSI state tracking, chunk buffering, and Settings localization in terminal syntax highlighting.\n\n\nUpstream release: https://github.com/zxfccmm4/tamio/releases/tag/v1.1.3",
+          "downloadURL": "https://github.com/zxfccmm4/tamio/releases/download/v1.1.3/TamioMobile-v1.1.3.ipa",
+          "size": 39359847,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.9",
           "buildVersion": "1.0.9",
           "date": "2026-12-30",
@@ -4850,6 +4922,15 @@
     {
       "bundleIdentifier": "com.tntlikely.beecount",
       "versions": [
+        {
+          "version": "4.3.2",
+          "buildVersion": "343",
+          "date": "2026-12-30",
+          "localizedDescription": "\n## 变更记录\n- fix(i18n): 避免系统语言未适配时跳过桌面快捷方式注册 (#838) ([1d800a33](https://github.com/TNT-Likely/BeeCount/commit/1d800a33d87ac6422af99677b9e0d6047a04335e)) [@Autsunset](https://github.com/Autsunset)\n- fix(account): 修复同账户兼任默认收支时丢失收入徽标 (#821) ([04977e9a](https://github.com/TNT-Likely/BeeCount/commit/04977e9a121ae73b9afd16c9bc8a583b5d853f17)) [@baozi-jpg](https://github.com/baozi-jpg)\n- fix: 补齐账户全量分类统计与年度账单刷新依赖 (#819) ([bb1329a9](https://github.com/TNT-Likely/BeeCount/commit/bb1329a9bfa076146ab74263d0d1b2c977c7a315)) [@baozi-jpg](https://github.com/baozi-jpg)\n- feat(report): 修复分享弹窗缩放可视区、3D 星图补齐居中微码并保留特别企划入口 (#828) ([aecc8806](https://github.com/TNT-Likely/BeeCount/commit/aecc8806dd706cf6d8ef095d2a7eae2adf1e73e5)) [@TNT-Likely](https://github.com/TNT-Likely)\n- fix(triage): 外部 PR 通过最新 PR Lint 后自动进入评审 (#846) ([c9e9cc10](https://github.com/TNT-Likely/BeeCount/commit/c9e9cc10e4528fff29b9429f90fa954e6876fb10)) [@TNT-Likely](https://github.com/TNT-Likely)\n- docs: 将 BeeFloat 加入社区项目推荐 (#841) ([0eaac6ba](https://github.com/TNT-Likely/BeeCount/commit/0eaac6baee09eeb6a0d1922abdd094f9b4780e7d)) [@TNT-Likely](https://github.com/TNT-Likely)\n- feat(community): 支持 GitHub 只读令牌与社区荣誉档案经 BeeCount Cloud 双端同步 (#827) ([d2e7e39c](https://github.com/TNT-Likely/BeeCount/commit/d2e7e39c57974cdea82b0dc3181ad738c66d783a)) [@TNT-Likely](https://github.com/TNT-Likely)\n- fix(triage): 热度统计只数确实相关的重复，并修正模板 F/G 的禁用词 (#825) ([f02a2c53](https://github.com/TNT-Likely/BeeCount/commit/f02a2c534a41c95d1084fa32d21c6b9e8e2ee5a1)) [@TNT-Likely](https://github.com/TNT-Likely)\n- fix(triage): 默认自动收口并降低人工升级 (#818) ([0e793e47](https://github.com/TNT-Likely/BeeCount/commit/0e793e4729b4c1199f153ed267514eb33dc8d095)) [@TNT-Likely](https://github.com/TNT-Likely)\n- feat(ai): 统一升级 AI 服务商目录、分场景模型路由、思考控制与离页保活 (#812) ([6f2c1bd9](https://github.com/TNT-Likely/BeeCount/commit/6f2c1bd95dc8a4b909b0f9c2da855ef484bbe7b4)) [@TNT-Likely](https://github.com/TNT-Likely)\n- docs(triage): 查重先例表补充 3 行已定口径 (#810) ([1f2cd757](https://github.com/TNT-Likely/BeeCount/commit/1f2cd757c32cd1c848ab024299a9ef03bc50eda1)) [@TNT-Likely](https://github.com/TNT-Likely)\n- fix(export): 修复备注含孤立回车时 CSV 断行 (#780) ([f6406302](https://github.com/TNT-Likely/BeeCount/commit/f6406302eaaaf52a504e67a5c451be15ecd3cb10)) [@ibrahim-iqbal](https://github.com/ibrahim-iqbal)\n- docs(readme): 恢复三个首屏平台徽章 (#807) ([9396b959](https://github.com/TNT-Likely/BeeCount/commit/9396b95978eac7c56c782a435d696379b07f81b0)) [@TNT-Likely](https://github.com/TNT-Likely)\n\n\n\nUpstream release: https://github.com/TNT-Likely/BeeCount/releases/tag/4.3.2",
+          "downloadURL": "https://github.com/TNT-Likely/BeeCount/releases/download/4.3.2/beecount-4.3.2-unsigned.ipa",
+          "size": 41530858,
+          "minOSVersion": "15.5"
+        },
         {
           "version": "4.3.1",
           "buildVersion": "342",
@@ -5437,6 +5518,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iCube",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1869",
+          "date": "2026-12-31",
+          "localizedDescription": "iCube nightly #1869 · unsigned iOS build\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1869.ipa",
+          "size": 146133083,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1844",
