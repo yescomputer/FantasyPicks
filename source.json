@@ -191,6 +191,15 @@
       "bundleIdentifier": "io.github.haukuen.venera",
       "versions": [
         {
+          "version": "1.18.0",
+          "buildVersion": "214",
+          "date": "2027-01-01",
+          "localizedDescription": "## What's Changed\n* feat(desktop): 重构 Windows 桌面端界面与交互 by @haukuen in https://github.com/haukuen/venera/pull/167\n* fix(comic-source): 修复源更新被旧缓存阻塞与批量更新中断 by @haukuen in https://github.com/haukuen/venera/pull/168\n* fix: 修复 WebDAV 归档上传特殊字符文件名丢失扩展名的问题 by @haukuen in https://github.com/haukuen/venera/pull/170\n* feat(reader): 上下连续模式支持无缝合并下一章 by @haukuen in https://github.com/haukuen/venera/pull/169\n* fix(appdata): 修复配置写入非原子与保存忙等 by @haukuen in https://github.com/haukuen/venera/pull/173\n* fix(js): 修复 JSPool isolate 泄漏与初始化竞态 by @haukuen in https://github.com/haukuen/venera/pull/172\n* fix(image): 修复缩略图缓存命中后仍发起网络请求 by @haukuen in https://github.com/haukuen/venera/pull/171\n\n\n**Full Changelog**: https://github.com/haukuen/venera/compare/v1.17.2...v1.18.0\n\nUpstream release: https://github.com/haukuen/venera/releases/tag/v1.18.0",
+          "downloadURL": "https://github.com/haukuen/venera/releases/download/v1.18.0/venera-ios-1.18.0%2B214.ipa",
+          "size": 16383308,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "1.17.2",
           "buildVersion": "213",
           "date": "2026-12-13",
@@ -2360,6 +2369,15 @@
       "bundleIdentifier": "com.github.cyrilpeng.veneranext",
       "versions": [
         {
+          "version": "1.22.0",
+          "buildVersion": "261",
+          "date": "2026-12-31",
+          "localizedDescription": "<!-- VeneraNext: release greeting\n## v1.22.0 -->\n# 以此版本作别 2026，祝各位新的一年万事顺遂。\n# Signing off 2026 with this release. Wishing you smooth sailing into 2027.\n\n### 新增\n\n- 本地漫画支持外挂字幕（实验），默认关闭。在「设置 → 阅读器 → 外挂漫画字幕（实验）」开启后，可从阅读器顶栏载入本章的 ACBF 字幕、切换译文，或用原文和译文跨章搜索对白。\n- 历史记录可切换为画廊，单独设置列数，也可多选漫画加入本地收藏夹（#325）。\n- 漫画源可以给评论中的单张图片或 GIF 加上剧透遮罩，点击揭开后才加载图片（#305）。\n- 可在阅读页顶栏的「设置」中单独关闭当前漫画源的图片自动重试。关闭后，仍可点「重试」或用顶栏刷新补图（#301）。\n\n### 字幕制作\n\n阅读器可离线显示已有字幕，不会自动识字或翻译。项目仓库另提供 Windows 桌面制作工具，可在本地识字和校对，也可自行配置外部翻译服务。\n\n### 修复\n\n- 修复阅读时因连接中断或服务器迟迟不响应而长时间白屏的问题。重试时优先加载当前屏幕上的图片，并显示排队和重试进度。\n- 修复部分 Android TV 设备按一次返回会连续关闭两层弹窗的问题。查看本页对白时，按返回先回到字幕面板，再回到阅读器。\n- 竖向连续和瀑布流模式下，保存、分享和收藏优先选中屏幕中央的图片（#335）。\n- 减少滚动阅读时收藏图标闪烁、页码反复出现的问题（#337）。\n- 修复操作提示和归档文件名挡住滚轮或手指滑动的问题（#336）。\n- 修复 Linux 桌面版在部分 Wayland/X11 环境下窗口外围出现黑色边框的问题（#333）。\n- 修复漫画封面上的阅读进度、收藏和更新标签在不同字号下边缘错位的问题（#343）。\n- 从首页、探索或分类切回大型本地收藏夹时，列表会恢复原来的位置。收藏没有变化时，不再整页重新加载（#317）。\n- 搜索结果页确认筛选后才重新搜索。切换漫画源时使用输入框里最新的关键词，不再带入原源自动添加的语言条件。返回可恢复原来的结果和筛选状态（#324）。\n- 调整搜索源顺序后，首页「漫画源」卡片与「已安装」列表的顺序保持一致（#297）。\n- 修复部分漫画源无法从网页中读取链接和文字的问题。\n- 更新包下载失败时，保留最初的错误原因，方便排查。\n\n## Windows\n\n本版 Windows 主程序和安装器未签名。请从本页下载，可在附件列表核对 SHA-256。\n\nThe Windows app and installer are unsigned for this release. Download them here and check the SHA-256 digests under Assets.\n\n[代码签名政策 / Code signing policy](https://cyrilpeng.github.io/Venera-Next/code-signing/)\n\n\nUpstream release: https://github.com/CyrilPeng/Venera-Next/releases/tag/v1.22.0",
+          "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.22.0/VeneraNext-ios-1.22.0%2B261.ipa",
+          "size": 22421966,
+          "minOSVersion": "14.0"
+        },
+        {
           "version": "1.21.0",
           "buildVersion": "260",
           "date": "2026-12-22",
@@ -3038,6 +3056,15 @@
       "bundleIdentifier": "com.zarz.mornye",
       "versions": [
         {
+          "version": "5.6.7",
+          "buildVersion": "187",
+          "date": "2027-01-01",
+          "localizedDescription": "## What's New\n\n### Added\n\n- **Mix the song yourself**: *Vocals and instruments* in the menu beside the lyrics sets how loud the singer, drums, bass and the rest play, after a download of about 80 MB.\n- **Put your own player together**: Hold the cover in the Material player, start from scratch or from one of twelve designs, then move, resize or replace any part.\n- **Put your own lock screen together**: Eleven looks and an empty page for Android and for the idle screen on computers, and you can share the player or lock screen you made as a file.\n- **Lyrics word by word**: Where lyrics only light up whole lines, Mornye can find on your device when each word is sung.\n- **Your own colors**: Pick any accent color in the Material style, and one of four palettes that decide how strong it looks.\n- **Choose your animations**: Turn on all of them on a slower device, or only the parts you like.\n- **Date added and date modified**: Two new ways to sort songs and albums in the Library.\n- **Queued songs play first**: A new switch plays the songs you add right after the current one, in the order you add them.\n- **Automatic pre-amp**: The quietest song in your Library sets the volume, so all songs sound equally loud without clipping.\n- **Software volume for Direct USB**: On Android, the slider and the volume buttons can set how loud PCM songs play, and you turn it on for each DAC separately.\n- **Android TV**: The Material style has new pages made for the remote, a player with large lyrics and an idle screen while music plays.\n- **Android Auto**: A Home tab with what you were listening to and your mixes, and *Library* and *Podcasts* start with what is new.\n- **Stereo Dolby on a USB DAC**: AC-4 and E-AC-3 reach the DAC without resampling on Android 14 or later, if your phone can decode them.\n- **Library or online album**: From a song you can now open its album in your Library or the online one.\n- **Small additions**: Love several songs at once, *Loved* in the sidebar, *Remove from statistics*, *Pause when the computer sleeps* and a *{upc}* tag for file names.\n\n### Improved\n\n- **The Mornye style is now called Cupertino**: It has a layout of its own for tablets, widgets and a lock screen, and new pages for songs, artists, *Listening statistics* and *Identify Song*.\n- **A much smaller Library database**: In a test with 5,400 songs it went from 175 MB to 21 MB, and the app opens faster.\n- **Smoother to touch**: Pages, covers, sliders and lists follow your finger, also when you stop halfway or turn back.\n- **Lyrics**: The next line moves up just before it is sung, and *Find lyrics* shows the words before you save them.\n- **A soft blur behind the top bars**: In both styles, instead of a solid bar.\n- **Previous, play and next on every wide widget**: On Android, also on phones with small cells.\n- **The small player widget in CarPlay and StandBy**: Easier to read, with a Next button.\n- **The cover stays beside the lyrics**: On tablets in the Material style.\n- **Songs identified sooner**: *Identify Song* looks for a match after three seconds.\n- **Less battery**: While you use a DAC, and while Mornye Link looks for your computer.\n- **Podcasts on Android**: Episodes now play through the app's own engine, like radio, and keep the Wi-Fi awake while they stream.\n- **Podcast links**: Links from more podcast hosts open their show when you share them with Mornye.\n\n### Fixed\n\n- **USB DAC, direct**: It no longer pauses every song after a second on some phones.\n- **Songs that stopped by themselves**: On Android, a song now plays on when its tags or lyrics are saved, when you unlock the phone and when the hi-res output fails.\n- **Downloaded songs that would not play**: Android can give a file a new ID, and Mornye now finds it again by its name and folder.\n- **Hearing aids on Android**: Two that connect as separate left and right devices keep playing in stereo.\n- **Crash\n\n…",
+          "downloadURL": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.7/Mornye-v5.6.7-ios-unsigned.ipa",
+          "size": 46670471,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "5.6.1",
           "buildVersion": "185",
           "date": "2026-12-28",
@@ -3199,6 +3226,15 @@
     {
       "bundleIdentifier": "com.gstory.cinetry",
       "versions": [
+        {
+          "version": "1.0.3",
+          "buildVersion": "59",
+          "date": "2026-12-31",
+          "localizedDescription": "- 优化音乐与有声书底部播放器，手机首页默认收起为悬浮按钮，支持展开、收起和拖动进度\r\n- 新增有声书快退、快进统一为 10 秒，切章时立即更新播放信息，起播失败可保留选择并重试\r\n- 优化输入框交互\r\n- 修复 TV 与桌面 TV 模式下焦点移动时自动进入输入、软键盘收起后仍显示光标的问题\r\n- 优化手机搜索框高度与对齐，统一首页导航、分隔线和播放控制栏的配色\r\n- 优化资源库加载\r\n\n\nUpstream release: https://github.com/gstory0404/Cinetry/releases/tag/1.0.3",
+          "downloadURL": "https://github.com/gstory0404/Cinetry/releases/download/1.0.3/Cinetry_1.0.3%2B59_ios.ipa",
+          "size": 32936359,
+          "minOSVersion": "15.0"
+        },
         {
           "version": "1.0.2",
           "buildVersion": "57",
@@ -3373,6 +3409,15 @@
     {
       "bundleIdentifier": "me.rrmm.douduo",
       "versions": [
+        {
+          "version": "3.4.0",
+          "buildVersion": "164",
+          "date": "2026-12-31",
+          "localizedDescription": "# DouDuo 3.4.0\n\n包为**未签名 IPA**，需要自行签名安装。\n\n## 新增功能\n- 「更多」菜单加了画中画开关，打开后退出 App 会自动进小窗；菜单里显示哪些按钮和设置可以自己选\n- 评论和简介里的 @用户 可以点进主页\n- 私信能显示和播放语音消息\n- 手机号登录可以填国家/地区区号\n\n## 优化\n- 转发给朋友改回在网页朋友列表里亲手点发送，减少部分账号转发后掉登录的情况\n- 当前视频下载过慢时，自动换连接接着下\n- 「展开」加大，展开回复整行都能点，不容易误触暂停\n\n## 修复\n- 播放途中画面卡住、声音还在走时，会自动恢复\n- 系统锁定竖屏时不再被转成横屏\n- 搜索时切后台或熄屏，回来不再跳回推荐\n- 评论面板跟随当前视频更新；折叠屏展开时，从消息打开评论不再误弹底部面板\n- 弹幕偶尔整批消失\n- 看大图时双指滑动不再影响后面的首页\n- 私信转屏后输入栏位置不对\n- iPhone Duo 外屏直播间顶部按钮不再被摄像头挡住\n- 自动续火花：发送后如果登录失效，会自动关闭，不再反复重发\n\n## 关注不走失\n项目在 GitHub [81199000/DouDuo](https://github.com/81199000/DouDuo)，点个 Star、关注 @81199000，避免走失。官网 [oneduo.app](https://oneduo.app) 是长期固定入口。\n\n\nUpstream release: https://github.com/81199000/DouDuo/releases/tag/v3.4.0",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v3.4.0/DouDuo-3.4.0-unsigned.ipa",
+          "size": 25406829,
+          "minOSVersion": "26.0"
+        },
         {
           "version": "3.3.0",
           "buildVersion": "163",
@@ -3759,6 +3804,15 @@
       "bundleIdentifier": "app.getopencode.mobile",
       "versions": [
         {
+          "version": "1.0.217",
+          "buildVersion": "217",
+          "date": "2027-01-01",
+          "localizedDescription": "**Full Changelog**: https://github.com/alvarolorentedev/opencode-mobile/compare/v1.0.216...v1.0.217\n\nUpstream release: https://github.com/alvarolorentedev/opencode-mobile/releases/tag/v1.0.217",
+          "downloadURL": "https://github.com/alvarolorentedev/opencode-mobile/releases/download/v1.0.217/opencode-mobile.ipa",
+          "size": 70386876,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "1.0.215",
           "buildVersion": "215",
           "date": "2026-12-30",
@@ -4124,6 +4178,15 @@
     {
       "bundleIdentifier": "com.gopeed.gopeed",
       "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "6",
+          "date": "2027-01-01",
+          "localizedDescription": "<table>\r\n  <tbody>\r\n    <tr>\r\n      <td rowspan=\"4\">🪟 Windows</td>\r\n      <td rowspan=\"2\"><code>EXE</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.1.0-windows-amd64.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.1.0-windows-arm64.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"2\"><code>Portable</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.1.0-windows-amd64-portable.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.1.0-windows-arm64-portable.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"3\">🍎 MacOS</td>\r\n      <td rowspan=\"3\"><code>DMG</code></td>\r\n      <td>universal</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.1.0-macos.dmg\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.1.0-macos-amd64.dmg\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.1.0-macos-arm64.dmg\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"6\">🐧 Linux</td>\r\n      <td><code>Flathub</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://flathub.org/apps/com.gopeed.Gopeed\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td><code>SNAP</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://snapcraft.io/gopeed\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"2\"><code>DEB</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.1.0-linux-amd64.deb\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.1.0-linux-arm64.deb\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"2\"><code>AppImage</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.1.0-linux-amd64.AppImage\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.1.0-linux-arm64.AppImage\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"4\">🤖 Android</td>\r\n      <td rowspan=\"4\"><code>APK</code></td>\r\n      <td>universal</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.1.0-android.apk\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>armeabi-v7a</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.1.0-android-armeabi-v7a.apk\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64-v8a</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.1.0-android-arm64-v8a.apk\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>x86_64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.1.0-android-x86_64.apk\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>📱 iOS</td>\r\n      <td><code>IPA</code></td>\r\n      <td>universal</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=Gopeed-v2.1.0-ios.ipa\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>🐳 Docker</td>\r\n      <td>-</td>\r\n      <td>universal</td>\r\n      <td><a href=\"https://hub.docker.com/r/liwei2633/gopeed\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"2\">💾 Qnap</td>\r\n      <td rowspan=\"2\"><code>QPKG</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=gopeed-v2.1.0-qnap-amd64.qpkg\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=gopeed-v2.1.0-qnap-arm64.qpkg\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td rowspan=\"8\">🌐 Web</td>\r\n      <td rowspan=\"3\"><code>Windows</code></td>\r\n      <td>amd64</td>\r\n      <td><a href=\"https://gopeed.com/api/download?tpl=gopeed-web-v2.1.0-windows-amd64.zip\">📥</a></td>\r\n    </tr>\r\n    <tr>\r\n      <td>arm64</td>\r\n  \n\n…",
+          "downloadURL": "https://github.com/GopeedLab/gopeed/releases/download/v2.1.0/Gopeed-v2.1.0-ios.ipa",
+          "size": 41640050,
+          "minOSVersion": "14.0"
+        },
         {
           "version": "2.0.0",
           "buildVersion": "5",
@@ -5032,6 +5095,15 @@
       "bundleIdentifier": "com.aoshuang.manicemu",
       "versions": [
         {
+          "version": "2.1.1",
+          "buildVersion": "5",
+          "date": "2027-01-01",
+          "localizedDescription": "New MeloCafe core: Wii U on iPhone, iPad, Apple TV\r\n- WUA, WUD, WUX, WUHB, RPX\r\n- Faster interpreter: instruction fusion, caching, multithreading\r\n- Auto mode uses 3 threads for Disney Infinity 3.0, LEGO Dimensions, and Skylanders Giants\r\n- New Wii U skins: dual screen in portrait, single in landscape; swap screens and resize the GamePad\r\n- GamePad touch, motion, external controllers, local multiplayer for up to 8\r\n- JIT, multicore emulation, async shaders, dynamic memory\r\n- Community patches match each game to cut crashes, glitches, instability\r\n- Per-game settings: resolution, filters, language, dual-screen volume, overlay\r\n- Import key files and save guidance\r\n- Apple TV layouts; pointer control for the GamePad\r\n- Import folder ROMs and DLC; delete DLC or the local game separately\r\n\r\nNew Pokéwalker\r\nTake a Pokémon for a stroll on iPhone and Apple Watch.\r\n- Works with melonDS, DeSmuME, and PokeDaisyDS\r\n- Earn Watts from real steps, catch Pokémon, find items, bring rewards back\r\n- Classic LCD, buttons, and controls\r\n- Enhanced Mode: touch, LCD colors, daily goal, stroll history\r\n- Apple Watch: Digital Crown controls, syncs with iPhone games\r\n- Manage multiple Pokéwalkers and switch partners\r\n\r\nPokeDaisy core update\r\n- Version 1.7.2\r\n- New dedicated skins\r\n- Shiny helper, spoiler-free mode, Pokémon following\r\n- Battle undo and boss retry in some games\r\n- Better party, Pokédex, map, bag, and guide screens\r\n- Clearer layout, touch, and companion text\r\n- More ROM hacks; compatibility and stability fixes\r\n- iOS and tvOS cores, LCD filters, and overlay updated\r\n\r\nPSV core improvements\r\n- Fixed crashes and visual errors in some games\r\n- Import folder ROMs\r\n\r\nPSP core update\r\n- PPSSPP 2.0.1: compatibility, performance, stability\r\n- ARM64 JIT tuning, with JIT kept on iOS 26 and later\r\n- Improved Vulkan rendering\r\n- Font fallback fixes missing text and keeps the original style\r\n- iOS and tvOS cores updated\r\n\r\nPS2 core improvements\r\n- Fixed loading of .cue/.bin ROMs\r\n- Added multi-disc ROM support\r\n\r\n3DS core improvements\r\n- New Play Coins\r\n  When enabled, launching a 3DS game converts steps into Play Coins, even if the app was closed. 100 steps = 1 coin, up to 10 a day and 300 total. Shared across 3DS games; check in the game menu.\r\n  - Fixed missing characters in custom 3DS fonts\r\n  - Font order: user fonts in NAND first, then Manic custom fonts\r\n\r\nDC core improvements\r\n- Latest upstream compatibility and stability\r\n- New high-speed cached interpreter\r\n- Better runtime performance\r\n- Fixed texture glitches in some games\r\n\r\nDreamcast VMU management\r\n- New VMU Management: create, view, and delete memory cards\r\n- See save icons and free space; manage saves and mini-games\r\n- Import VMU mini-games\r\n\r\nApple Watch as a Dreamcast VMU\r\n- Standalone VMU with the classic look, LCD, and buttons\r\n- Switch cards and play mini-games anywhere\r\n- Built-in files, clock, mini-games without a BIOS; original BIOS supported\r\n- iPhone and Watch sync, with conflict handling\r\n- Raise your wrist to see live VMU info in Dreamcast games\r\n\r\nNew figure management\r\n- Manage amiibo, Skylanders, Disney Infinity, and LEGO Dimensions; batch import, export, delete\r\n- Virtual portals: Skylanders (3DS, Wii, Wii U), Disney Infinity (Wii, Wii U), LEGO Dimensions (Wii U)\r\n- Place figures before launch, swap in-game, use several, adjust positions; each game remembers them\r\n- amiibo: import once, reuse, and write back progress and character data\r\n- iOS and tvOS\r\n\r\nExclusive achievements for Manic team games\r\n- Local achievements unlock offline after first load; no RetroAchievements login\r\n- First game: Motto: Quest for Adventure (GBA), full set\r\n- Softcore and Hardcore; Hardcore adds Manic Gamerscore\r\n- Unlock alerts, progress, badges, and a full-set celebration\r\n- Dedicated achievements screen\r\n- On-device records, separate from RetroAchievements\r\n- Online updates for resources\n\n…",
+          "downloadURL": "https://github.com/Manic-EMU/ManicEMU/releases/download/v2.1.1/ManicEMU.v2.1.1.SideloadJIT.ipa",
+          "size": 354438899,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.1.0",
           "buildVersion": "9",
           "date": "2026-12-16",
@@ -5339,6 +5411,15 @@
       "versions": [
         {
           "version": "1.0",
+          "buildVersion": "2026.1231.0",
+          "date": "2026-12-31",
+          "localizedDescription": "Nothing major!\r\n\r\n**Full Changelog**: https://github.com/ppy/osu/compare/2026.1223.1-lazer...2026.1231.0-lazer\n\nUpstream release: https://github.com/ppy/osu/releases/tag/2026.1231.0-lazer",
+          "downloadURL": "https://github.com/ppy/osu/releases/download/2026.1231.0-lazer/osu.iOS.ipa",
+          "size": 269884865,
+          "minOSVersion": "15.0"
+        },
+        {
+          "version": "1.0",
           "buildVersion": "2026.1223.1",
           "date": "2026-12-23",
           "localizedDescription": "## What's Changed\r\n* Move `PlaylistsRoomFreestyleSelect` to dedicated `Playlists` namespace by @diquoks in https://github.com/ppy/osu/pull/39190\r\n* Allow issuing duels from any screen by @LiquidPL in https://github.com/ppy/osu/pull/39204\r\n* Add ranked play tier progress bar by @LiquidPL in https://github.com/ppy/osu/pull/39134\r\n* Show multiplayer/playlists header inside title wedge on freestyle select screens by @diquoks in https://github.com/ppy/osu/pull/39214\r\n* Fix skin.ini not always reloading correctly after an external edit by @peppy in https://github.com/ppy/osu/pull/39217\r\n* Do not immediately disconnect from spectator server when API requests start failing by @bdach in https://github.com/ppy/osu/pull/39218\r\n* Fix imports failing due to lack of thread safety on global importers list by @bdach in https://github.com/ppy/osu/pull/39224\r\n* Fix \"disposed object\" errors on disconnecting from spectator server hubs by @bdach in https://github.com/ppy/osu/pull/39225\r\n* Rework user beatmap tag picker to match web by @LiquidPL in https://github.com/ppy/osu/pull/36989\r\n* Fix \"failed to calculate beatmap difficulty\" notifications when displaying empty beatmap in song select with flashlight active by @bdach in https://github.com/ppy/osu/pull/39231\r\n* Fix Target Practice failing to apply to some beatmaps due to indexing out of range by @bdach in https://github.com/ppy/osu/pull/39232\r\n* Remove cancel and clear button keywords from keybinding search by @Joehuu in https://github.com/ppy/osu/pull/39230\r\n* Exclude more noisy connectivity exceptions from logging to sentry by @bdach in https://github.com/ppy/osu/pull/39240\r\n* Add animation for conveying ranked queueing state by @LiquidPL in https://github.com/ppy/osu/pull/39024\r\n* Improve settings validation in `ModUtils.InstantiateValidModsForRuleset()` by @bdach in https://github.com/ppy/osu/pull/39241\r\n* Add medium value size to `ProfileValueDisplay` by @LiquidPL in https://github.com/ppy/osu/pull/39236\r\n* Add localisation support to online play screens' headers by @diquoks in https://github.com/ppy/osu/pull/39216\r\n* formdropdown - contentcontainer resize so it fits inside the border by @JanGolicnik in https://github.com/ppy/osu/pull/38707\r\n* Improve estimation of legacy maximum score on some maps via a closer-to-stable calculation of `DifficultyPeppyStars` by @bdach in https://github.com/ppy/osu/pull/39172\r\n* Introduce `SettingsFilterableGroup` to store inseparable settings by @diquoks in https://github.com/ppy/osu/pull/38114\r\n* Ensure buttons don't overlap when resized mid-footer content change by @LiquidPL in https://github.com/ppy/osu/pull/39125\r\n* Add overall statistics update panel for extended score statistics view by @bdach in https://github.com/ppy/osu/pull/39243\r\n* Add timing statistics panel for extended score statistics view by @bdach in https://github.com/ppy/osu/pull/39248\r\n* Add solo play card for new profile design by @LiquidPL in https://github.com/ppy/osu/pull/39252\r\n* Fix tooltip multiline spacing (and adjust design slightly) by @peppy in https://github.com/ppy/osu/pull/39254\r\n* Show awarded date on badge tooltips by @LiquidPL in https://github.com/ppy/osu/pull/39258\r\n* Pass entire user stats object to `TierProgressBar` by @LiquidPL in https://github.com/ppy/osu/pull/39265\r\n* Add web localisation support to various pluralisable strings across overlays by @diquoks in https://github.com/ppy/osu/pull/39256\r\n* Unify ranking tier colours by @LiquidPL in https://github.com/ppy/osu/pull/39246\r\n* Publish RoomID and RoomName for matchmaking rooms by @smoogipoo in https://github.com/ppy/osu/pull/39266\r\n* Add ruleset-specific statistics to extended score statistics view by @bdach in https://github.com/ppy/osu/pull/39255\r\n* Add support for online offset by @bdach in https://github.com/ppy/osu/pull/39259\r\n* Add health graph to extended score statistics view by @bdach in https://githu\n\n…",
@@ -5379,6 +5460,15 @@
     {
       "bundleIdentifier": "eu.vcmi.vcmiclient",
       "versions": [
+        {
+          "version": "1.8.1",
+          "buildVersion": "2026-12-30-38f786e",
+          "date": "2026-12-31",
+          "localizedDescription": "Note: saved games from 1.7 release can be loaded in 1.8\r\n\r\n### Changelog\r\n- Player Changelog: [1.8.0 -> 1.8.1](https://github.com/vcmi/vcmi/blob/master/ChangeLog.md#180_181)\r\n- Full Changelog: https://github.com/vcmi/vcmi/compare/1.8.0..1.8.1\r\n\r\n### Additional builds\r\n<!-- - Android release will be available on Google Play shortly -->\r\n<!-- - Linux release will be available on Flathub shortly -->\r\n<!-- - Ubuntu release will be available on VCMI PPA shortly -->\r\n<!-- - Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi) -->\r\n<!-- - Linux release is available on [Flathub](https://flathub.org/apps/eu.vcmi.VCMI) -->\r\n<!-- - Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa) -->\r\n\r\n- Android release is available on [Google Play](https://play.google.com/store/apps/details?id=is.xyz.vcmi) and [F-Droid](https://f-droid.org/en/packages/is.xyz.vcmi/)\r\n- iOS release is available on [TestFlight](https://testflight.apple.com/join/pJWHSbmu) (AppStore version coming soon)\r\n- Linux release is available on [Flathub](https://flathub.org/apps/eu.vcmi.VCMI)\r\n- Ubuntu release is available on [VCMI PPA](https://launchpad.net/~vcmi/+archive/ubuntu/ppa)\r\n- macOS release can be installed via Homebrew: `brew install --cask vcmi` (official) or `brew install --cask vcmi/vcmi/vcmi` (from our tap)\n\nUpstream release: https://github.com/vcmi/vcmi/releases/tag/1.8.1",
+          "downloadURL": "https://github.com/vcmi/vcmi/releases/download/1.8.1/VCMI-iOS.ipa",
+          "size": 33639114,
+          "minOSVersion": "12.0"
+        },
         {
           "version": "1.8",
           "buildVersion": "2026-12-23-319be55",
@@ -5458,6 +5548,15 @@
       "bundleIdentifier": "eu.pokemmo.client",
       "versions": [
         {
+          "version": "36702",
+          "buildVersion": "36702",
+          "date": "2026-12-31",
+          "localizedDescription": "Updated from https://pokemmo.com/altstore/\n\nUpstream source: https://pokemmo.com/altstore/",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36702",
+          "size": 140884330,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "36321",
           "buildVersion": "36321",
           "date": "2026-12-25",
@@ -5532,6 +5631,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iCube",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1933",
+          "date": "2027-01-01",
+          "localizedDescription": "iCube nightly #1933 · unsigned iOS build\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1933.ipa",
+          "size": 146255146,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1869",
@@ -6250,6 +6358,15 @@
     {
       "bundleIdentifier": "com.nuvio.media",
       "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "172",
+          "date": "2026-12-31",
+          "localizedDescription": "# Nuvio 1.1.0\n\nThank you to everyone who has contributed to the project, tested the betas, and supported us along the way.\n\n> [!NOTE]\n> On Android, choose **Stable** in **Settings → About → Update channel** for fewer updates and a more stable build. Choose **Beta** for frequent updates, with possible breaking changes. If you were already on a beta build, you stay on **Beta** until you switch.\n>\n> On iOS, choose the [stable or beta source](https://github.com/NuvioMedia/NuvioMobile#get-nuvio-mobile) in AltStore or SideStore.\n\n## What's new\n\n### Episode calendar\n- See when new episodes air for shows you watch or have in your library. Switch between Agenda and Month views, with layouts for tablets and phones in landscape (@tapframe)\n- Calendar marks season premieres and hides shows marked On Hold or Dropped (@skoruppa)\n- Episode release alerts now follow the schedule in Calendar (@tapframe)\n- Continue Watching can show premieres of new series in your library, with shorter air dates on poster cards (@skoruppa, @Alr67)\n\n### Library and tracking\n- Organize your Nuvio library by Watching, Plan to Watch, On Hold, Completed, or Dropped. Statuses update as you watch and sync across devices (@tapframe)\n- Filter by genre, year, and watched status. The library remembers the last list and content type you chose for each profile (@skoruppa)\n- Manage lists from the poster menu and see which titles you've saved with the optional **In library** badge (@tapframe, @skoruppa)\n- Track rewatches with Simkl PRO or VIP and pick up a rewatch from Continue Watching (@Judzim, @skoruppa)\n- Set the watched threshold for Simkl and MDBList. End credits markers take priority when available (@Judzim, @skoruppa)\n- Trakt now keeps a local copy of each profile's library, refreshes only changed lists, and has a **Sync now** button (@skoruppa)\n- Support for Stremio tracking add-ons, with a prompt before sharing your playback and library activity (@skoruppa)\n\n### Downloads\n- Redesigned Downloads with transfer speeds, watched episode counts, and controls to pause or resume all downloads (@tapframe)\n- Download torrent streams for offline playback. Files from the same torrent queue up and download one at a time (@skoruppa)\n- Long-press a media server stream and choose **Download file** to save the original file from your server (@skoruppa)\n- Fixed retries on iOS and stopped incomplete downloads from showing as finished (@DAnaeto)\n\n### Plex and Silo\n- Connect Plex Media Server or Silo to browse, search, and play your library on Android and iOS (@ysosrs123)\n- Choose a Plex Home user or Silo profile, resume playback, and sync watched status with your server (@ysosrs123)\n- Signing in to Jellyfin or Emby on one profile no longer signs you out of another (@skoruppa)\n\n### Built-in Usenet\n- Add your own NNTP providers and Newznab indexers under **Settings → Integrations → Usenet** (@kernexshadow)\n- Choose how each indexer searches and labels results. Filter and sort by quality, size, and language (@kernexshadow)\n- Automatic Usenet fallback can try another release and keep your place if a stream fails (@kernexshadow)\n- Test providers and tune connection counts on Android (@kernexshadow)\n\n## Player\n- Turn on **Are you still watching?** to pause after two to six auto-played episodes (@kvnshroom)\n- With **Prefer Binge Group** on, auto-play checks the current add-on first for the next episode. Source fallback now works between episodes too (@skoruppa)\n- Night Mode in ExoPlayer on Android makes dialogue and quiet sounds easier to hear at low volume (@kernexshadow)\n- Remember your player brightness between sessions. On iOS, Picture in Picture restores the screen's original brightness (@tapframe, @WhiteGiso)\n- Memory-only cache for torrent streaming (@skoruppa)\n- Play ClearKey streams from add-ons on Android and iOS (@WhiteGiso)\n- Better detection of opening and ending chapters. Next epi\n\n…",
+          "downloadURL": "https://github.com/NuvioMedia/NuvioMobile/releases/download/1.1.0/nuvio-1.1.0-full-release.ipa",
+          "size": 93876117,
+          "minOSVersion": "16.1"
+        },
         {
           "version": "1.0.1",
           "buildVersion": "160",
