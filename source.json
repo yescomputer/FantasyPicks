@@ -2679,6 +2679,15 @@
       "bundleIdentifier": "opensource.pikapika",
       "versions": [
         {
+          "version": "1.8.34",
+          "buildVersion": "57",
+          "date": "2027-01-02",
+          "localizedDescription": "心浮气躁不宜起飞: 不会打开软件 / 不知道怎么发电 就仔细看当前页面的中文 / 有疑问先搜issues\r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n禁止商用大模型参考仓库\r\nManga Light Colorizer，sharky172/manga-light-colorizer，CC BY-NC-SA 4.0\r\nNLLB-200 distilled 600M，Xenova/nllb-200-distilled-600M，CC-BY-NC-4.0\r\n\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\npk://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n点击版本号7次注册\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lier](https://6ib4vimleel7ljjuf3o6ovevmi0hsekc.lambda-url.us-west-2.on.aws/gen_login_url?scheme=pikapika)\r\n  - TIPS: (There may be up to a 1-hour delay. If it shows that you haven't contributed, refresh after a while. After that, it will renew automatically.) If the app cannot be opened automatically, please find the entry at the very bottom of the lightning icon section inside the app. If you have any issues, please open an issue in time. / （可能有最多1小时延迟，如果显示没有发电过一会儿要刷一下，之后就是自动续期了）。若无法自动\n\n…",
+          "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.34/pikapika-v1.8.34-ios_nosign-flutter_3.38.4.ipa",
+          "size": 32933609,
+          "minOSVersion": "15.1"
+        },
+        {
           "version": "1.8.32",
           "buildVersion": "55",
           "date": "2026-12-19",
@@ -2744,6 +2753,15 @@
     {
       "bundleIdentifier": "opensource.jasmine",
       "versions": [
+        {
+          "version": "1.8.4",
+          "buildVersion": "58",
+          "date": "2027-01-02",
+          "localizedDescription": "心浮气躁不宜起飞: 不会打开软件 / 不知道怎么发电 就仔细看当前页面的中文 / 有疑问先搜issues\r\n\r\n若在软件里点了“[网络加速](https://fast.ssnet1.com/register?code=5fbqTYhj)”买了年费加速器, 并且知道怎么加群, 请联系管理员领取赠送的发电\r\n\r\n分流都不行可以试试 手动输入分流 www.cdnhth.net  本不支持中日韩地区使用\r\n\r\n禁止商用大模型参考仓库\r\nManga Light Colorizer，sharky172/manga-light-colorizer，CC BY-NC-SA 4.0\r\nNLLB-200 distilled 600M，Xenova/nllb-200-distilled-600M，CC-BY-NC-4.0\r\nl\r\n\r\nMany new features have been added; please find them in Settings. / 追加了诸多新特性，需要从设置中找到。 / 多くの新機能を追加しました。設定から見つけてください。 / 많은 신규 기능이 추가되었습니다. 설정에서 찾아주세요. / Se han añadido muchas funciones nuevas; búscalas en Ajustes. / De nombreuses nouvelles fonctionnalités ont été ajoutées ; veuillez les trouver dans les paramètres.\r\n\r\n-----\r\n\r\nThe author will not publish this software’s source code or build artifacts through any channel other than GitHub. This project is provided solely for programming communication and learning purposes. Please comply with all applicable laws and regulations in your jurisdiction. The author assumes no responsibility for any actions or consequences arising from your downloading, using, or distributing the source code or build artifacts of this project; any resulting legal disputes or liabilities shall be borne solely by you.\r\n\r\n作者不会在 GitHub 以外的任何渠道发布本软件的源代码或构建产物。本项目仅用于编程交流与学习之目的。请您遵守所在地适用的法律法规。对于您下载、使用、传播本项目源代码或构建产物所引发的任何行为与后果，作者不承担任何责任；由此产生的任何法律纠纷或责任均由您自行承担。\r\n\r\n作者は、GitHub 以外のいかなる手段でも本ソフトウェアのソースコードまたはビルド成果物を公開しません。本プロジェクトは、プログラミングに関する交流および学習目的のみに提供されます。居住地域で適用される法令を遵守してください。本プロジェクトのソースコードまたはビルド成果物のダウンロード、使用、配布等に起因する一切の行為および結果について、作者は責任を負いません。これにより生じたいかなる法的紛争または責任も、利用者ご自身が負担するものとします。\r\n\r\n작성자는 GitHub 이외의 어떠한 경로로도 본 소프트웨어의 소스 코드 및 빌드 산출물을 배포하지 않습니다. 본 프로젝트는 프로그래밍 교류 및 학습 목적에 한하여 제공됩니다. 거주 지역의 관련 법률 및 규정을 준수하시기 바랍니다. 본 프로젝트의 소스 코드 또는 빌드 산출물을 다운로드, 사용, 배포하는 행위로 인해 발생하는 모든 행위 및 결과에 대해 작성자는 어떠한 책임도 지지 않으며, 이로 인해 발생하는 모든 법적 분쟁 및 책임은 전적으로 사용자 본인에게 있습니다.\r\n\r\nEl autor no publicará el código fuente ni los artefactos de compilación de este software por ningún canal distinto de GitHub. Este proyecto se proporciona únicamente con fines de comunicación y aprendizaje de programación. Cumpla las leyes y normativas aplicables en su jurisdicción. El autor no asume responsabilidad alguna por las acciones o consecuencias derivadas de la descarga, uso o distribución del código fuente o de los artefactos de compilación de este proyecto; cualquier disputa o responsabilidad legal resultante será asumida exclusivamente por usted.\r\n\r\nL’auteur ne publiera pas le code source ni les artefacts de compilation de ce logiciel par un autre canal que GitHub. Ce projet est fourni uniquement à des fins d’échange et d’apprentissage en programmation. Veuillez respecter les lois et réglementations applicables dans votre juridiction. L’auteur décline toute responsabilité quant aux actes ou conséquences résultant du téléchargement, de l’utilisation ou de la diffusion du code source ou des artefacts de compilation de ce projet ; tout litige ou toute responsabilité juridique en découlant sera entièrement à votre charge.\r\n\r\n-----\r\n\r\njm://start\r\n\r\nPlease enter the above content into the application. / 请输入以上内容进入应用程序 / アプリケーションに入るには、上記の内容を入力してください。 / 애플리케이션에 들어가려면 위 내용을 입력하세요. / Para entrar en la aplicación, introduzca el contenido anterior. / Pour accéder à l’application, veuillez saisir le contenu ci-dessus.\r\n\r\n55566686648= for Calculator\r\n\r\n-----\r\n\r\nSupport & contribute / 支持和发电 / 支援と応援 / 지원 및 후원 / Apoyar y contribuir / Soutenir et contribuer\r\n\r\n- Method 1：[Buy a cup of cappuccino / 买一杯卡布奇诺 / カプチーノを一杯買う / 카푸치노 한 잔 사기 / Comprar una taza de capuchino / Acheter une tasse de cappuccino](https://github.com/niuhuan/crops/releases/tag/v.0.0.1)\r\n- Method 2：PATREON\r\n  - SETP 1:  [Join / 入会 / 入会する / 가입 / Unirse / Adhérer](https://www.patreon.com/checkout/niuhuan?rid=9701586)\r\n  - STEP 2: [Link / 绑定 / 連携 / 연결 / Vincular / Lier](https://6ib4vimleel7ljjuf3o6ovevmi0hsekc.lambda-url.us-west-2.on.aws/gen_login_url?scheme=jas\n\n…",
+          "downloadURL": "https://github.com/ComicSparks/jasmine/releases/download/v1.8.4/jasmine-v1.8.4-nosign.ipa",
+          "size": 34212627,
+          "minOSVersion": "15.1"
+        },
         {
           "version": "1.8.2",
           "buildVersion": "56",
@@ -2888,6 +2906,15 @@
     {
       "bundleIdentifier": "org.animeko.animeko",
       "versions": [
+        {
+          "version": "6.5.2",
+          "buildVersion": "6.5.299",
+          "date": "2027-01-02",
+          "localizedDescription": "- 修复宽屏下从搜索结果打开番剧时可能闪退的问题 (#3792 by @Claniel)\n- 修复播放时后台查询数据源失败可能导致闪退的问题，动漫花园搜索到末页后不再继续请求下一页 (#3827 by @Mystery406)\n- 修复 iOS 打开选择数据源、弹幕列表、投屏、弹幕设置和「查看全部」等弹窗时可能闪退的问题\n- 修复播放页在后台刷新条目信息后重新查询数据源并重新加载视频的问题，暂停中的视频不会再自行开始播放\n\n----\n\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.5.1...v6.5.2\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-windows-x86_64.zip\n\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-windows-aarch64.zip\n\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-macos-aarch64.dmg\n\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-universal.apk\n\n[github-android-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-arm64-v8a.apk\n\n[github-android-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-armeabi-v7a.apk\n\n[github-android-x86_64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-x86_64.apk\n\n[cf-win-x64]: https://d.myani.org/v6.5.2/ani-6.5.2-windows-x86_64.zip\n\n[cf-win-aarch64]: https://d.myani.org/v6.5.2/ani-6.5.2-windows-aarch64.zip\n\n[cf-linux-x64]: https://d.myani.org/v6.5.2/ani-6.5.2-linux-x86_64.appimage\n\n[cf-mac-aarch64]: https://d.myani.org/v6.5.2/ani-6.5.2-macos-aarch64.dmg\n\n[cf-ios]: https://d.myani.org/v6.5.2/ani-6.5.2.ipa\n\n[cf-android]: https://d.myani.org/v6.5.2/ani-6.5.2-universal.apk\n\n[cf-android-arm64-v8a]: https://d.myani.org/v6.5.2/ani-6.5.2-arm64-v8a.apk\n\n[cf-android-armeabi-v7a]: https://d.myani.org/v6.5.2/ani-6.5.2-armeabi-v7a.apk\n\n[cf-android-x86_64]: https://d.myani.org/v6.5.2/ani-6.5.2-x86_64.apk\n\n[ghproxy-win-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-windows-x86_64.zip\n\n[ghproxy-win-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-windows-aarch64.zip\n\n[ghproxy-linux-x64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-linux-x86_64.appimage\n\n[ghproxy-mac-aarch64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-macos-aarch64.dmg\n\n[ghproxy-ios]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2.ios\n\n[ghproxy-android]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-universal.apk\n\n[ghproxy-android-arm64-v8a]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-arm64-v8a.apk\n\n[ghproxy-android-armeabi-v7a]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-armeabi-v7a.apk\n\n[ghproxy-android-x86_64]: https://ghfast.top/?q=https%3A%2F%2Fgithub.com%2Fopen-ani%2Fani%2Freleases%2Fdownload%2Fv6.5.2%2Fani-6.5.2-x86_64.apk\n\n[github-android-tv]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-tv-6.5.2-universal.apk\n\n[github-android-tv-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-tv-6.5.2-arm64-v8a.apk\n\n[github-android-tv-armeabi-v7a]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-tv-6.5.2-armeabi-v7a.apk\n\n[github-android-tv-x86_64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-tv-6.5.2-x86_64.apk\n\n[cf-android-tv]: https://d.myani.org/v6.5.2/ani-tv-6.5.2-universal.apk\n\n[cf-android-tv-arm64-v8a]: https://d.myani.org/v6.5.2/ani-tv-6.5.2-arm64-v8a.apk\n\n[cf-android-tv-armeabi-v7a]: https://d.myani.org/v6.5.2/ani-tv-6.5.2-armeabi-v7a.apk\n\n[cf-android-tv-x86_64]: https://d.myani.org/v6.5.2/ani-tv-6.5.\n\n…",
+          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
+          "size": 49912613,
+          "minOSVersion": "16.0"
+        },
         {
           "version": "6.5.1",
           "buildVersion": "6.5.199",
@@ -4020,6 +4047,15 @@
     {
       "bundleIdentifier": "dev.infinityf4p.tiebapure",
       "versions": [
+        {
+          "version": "1.5.2",
+          "buildVersion": "66",
+          "date": "2027-01-01",
+          "localizedDescription": "## 我的回帖和草稿\n\n- 在「我的 → 我的回帖」点一条回复，可以回到原帖并定位到那一楼。回复在楼中楼里时，应用会打开父楼层，继续查找目标回复。翻页失败可以原地重试。\n- 删除回帖前会显示内容供你确认。如果贴吧没有明确返回结果，先刷新列表核对，避免重复删除。切换账号后，原来的删除操作会失效。\n- 「我的草稿」列出当前账号在这台设备上保存的草稿。点一条草稿就能回到对应的吧或帖子。重新保存后，旧的删除确认不会删掉新内容。\n\n## 阅读和编辑\n\n- 在 iPhone 12 mini 上使用标准字号时，回复筛选和排序现在能排在同一行。字号较大时会按可用空间分行。滑动楼中楼时，头像和昵称保持正常显示。\n- 改善他人主页的加载。资料缺失时，应用会用头像标识重试并核对作者身份。仍然读不到完整资料时，可以查看对方公开的帖子并重试。隐藏的帖子仍然不可见。\n- 修复快速编辑标题或正文时偶尔漏字的问题。刷新推荐列表后不再混入旧列表的尾部，翻页遇到重复内容会继续查找新帖。\n- 改善关注吧头像的显示，统一登录和获取操作凭据的请求。\n\n感谢 [IamNewHands](https://github.com/IamNewHands) 提交的 [#102](https://github.com/infinityf4p/TiebaPure-iOS/pull/102) 和 [#103](https://github.com/infinityf4p/TiebaPure-iOS/pull/103)，也感谢 [#104](https://github.com/infinityf4p/TiebaPure-iOS/issues/104) 和 [#105](https://github.com/infinityf4p/TiebaPure-iOS/issues/105) 的反馈。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.2-unsigned.ipa** 后需自行签名。构建号 66，使用 Xcode 27.3 构建。\n\n发帖、回帖和删除等操作使用非官方接口，可能存在账号风险。此次线上验证仅涉及读取，写操作使用离线测试数据。\n\nSHA-256 为 `3cfb24663d7549d5cdf85ba423e2c09dad4e0e1af0a1d6de93c5844a42c32db2`。\n\n[全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.5.1...v1.5.2)\n\n\nUpstream release: https://github.com/infinityf4p/TiebaPure-iOS/releases/tag/v1.5.2",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
+          "size": 9727719,
+          "minOSVersion": "16.4"
+        },
         {
           "version": "1.5.1",
           "buildVersion": "65",
@@ -5548,6 +5584,15 @@
       "bundleIdentifier": "eu.pokemmo.client",
       "versions": [
         {
+          "version": "36729",
+          "buildVersion": "36729",
+          "date": "2027-01-02",
+          "localizedDescription": "Updated from https://pokemmo.com/altstore/\n\nUpstream source: https://pokemmo.com/altstore/",
+          "downloadURL": "https://dl.pokemmo.com/PokeMMO-Client.ipa?r=36729",
+          "size": 140917430,
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "36702",
           "buildVersion": "36702",
           "date": "2026-12-31",
@@ -5631,6 +5676,15 @@
     {
       "bundleIdentifier": "com.joemattiello.iCube",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1939",
+          "date": "2027-01-02",
+          "localizedDescription": "iCube nightly #1939 · unsigned iOS build\n\nUpstream source: https://provenance-emu.com/apps.json",
+          "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1939.ipa",
+          "size": 146254551,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1933",
